@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maç Takvimi — beIN Connect · TV+ · tabii</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%E2%9A%BD%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#0f1216; --panel:#161b22; --panel2:#1c232c; --line:#263040;
+    --txt:#e8edf3; --dim:#8b98a8; --accent:#39d98a; --accent2:#ffc53d;
+    --bein:#7c5cff; --tv:#2fb8ff; --tabii:#ff6b6b; --sport:#f97316; --trt:#e8434f;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--txt);
+    font:15px/1.45 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+  a{color:inherit}
+  header{position:sticky;top:0;z-index:20;background:rgba(15,18,22,.92);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .bar{max-width:1180px;margin:0 auto;padding:14px 18px 10px;display:flex;
+    gap:14px;align-items:center;flex-wrap:wrap}
+  h1{font-size:19px;margin:0;font-weight:650;letter-spacing:.2px}
+  h1 span{color:var(--accent)}
+  .sub{color:var(--dim);font-size:12.5px;margin-top:2px}
+  .grow{flex:1}
+  button,select,input{font:inherit;color:var(--txt)}
+  .btn{background:var(--panel2);border:1px solid var(--line);border-radius:9px;
+    padding:8px 12px;cursor:pointer;transition:.15s}
+  .btn:hover{border-color:#3a4a60;background:#222c37}
+  .btn.primary{background:var(--accent);color:#062215;border-color:transparent;font-weight:650}
+  .btn.primary:hover{background:#4ee89b}
+  .btn:disabled{opacity:.5;cursor:default}
+  input[type=search]{background:var(--panel);border:1px solid var(--line);
+    border-radius:9px;padding:9px 12px;min-width:220px;outline:none}
+  input[type=search]:focus{border-color:#3a4a60}
+  .filters{max-width:1180px;margin:0 auto;padding:0 18px 12px;display:flex;
+    gap:8px;flex-wrap:wrap;align-items:center}
+  .chip{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);
+    background:var(--panel);border-radius:999px;padding:6px 12px;cursor:pointer;
+    font-size:13.5px;user-select:none}
+  .chip .dot{width:8px;height:8px;border-radius:50%;background:#3b4657}
+  .chip[data-on="1"]{background:var(--panel2);border-color:#3a4a60}
+  .chip[data-on="1"] .dot{background:var(--accent)}
+  .chip.b[data-on="1"] .dot{background:var(--bein)}
+  .chip.t[data-on="1"] .dot{background:var(--tv)}
+  .chip.a[data-on="1"] .dot{background:var(--tabii)}
+  .chip.s[data-on="1"] .dot{background:var(--sport)}
+  .chip.r[data-on="1"] .dot{background:var(--trt)}
+  select{background:var(--panel);border:1px solid var(--line);border-radius:9px;
+    padding:7px 10px;cursor:pointer}
+  main{max-width:1180px;margin:0 auto;padding:8px 18px 70px}
+  .monthhead{display:flex;align-items:baseline;gap:12px;margin:26px 0 10px;
+    padding-bottom:8px;border-bottom:1px solid var(--line)}
+  .monthhead h2{margin:0;font-size:16px;letter-spacing:.4px;text-transform:uppercase;color:var(--accent2)}
+  .monthhead .n{color:var(--dim);font-size:12.5px}
+  .day{margin:14px 0 4px}
+  .day h3{margin:0 0 6px;font-size:13px;color:var(--dim);font-weight:600;
+    letter-spacing:.3px;text-transform:uppercase}
+  .day h3 b{color:var(--txt);font-weight:650;margin-left:6px;text-transform:none}
+  .day.today h3 b{color:var(--accent)}
+  .row{display:grid;grid-template-columns:62px 1fr auto;gap:14px;align-items:center;
+    background:var(--panel);border:1px solid var(--line);border-left:3px solid #2a3546;
+    border-radius:10px;padding:10px 14px;margin-bottom:6px}
+  .row.b{border-left-color:var(--bein)}
+  .row.t{border-left-color:var(--tv)}
+  .row.a{border-left-color:var(--tabii)}
+  .row.s{border-left-color:var(--sport)}
+  .row.r{border-left-color:var(--trt)}
+  .time{font-variant-numeric:tabular-nums;font-weight:700;font-size:16px}
+  .time small{display:block;font-weight:400;font-size:11px;color:var(--dim)}
+  .name{font-weight:600}
+  .meta{color:var(--dim);font-size:12.5px;margin-top:2px;display:flex;gap:8px;flex-wrap:wrap}
+  .tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}
+  .tag{font-size:11px;padding:2px 7px;border-radius:6px;border:1px solid var(--line);color:#cfd8e3}
+  .tag.bein{background:rgba(124,92,255,.14);border-color:rgba(124,92,255,.45)}
+  .tag.tv{background:rgba(47,184,255,.14);border-color:rgba(47,184,255,.45)}
+  .tag.tabii{background:rgba(255,107,107,.14);border-color:rgba(255,107,107,.45)}
+  .tag.sport{background:rgba(249,115,22,.14);border-color:rgba(249,115,22,.45)}
+  .tag.trt{background:rgba(232,67,79,.14);border-color:rgba(232,67,79,.45)}
+  .tag.plain{background:rgba(255,255,255,.04)}
+  .acts{display:flex;gap:6px}
+  .ico{width:34px;height:34px;display:grid;place-items:center;border-radius:8px;
+    border:1px solid var(--line);background:var(--panel2);cursor:pointer;color:#b9c5d4;
+    text-decoration:none;font-size:15px}
+  .ico:hover{border-color:#3a4a60;color:#fff}
+  .empty{color:var(--dim);text-align:center;padding:60px 10px}
+  .tabs{display:flex;gap:4px;background:var(--panel);border:1px solid var(--line);
+    border-radius:11px;padding:3px}
+  .tab{background:transparent;border:0;border-radius:8px;padding:7px 13px;cursor:pointer;
+    color:var(--dim);font-size:13.5px;font-weight:600}
+  .tab:hover{color:var(--txt)}
+  .tab.on{background:var(--panel2);color:var(--txt);box-shadow:inset 0 0 0 1px #3a4a60}
+  .tsearch{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:18px 0 16px}
+  .tsearch input[type=search]{min-width:260px}
+  .switch{display:inline-flex;align-items:center;gap:7px;color:var(--dim);font-size:13.5px;
+    cursor:pointer;user-select:none}
+  .switch input{accent-color:#39d98a}
+  .tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:10px}
+  .tcard{display:flex;align-items:center;gap:11px;background:var(--panel);
+    border:1px solid var(--line);border-radius:11px;padding:11px 13px;cursor:pointer;
+    transition:.15s;text-align:left;color:inherit;width:100%}
+  .tcard:hover{border-color:#3a4a60;background:var(--panel2);transform:translateY(-1px)}
+  .tcard img,.tcard .ph{width:34px;height:34px;object-fit:contain;flex:none;border-radius:50%;
+    background:#0d1116;display:grid;place-items:center;font-size:15px;color:var(--dim)}
+  .tcard .tn{font-weight:650;line-height:1.2}
+  .tcard .tl{color:var(--dim);font-size:11.5px;margin-top:2px}
+  .tcard .tc{margin-left:auto;background:rgba(57,217,138,.12);color:#6ee7a8;
+    border:1px solid rgba(57,217,138,.35);border-radius:999px;font-size:11.5px;
+    padding:2px 8px;white-space:nowrap}
+  .thead{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:16px 0 6px}
+  .tinfo{display:flex;align-items:center;gap:10px}
+  .tinfo img{width:38px;height:38px;object-fit:contain}
+  .tinfo .n{font-weight:700;font-size:16px}
+  .tinfo .l{color:var(--dim);font-size:12.5px}
+  .past{opacity:.45}
+  .banner{background:linear-gradient(90deg,rgba(255,197,61,.1),transparent);
+    border:1px solid rgba(255,197,61,.3);border-radius:10px;padding:10px 14px;
+    margin:14px 0;font-size:13px;color:#f0dfae;display:none}
+  footer{max-width:1180px;margin:0 auto;padding:0 18px 40px;color:#63707f;font-size:12px}
+  dialog{border:1px solid var(--line);background:var(--panel);color:var(--txt);
+    border-radius:12px;max-width:620px;width:92%;padding:0}
+  dialog::backdrop{background:rgba(0,0,0,.6)}
+  .dlg{padding:18px 20px}
+  .dlg h3{margin:0 0 8px}
+  .dlg pre{background:#0c1015;border:1px solid var(--line);border-radius:8px;
+    padding:12px;overflow:auto;font-size:12px;max-height:320px;white-space:pre-wrap}
+  .dlg .foot{display:flex;justify-content:flex-end;gap:8px;margin-top:12px}
+  .row.live{box-shadow:0 0 0 1px rgba(57,217,138,.55),0 0 18px rgba(57,217,138,.12)}
+  .livepill{display:inline-block;font-size:11px;font-weight:700;color:#062215;background:var(--accent);
+    border-radius:999px;padding:1px 8px;margin-left:8px;vertical-align:middle;animation:pulse 1.6s infinite}
+  .soonpill{display:inline-block;font-size:11px;font-weight:700;color:#ffb3b4;background:rgba(255,77,79,.16);
+    border:1px solid rgba(255,77,79,.5);border-radius:999px;padding:1px 8px;margin-left:8px;vertical-align:middle}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.55}}
+  .fav{color:#3b4657;font-size:18px;line-height:1}
+  .fav.on,.tcard .fav.on{color:var(--accent2)}
+  .tcard .fav{margin-left:6px}
+  .favcard{display:flex;gap:10px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);
+    border-left:3px solid var(--accent2);border-radius:10px;padding:10px 14px;cursor:pointer;transition:.15s}
+  .favcard:hover{border-color:#3a4a60;background:var(--panel2)}
+  .favcard .ftime{font-weight:800;font-size:17px;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .favcard .ftime small{display:block;font-weight:400;font-size:11px;color:var(--dim)}
+  .favcard .fn{font-weight:650}
+  .favcard .fm{color:var(--dim);font-size:12.5px;margin-top:2px}
+  #favWrap{margin:14px 0 6px}
+  #favWrap h2{font-size:14px;margin:0 0 8px;color:var(--accent2);letter-spacing:.3px;text-transform:uppercase}
+  .favgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px}
+  .refreshing{pointer-events:none}
+  @media (max-width:640px){
+    .row{grid-template-columns:52px 1fr;gap:10px}
+    .acts{grid-column:1/-1;justify-content:flex-end}
+    .tsearch input[type=search]{min-width:0;flex:1}
+    .bar{gap:8px}
+    h1{font-size:16px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div>
+      <h1>Maç Takvimi <span>·</span> beIN Connect · TV+ · S Sport · TRT · tabii</h1>
+      <div class="sub" id="stamp">yükleniyor…</div>
+    </div>
+    <div class="grow"></div>
+    <div class="tabs" role="tablist">
+      <button class="tab" data-view="tv" role="tab">📺 Kanal Yayın Akışı</button>
+      <button class="tab" data-view="teams" role="tab">⚽ Takım Fikstürleri</button>
+    </div>
+    <input type="search" id="q" placeholder="Takım, lig veya kanal ara…">
+    <button class="btn primary" id="refresh">↻ Verileri güncelle</button>
+    <span id="refStatus" class="sub" style="display:none"></span>
+  </div>
+  <div class="filters" id="tvFilters">
+    <div class="chip b" data-f="bein" data-on="1"><span class="dot"></span>beIN Connect</div>
+    <div class="chip t" data-f="tv" data-on="1"><span class="dot"></span>TV+</div>
+    <div class="chip s" data-f="ssport" data-on="1"><span class="dot"></span>S Sport</div>
+    <div class="chip r" data-f="trt" data-on="1"><span class="dot"></span>TRT</div>
+    <div class="chip a" data-f="tabii" data-on="0"><span class="dot"></span>tabii</div>
+    <div class="chip" data-f="others" data-on="0"><span class="dot"></span>Diğer kanallar</div>
+    <div class="chip" id="favChip" data-on="0" title="Yalnız ★ ile işaretlediğin takımların maçları"><span class="dot"></span>★ Favoriler</div>
+    <select id="sport"><option value="">Tüm sporlar</option></select>
+    <select id="league"><option value="">Tüm ligler</option></select>
+    <select id="month"><option value="">Tüm aylar</option></select>
+  </div>
+</header>
+
+<main>
+  <div class="banner" id="banner"></div>
+
+  <!-- KATALOG: futbol takım fikstürleri -->
+  <section id="teamPanel" hidden>
+    <div class="tsearch">
+      <input type="search" id="teamQ" placeholder="Takım ara… (ör. Galatasaray)">
+      <select id="teamLeague"><option value="">Tüm ligler</option></select>
+      <label class="switch"><input type="checkbox" id="onlyNext" checked> Sadece yaklaşan maçlar</label>
+    </div>
+    <div id="teamGridWrap"><div class="tgrid" id="teamGrid"></div></div>
+    <div id="teamDetail" hidden>
+      <div class="thead">
+        <button class="btn" id="backTeams">← Takım listesi</button>
+        <div class="tinfo" id="teamInfo"></div>
+      </div>
+      <div id="teamList"></div>
+    </div>
+  </section>
+
+  <section id="favWrap" hidden><h2>★ Favori takımlarının yaklaşan maçları</h2><div class="favgrid" id="favGrid"></div></section>
+  <div id="list"></div>
+</main>
+
+<footer>
+  Kapsam: beIN Connect, TV+ (Turkcell TV+), S Sport / S Sport 2 / S Sport Plus, TRT 1 / TRT Spor / TRT Spor Yıldız, tabii.
+  “Takım Fikstürleri” kataloğu futbol takımlarının (Süper Lig, 1. Lig ve büyük Avrupa ligleri) 45 günlük fikstürüdür.
+  Veriler <b>sporekrani.com</b> kanal yayın akışlarından ve takım sayfalarından çekilir (her açılışta / “Verileri güncelle” ile).
+  Yayın saatleri Türkiye saatidir (GMT+3). Yayıncı son dakikada kanal/saat değiştirebilir —
+  maç günü beIN Connect / TV+ / tabii uygulamasından teyit etmek en sağlıklısıdır.
+</footer>
+
+<dialog id="dlg">
+  <div class="dlg">
+    <h3 id="dlgTitle">Veriler</h3>
+    <pre id="dlgBody"></pre>
+    <div class="foot"><button class="btn" id="dlgClose">Kapat</button></div>
+  </div>
+</dialog>
+
+<script>
+const LS_KEY = "macTakvimi.v2";
+const DEFAULTS = { bein:true, tv:true, ssport:true, trt:true, tabii:false, others:false };
+const saved = JSON.parse(localStorage.getItem(LS_KEY)||"{}");
+const state = {
+  data:null, q:"", sport:"", league:"", month:"",
+  view:"tv", teamQ:"", teamLeague:"", onlyNext:true, selectedTeam:null,
+  filters:{...DEFAULTS, ...(saved.filters||{})},
+  favOnly: !!saved.favOnly,
+  favTeams: new Set(saved.favTeams||[])
+};
+function persist(){
+  localStorage.setItem(LS_KEY, JSON.stringify({filters:state.filters, favOnly:state.favOnly, favTeams:[...state.favTeams]}));
+}
+function normTr(s){ return String(s||"").toLocaleLowerCase("tr").replace(/ı/g,"i"); }
+function isFavName(n){ return state.favTeams.has(normTr(n)); }
+function teamsOfMatch(name){
+  const parts = String(name||"").split(/\s+[-–—]\s+|\s+vs\.?\s+/i).map(x=>x.trim()).filter(Boolean);
+  return parts.length>=2 ? parts : [String(name||"").trim()];
+}
+function matchIsFav(ev){ return teamsOfMatch(ev.name).some(isFavName); }
+function toggleFav(name){
+  const k = normTr(name);
+  if(state.favTeams.has(k)) state.favTeams.delete(k); else state.favTeams.add(k);
+  persist(); renderAll();
+}
+const $ = s => document.querySelector(s);
+
+/* ---------- yardımcılar ---------- */
+const TR_DAYS = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+const TR_MONTHS = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
+const pad = n => String(n).padStart(2,"0");
+function trDate(iso){ const d=new Date(iso); return d; }
+function keyOf(d){ return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate()); }
+function todayKey(){ return keyOf(new Date()); }
+
+/* Bir yayın birden çok aboneliğe girebilir; satır rengi için tek bir
+   "ana etiket" seçilir (yayının kendi kanalına en yakın olan önce gelir). */
+function tagOf(ev){
+  const t = ev.tags || [];
+  if (t.includes("trt") || /^TRT/i.test(ev.channel)) return "trt";
+  if (t.includes("ssport") || /^S Sport/i.test(ev.channel)) return "ssport";
+  if (t.includes("tabii") || /tabii/i.test(ev.channel)) return "tabii";
+  if (t.includes("tv+")) return "tv";
+  if (t.includes("bein")) return "bein";
+  return "others";
+}
+const TAGS = {
+  tv:      {cls:"tv",      txt:"TV+"},
+  ssport:  {cls:"sport",   txt:"S Sport"},
+  trt:     {cls:"trt",     txt:"TRT"},
+  tabii:   {cls:"tabii",   txt:"tabii"},
+  bein:    {cls:"bein",    txt:"beIN Connect"},
+  others:  {cls:"plain",   txt:"Diğer"}
+};
+function tagLabel(ev){ return TAGS[tagOf(ev)]; }
+
+/* Bir yayının ait olduğu tüm abonelik etiketleri (rozet olarak gösterilir) */
+function badgeList(ev){
+  const t = ev.tags || [];
+  const out = [];
+  if (t.includes("bein")) out.push(TAGS.bein);
+  if (t.includes("tv+")) out.push(TAGS.tv);
+  if (t.includes("ssport")) out.push(TAGS.ssport);
+  if (t.includes("trt")) out.push(TAGS.trt);
+  if (t.includes("tabii")) out.push(TAGS.tabii);
+  if (!out.length) out.push(TAGS.others);
+  return out;
+}
+
+/* Aynı maçın birden çok kanalda yayını varsa tek satırda birleştir */
+function collapse(evs){
+  const groups = new Map();
+  for(const ev of evs){
+    const k = (ev.eventId || ev.id) + "|" + ev.iso + "|" + ev.name;
+    if(!groups.has(k)) groups.set(k, {...ev, channels:[], _tags:new Set()});
+    const g = groups.get(k);
+    if(!g.channels.includes(ev.channel)) g.channels.push(ev.channel);
+    (ev.tags||[]).forEach(x=>g._tags.add(x));
+  }
+  return [...groups.values()].map(g=>({...g, tags:[...g._tags]}));
+}
+
+/* ---------- veri ---------- */
+async function loadCached(){
+  try{
+    const r = await fetch("veri.json", {cache:"no-store"});
+    if(!r.ok) throw new Error("veri.json bulunamadı");
+    applyData(await r.json(), false);
+  }catch(e){
+    $("#list").innerHTML = '<div class="empty">Henüz veri yok.<br>'+
+      '“Verileri güncelle”ye bas ya da <code>python fetch.py</code> çalıştır.</div>';
+    $("#stamp").textContent = "veri yok";
+  }
+}
+
+let pollTimer = null;
+async function refresh(){
+  const btn = $("#refresh"); btn.disabled = true;
+  const old = btn.textContent; btn.textContent = "⏳ Güncelleniyor…";
+  const st = $("#refStatus"); st.style.display = ""; st.textContent = "kaynaktan çekiliyor…";
+  const t0 = Date.now();
+  try{
+    const r = await fetch("/api/refresh", {method:"POST"});
+    const j = await r.json();
+    if(!r.ok || j.error) throw new Error(j.error || ("HTTP "+r.status));
+    pollTimer = setInterval(async ()=>{
+      const sec = Math.round((Date.now()-t0)/1000);
+      st.textContent = "kaynaktan çekiliyor… " + sec + " sn";
+      try{
+        const s = await (await fetch("/api/status", {cache:"no-store"})).json();
+        if(s.running) return;
+        clearInterval(pollTimer); pollTimer = null;
+        btn.disabled = false; btn.textContent = old; st.style.display = "none";
+        if(s.ok === false){ banner("Güncelleme başarısız: "+(s.error||"bilinmeyen hata")+" — son kayıtlı veri gösteriliyor."); return; }
+        const d = await (await fetch("veri.json", {cache:"no-store"})).json();
+        applyData(d, true);
+        banner(d.errors && d.errors.length ? ("Bazı kaynaklar alınamadı ("+d.errors.length+"), eski verileri korundu: "+d.errors.slice(0,4).join(" · ")) : "");
+      }catch(e){ /* durum okunamadı: tekrar dene */ }
+    }, 2000);
+  }catch(e){
+    btn.disabled = false; btn.textContent = old; st.style.display = "none";
+    banner("Canlı güncelleme çalışmadı ("+e.message+"). "+
+      "Uygulama açıkken <code>MacTakvimi.exe</code> ile yenileyebilirsin; şu an son kayıtlı veri gösteriliyor.");
+  }
+}
+
+function banner(msg){
+  const b = $("#banner");
+  b.innerHTML = msg; b.style.display = msg ? "block" : "none";
+}
+
+function applyData(data, fromApi){
+  state.data = data;
+  const gen = new Date(data.generatedAt || Date.now());
+  $("#stamp").textContent =
+    `Son güncelleme: ${pad(gen.getDate())} ${TR_MONTHS[gen.getMonth()]} ${gen.getFullYear()} `+
+    `${pad(gen.getHours())}:${pad(gen.getMinutes())} · ${data.events.length} yayın · `+
+    `kaynak: ${data.source}${fromApi?" · canlı":""}`;
+  buildSelectors();
+  setView(state.view);
+}
+function renderAll(){ if(!state.data) return; renderFavStrip(); if(state.view==="teams") renderTeamView(); else render(); }
+
+/* ---------- filtre seçenekleri ---------- */
+function buildSelectors(){
+  const evs = state.data.events;
+  const sports = [...new Set(evs.map(e=>e.sport))].sort((a,b)=>a.localeCompare(b,"tr"));
+  const leagues = [...new Set(evs.map(e=>e.league))].sort((a,b)=>a.localeCompare(b,"tr"));
+  const months = [...new Set(evs.map(e=>{const d=new Date(e.iso);return d.getFullYear()+"-"+pad(d.getMonth()+1);}))].sort();
+
+  fill($("#sport"), sports, state.sport, "Tüm sporlar");
+  fill($("#league"), leagues, state.league, "Tüm ligler");
+  $("#month").innerHTML = '<option value="">Tüm aylar</option>' +
+    months.map(m=>{const [y,mo]=m.split("-");
+      return `<option value="${m}" ${state.month===m?"selected":""}>${TR_MONTHS[+mo-1]} ${y}</option>`;}).join("");
+}
+function fill(sel, arr, val, label){
+  sel.innerHTML = `<option value="">${label}</option>` +
+    arr.map(v=>`<option value="${v}" ${val===v?"selected":""}>${v}</option>`).join("");
+}
+
+/* ---------- listeleme ---------- */
+function visibleEvents(){
+  const q = state.q.toLocaleLowerCase("tr");
+  const sorted = state.data.events.filter(ev=>{
+    const tags = ev.tags && ev.tags.length ? ev.tags : ["others"];
+    if(!tags.some(t => state.filters[t])) return false;
+    if(state.favOnly && !matchIsFav(ev)) return false;
+    if(state.sport && ev.sport!==state.sport) return false;
+    if(state.league && ev.league!==state.league) return false;
+    if(state.month && ev.iso.slice(0,7)!==state.month) return false;
+    if(q){
+      const hay = (ev.name+" "+ev.league+" "+ev.channel+" "+ev.city).toLocaleLowerCase("tr");
+      if(!hay.includes(q)) return false;
+    }
+    return true;
+  }).sort((a,b)=> a.iso.localeCompare(b.iso) || a.channel.localeCompare(b.channel,"tr"));
+  return collapse(sorted);
+}
+
+/* ---------- katalog: futbol takımları ---------- */
+function teamsData(){
+  const d = state.data || {};
+  return (d.teams || []).filter(t => t.matchCount > 0 || t.leagues.length);
+}
+
+function renderTeamGrid(){
+  const teams = teamsData();
+  // lig seçenekleri
+  const leagues = [...new Set(teams.map(t=>t.league))].sort((a,b)=>a.localeCompare(b,"tr"));
+  const sel = $("#teamLeague");
+  if(sel.dataset.built !== leagues.join("|")){
+    sel.innerHTML = '<option value="">Tüm ligler</option>' + leagues.map(l=>
+      `<option value="${esc(l)}" ${state.teamLeague===l?"selected":""}>${esc(l)}</option>`).join("");
+    sel.dataset.built = leagues.join("|");
+  }
+  const q = state.teamQ.toLocaleLowerCase("tr");
+  const list = teams.filter(t =>
+    (!state.teamLeague || t.league===state.teamLeague) &&
+    (!q || t.name.toLocaleLowerCase("tr").includes(q))
+  );
+  const grid = $("#teamGrid");
+  if(!list.length){
+    grid.innerHTML = '<div class="empty">Takım bulunamadı.</div>';
+    return;
+  }
+  grid.innerHTML = list.map(t=>`
+    <button class="tcard" data-team="${esc(t.slug)}">
+      ${t.logo ? `<img src="${esc(t.logo)}" alt="" loading="lazy">` : '<div class="ph">⚽</div>'}
+      <div>
+        <div class="tn">${esc(t.name)}</div>
+        <div class="tl">${esc(t.league)}</div>
+      </div>
+      <span class="tc">${t.matchCount} maç</span>
+      <span class="fav ${isFavName(t.name)?"on":""}" data-fav="${esc(t.name)}" title="Favoriye ekle/çıkar">★</span>
+    </button>`).join("");
+  grid.querySelectorAll("[data-team]").forEach(el=>{
+    el.addEventListener("click", ()=>selectTeam(el.dataset.team));
+  });
+  bindStars(grid);
+}
+
+function selectTeam(slug){
+  state.selectedTeam = slug;
+  renderTeamView();
+}
+
+function renderTeamView(){
+  const teams = teamsData();
+  const t = teams.find(x=>x.slug===state.selectedTeam);
+  if(!t){
+    $("#teamDetail").hidden = true;
+    $("#teamGridWrap").style.display = "";
+    renderTeamGrid();
+    return;
+  }
+  $("#teamGridWrap").style.display = "none";
+  $("#teamDetail").hidden = false;
+  $("#teamInfo").innerHTML = `
+    ${t.logo ? `<img src="${esc(t.logo)}" alt="">` : '<span style="font-size:26px">⚽</span>'}
+    <div><div class="n">${esc(t.name)}</div>
+    <div class="l">${esc(t.league)} · ${t.matchCount} maç (45 gün)</div></div>
+    <a class="ico fav ${isFavName(t.name)?"on":""}" data-fav="${esc(t.name)}" title="Favoriye ekle/çıkar">★</a>`;
+  bindStars($("#teamInfo"));
+
+  const now = new Date(Date.now() - 3*3600e3);
+  let fx = (state.data.fixtures||[]).filter(f=>f.team===t.name);
+  if(state.onlyNext) fx = fx.filter(f=> new Date(f.iso) >= now);
+  // aynı maçın birden çok kanalını tek satırda birleştir
+  const groups = new Map();
+  for(const f of fx){
+    const k = f.eventId + "|" + f.iso;
+    if(!groups.has(k)) groups.set(k, {...f, channels:[], _tags:new Set()});
+    const g = groups.get(k);
+    if(!g.channels.includes(f.channel)) g.channels.push(f.channel);
+    (f.tags||[]).forEach(x=>g._tags.add(x));
+  }
+  const rows = [...groups.values()].map(g=>({...g, tags:[...g._tags]}))
+                 .sort((a,b)=>a.iso.localeCompare(b.iso));
+  const host = $("#teamList");
+  if(!rows.length){
+    host.innerHTML = '<div class="empty">Bu takım için kayıtlı yaklaşan futbol maçı yok.<br>'+
+      '“Sadece yaklaşan maçlar” işaretini kaldırıp tümünü görebilirsin.</div>';
+    return;
+  }
+  let html = "", lastMonth = "", lastDay = "";
+  for(const f of rows){
+    const d = new Date(f.iso);
+    const mk = d.getFullYear()+"-"+pad(d.getMonth()+1);
+    if(mk!==lastMonth){
+      lastMonth = mk;
+      html += `<div class="monthhead"><h2>${TR_MONTHS[d.getMonth()]} ${d.getFullYear()}</h2></div>`;
+      lastDay = "";
+    }
+    const dk = keyOf(d);
+    if(dk!==lastDay){
+      lastDay = dk;
+      html += `<div class="day ${dk===todayKey()?"today":""}"><h3>${TR_DAYS[d.getDay()]} · ${pad(d.getDate())} ${TR_MONTHS[d.getMonth()]}
+               <b>${dk===todayKey()?"bugün":""}</b></h3></div>`;
+    }
+    const home = f.home;
+    html += `<div class="row ${tagOf(f)}">
+      <div class="time">${pad(d.getHours())}:${pad(d.getMinutes())}<small>${d.getDate()} ${TR_MONTHS[d.getMonth()].slice(0,3)}</small></div>
+      <div>
+        <div class="name">${esc(f.name)} ${home?'<span class="tag plain" style="margin-left:6px">iç saha</span>':'<span class="tag plain" style="margin-left:6px">deplasman</span>'}</div>
+        <div class="meta">${esc([f.league, f.channels.join(" / "), f.stadium].filter(Boolean).join(" · "))}</div>
+        <div class="tags">${badgeList(f).map(b=>`<span class="tag ${b.cls}">${b.txt}</span>`).join("")}${platformShort(f.platforms)}</div>
+      </div>
+      <div class="acts">
+        <a class="ico" title="Takvime ekle (.ics)" data-fics="${esc(f.id)}">📅</a>
+        <a class="ico" title="Kaynak sayfa" href="${esc(f.url)}" target="_blank" rel="noopener">↗</a>
+      </div>
+    </div>`;
+  }
+  host.innerHTML = html;
+  host.querySelectorAll("[data-fics]").forEach(a=>a.addEventListener("click", ()=>downloadIcs(a.dataset.fics, true)));
+}
+
+function renderFavStrip(){
+  const wrap = $("#favWrap"), grid = $("#favGrid");
+  const show = state.view==="tv" && state.favTeams.size && !state.favOnly;
+  wrap.hidden = !show;
+  if(!show) return;
+  const now = new Date();
+  const seen = new Set();
+  const rows = (state.data.events||[]).filter(ev=>{
+    if(new Date(ev.iso) < new Date(now.getTime()-2*3600e3)) return false;
+    if(!matchIsFav(ev)) return false;
+    const k = (ev.eventId||ev.id)+"|"+ev.iso; if(seen.has(k)) return false; seen.add(k); return true;
+  }).sort((a,b)=>a.iso.localeCompare(b.iso)).slice(0,6);
+  if(!rows.length){ grid.innerHTML = '<div class="sub">Favori takımlarının yaklaşan maçı yok (45 günlük ufukta).</div>'; return; }
+  const chMap = {};
+  (state.data.events||[]).forEach(ev=>{ const k=(ev.eventId||ev.id)+"|"+ev.iso; (chMap[k]=chMap[k]||new Set()).add(ev.channel); });
+  grid.innerHTML = rows.map(ev=>{
+    const d = new Date(ev.iso), k=(ev.eventId||ev.id)+"|"+ev.iso;
+    return `<div class="favcard" data-goto="${esc(d.toISOString().slice(0,10))}" data-month="${ev.iso.slice(0,7)}">
+      <div class="ftime">${pad(d.getHours())}:${pad(d.getMinutes())}<small>${TR_DAYS[d.getDay()].slice(0,3)} ${d.getDate()} ${TR_MONTHS[d.getMonth()].slice(0,3)}</small></div>
+      <div><div class="fn">${esc(ev.name)}${livePill(d, now)}</div>
+      <div class="fm">${esc(ev.league)} · ${esc([...(chMap[k]||[])].join(" / "))}</div>
+      <div class="tags">${badgeList(ev).map(b=>`<span class="tag ${b.cls}">${b.txt}</span>`).join("")}</div></div>
+    </div>`;
+  }).join("");
+  grid.querySelectorAll("[data-goto]").forEach(el=>el.addEventListener("click", ()=>{
+    state.month = el.dataset.month; $("#month").value = state.month; render();
+    const target = [...document.querySelectorAll(".day h3")].find(h=>h.textContent.includes(String(+el.dataset.goto.slice(8,10))+" "+TR_MONTHS[+el.dataset.goto.slice(5,7)-1]));
+    if(target) target.scrollIntoView({behavior:"smooth", block:"start"});
+  }));
+}
+function setView(v){
+  state.view = v;
+  document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("on", t.dataset.view===v));
+  const isTeams = v==="teams";
+  $("#teamPanel").hidden = !isTeams;
+  $("#list").style.display = isTeams ? "none" : "";
+  $("#tvFilters").style.display = isTeams ? "none" : "";
+  $("#q").style.display = isTeams ? "none" : "";
+  renderFavStrip();
+  if(isTeams) renderTeamView(); else render();
+}
+
+function render(){
+  const evs = visibleEvents();
+  const host = $("#list");
+  if(!evs.length){
+    host.innerHTML = '<div class="empty">Bu filtrelerle yayın bulunamadı.<br>'+
+      'Filtreleri gevşetmeyi dene (ör. “TV+” veya “Diğer kanallar”).</div>';
+    return;
+  }
+  const now = new Date();
+  const today = todayKey();
+  let html = "", lastMonth = "", lastDay = "";
+  for(const ev of evs){
+    const d = trDate(ev.iso);
+    const mk = d.getFullYear()+"-"+pad(d.getMonth()+1);
+    if(mk !== lastMonth){
+      lastMonth = mk;
+      const n = evs.filter(e=>e.iso.slice(0,7)===mk).length;
+      html += `<div class="monthhead"><h2>${TR_MONTHS[d.getMonth()]} ${d.getFullYear()}</h2>
+               <span class="n">${n} yayın</span></div>`;
+      lastDay = "";
+    }
+    const dk = keyOf(d);
+    if(dk !== lastDay){
+      lastDay = dk;
+      const n = evs.filter(e=>e.iso.slice(0,10)===dk).length;
+      html += `<div class="day ${dk===today?"today":""}"><h3>${TR_DAYS[d.getDay()]} · ${pad(d.getDate())} ${TR_MONTHS[d.getMonth()]}
+               <b>${dk===today?"bugün":""}</b><span style="margin-left:8px;color:#5b6675">${n} yayın</span></h3></div>`;
+    }
+    html += rowHtml(ev, d, now);
+  }
+  host.innerHTML = html;
+  host.querySelectorAll("[data-ics]").forEach(a=>{
+    a.addEventListener("click", ()=>downloadIcs(a.dataset.ics));
+  });
+  bindStars(host);
+}
+
+function livePill(d, now){
+  const diff = (now - d)/60000;
+  if(diff >= 0 && diff <= 115) return '<span class="livepill">● CANLI</span>';
+  if(diff < 0 && diff >= -60) return `<span class="soonpill">${Math.round(-diff)} dk kaldı</span>`;
+  return "";
+}
+function favStars(ev){
+  const names = teamsOfMatch(ev.name);
+  if(names.length<2) return "";
+  return names.map(n=>`<a class="ico fav ${isFavName(n)?"on":""}" title="${esc(n)} — favoriye ekle/çıkar" data-fav="${esc(n)}">★</a>`).join("");
+}
+function bindStars(host){
+  host.querySelectorAll("[data-fav]").forEach(a=>a.addEventListener("click", e=>{ e.preventDefault(); toggleFav(a.dataset.fav); }));
+}
+function rowHtml(ev, d, now){
+  const tag = tagLabel(ev);
+  const past = d < new Date(now.getTime()-2*3600e3);
+  const time = `${pad(d.getHours())}:${pad(d.getMinutes())}`;
+  const chans = (ev.channels && ev.channels.length ? ev.channels : [ev.channel]).join(" / ");
+  const meta = [ev.league, chans, ev.city].filter(Boolean).join(" · ");
+  const pay = platformShort(ev.platforms);
+  const lp = past ? "" : livePill(d, now);
+  return `<div class="row ${tag.cls}${lp.includes("CANLI")?" live":""}" style="${past?"opacity:.45":""}">
+    <div class="time">${time}<small>${d.getDate()} ${TR_MONTHS[d.getMonth()].slice(0,3)}</small></div>
+    <div>
+      <div class="name">${esc(ev.name)}${lp}</div>
+      <div class="meta">${esc(meta)}</div>
+      <div class="tags">${badgeList(ev).map(b=>`<span class="tag ${b.cls}">${b.txt}</span>`).join("")}${pay}</div>
+    </div>
+    <div class="acts">
+      ${favStars(ev)}
+      <a class="ico" title="Takvime ekle (.ics)" data-ics="${esc(ev.id)}">📅</a>
+      <a class="ico" title="Kaynak sayfa" href="${esc(ev.url)}" target="_blank" rel="noopener">↗</a>
+    </div>
+  </div>`;
+}
+function platformShort(list){
+  if(!list || !list.length) return "";
+  const has = n => list.some(p => p.toLowerCase().includes(n));
+  const parts = [];
+  if(has("turkcell")) parts.push("TV+");
+  if(has("disney")) parts.push("Disney+");
+  if(has("digiturk") || has("web")) parts.push("beIN Connect");
+  if(!parts.length) parts.push(list.join(" / "));
+  return `<span class="tag plain">Platform: ${parts.join(" · ")}</span>`;
+}
+function esc(s){ return String(s??"").replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+
+/* ---------- takvim (.ics) ---------- */
+function downloadIcs(id, fromFixtures){
+  const pool = fromFixtures ? (state.data.fixtures||[]) : state.data.events;
+  const ev = pool.find(e=>e.id===id) || pool.find(e=>e.eventId===id);
+  if(!ev) return;
+  const chans = ev.channel || (ev.channels||[]).join(" / ");
+  const start = new Date(ev.iso);
+  const end = new Date(start.getTime() + 2*3600e3);
+  const f = dt => dt.getUTCFullYear()+pad(dt.getUTCMonth()+1)+pad(dt.getUTCDate())+
+                  "T"+pad(dt.getUTCHours())+pad(dt.getUTCMinutes())+"00Z";
+  const ics = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//MacTakvimi//TR",
+    "BEGIN:VEVENT",`UID:${ev.id}@mac-takvimi`,
+    `DTSTAMP:${f(new Date())}`,`DTSTART:${f(start)}`,`DTEND:${f(end)}`,
+    `SUMMARY:${ev.name} (${ev.league})`,
+    `DESCRIPTION:${chans} — ${(ev.platforms||[]).join(" / ")}`,
+    `LOCATION:${ev.stadium||""}`,"END:VEVENT","END:VCALENDAR"].join("\r\n");
+  const blob = new Blob([ics], {type:"text/calendar;charset=utf-8"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = ev.name.replace(/[^\wÀ-ž]+/g,"_")+".ics";
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(()=>{ URL.revokeObjectURL(url); a.remove(); }, 4000);
+}
+
+/* ---------- olaylar ---------- */
+document.querySelectorAll(".chip[data-f]").forEach(ch=>{
+  const f = ch.dataset.f;
+  const on = !!state.filters[f];
+  ch.dataset.on = on ? "1" : "0";
+  ch.addEventListener("click", ()=>{
+    state.filters[f] = ch.dataset.on !== "1";
+    ch.dataset.on = state.filters[f] ? "1" : "0";
+    persist();
+    render();
+  });
+});
+$("#favChip").dataset.on = state.favOnly ? "1" : "0";
+$("#favChip").addEventListener("click", ()=>{
+  state.favOnly = !state.favOnly; $("#favChip").dataset.on = state.favOnly ? "1" : "0";
+  persist(); renderFavStrip(); render();
+});
+$("#q").addEventListener("input", e=>{ state.q = e.target.value.trim(); render(); });
+$("#sport").addEventListener("change", e=>{ state.sport = e.target.value; render(); });
+$("#league").addEventListener("change", e=>{ state.league = e.target.value; render(); });
+$("#month").addEventListener("change", e=>{ state.month = e.target.value; render(); });
+$("#refresh").addEventListener("click", refresh);
+document.querySelectorAll(".tab").forEach(t=>t.addEventListener("click", ()=>setView(t.dataset.view)));
+$("#teamQ").addEventListener("input", e=>{ state.teamQ = e.target.value.trim(); state.selectedTeam=null; renderTeamView(); });
+$("#teamLeague").addEventListener("change", e=>{ state.teamLeague = e.target.value; state.selectedTeam=null; renderTeamView(); });
+$("#onlyNext").addEventListener("change", e=>{ state.onlyNext = e.target.checked; renderTeamView(); });
+$("#backTeams").addEventListener("click", ()=>{ state.selectedTeam=null; renderTeamView(); });
+$("#dlgClose").addEventListener("click", ()=>$("#dlg").close());
+
+document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("on", t.dataset.view==="tv"));
+loadCached();
+// canlı / kalan dakika rozetlerini ve favori şeridini dakikada bir tazele
+setInterval(()=>{ if(state.data) renderAll(); }, 60000);
+</script>
+</body>
+</html>
