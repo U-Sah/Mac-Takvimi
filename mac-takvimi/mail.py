@@ -465,7 +465,7 @@ def _load_user_env():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--to", default=DEFAULT_TO)
+    ap.add_argument("--to", default=os.environ.get("SMTP_TO") or DEFAULT_TO)
     ap.add_argument("--minutes", type=int, default=60)
     ap.add_argument("--data", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "veri.json"))
     ap.add_argument("--dry-run", action="store_true")
@@ -473,6 +473,10 @@ def main():
     ap.add_argument("--gun", default=None, help="YYYY-MM-DD (varsayılan: bugün)")
     ap.add_argument("--no-empty", action="store_true", help="maç yoksa e-posta gönderme")
     ap.add_argument("--check", action="store_true", help="SMTP girişini dene, gönderme")
+    ap.add_argument("--state-dir", default=None,
+                    help="günlük e-postanın 'bugün gönderildi' kaydını tutacağı klasör "
+                         "(varsayılan: veri.json'un yanındaki .state)")
+    ap.add_argument("--force", action="store_true", help="günlük e-posta bugün gönderilmiş olsa da tekrar gönder")
     a = ap.parse_args()
 
     if a.check:
@@ -496,6 +500,20 @@ def main():
             print("Maç yok — e-posta gönderilmedi (--no-empty).")
             return
 
+    # aynı gün ikinci kez günlük e-posta gönderme (GitHub yedek cron / elle tetikleme)
+    if (a.daily or a.gun) and not a.force and not a.dry_run:
+        state_dir = a.state_dir or os.path.join(os.path.dirname(os.path.abspath(a.data)), ".state")
+        try:
+            os.makedirs(state_dir, exist_ok=True)
+            marker = os.path.join(state_dir, "gunluk-%s.done" % datetime.now(TR).strftime("%Y-%m-%d"))
+            if os.path.exists(marker):
+                print("Bugünün günlük e-postası zaten gönderildi (%s) — tekrar gönderilmedi." % os.path.basename(marker))
+                return
+        except Exception:
+            marker = None
+    else:
+        marker = None
+
     if a.dry_run:
         print("Kime:", msg["To"])
         print("Konu:", msg["Subject"])
@@ -510,13 +528,26 @@ def main():
         return
 
     send_message(msg)
+    if marker:
+        try:
+            os.makedirs(os.path.dirname(os.path.abspath(marker)), exist_ok=True)
+            with open(marker, "w", encoding="utf-8") as f:
+                f.write(datetime.now(TR).isoformat())
+            print("İşaretlendi:", os.path.basename(marker))
+        except Exception as e:
+            print("Uyarı: durum dosyası yazılamadı (%s)" % e)
 
 
-def send_message(msg):
+def send_message(msg, marker=None):
     _load_user_env()
     user = os.environ.get("SMTP_USER")
     pw = (os.environ.get("SMTP_PASS") or "").replace(" ", "")
     if not user or not pw:
+        if os.environ.get("GITHUB_ACTIONS"):
+            sys.exit("SMTP_USER / SMTP_PASS tanımlı değil — e-posta gönderilemedi.\n"
+                     "GitHub'da: Settings > Secrets and variables > Actions > New repository secret ile "
+                     "SMTP_USER ve SMTP_PASS (Gmail uygulama şifresi) ekle; iş akışında env: altında "
+                     "${{ secrets.SMTP_USER }} / ${{ secrets.SMTP_PASS }} olarak geçir.")
         sys.exit("SMTP_USER / SMTP_PASS tanımlı değil — e-posta gönderilemedi.\n"
                  "Önce şu komutlarla tanımla (kalıcı, kullanıcı düzeyinde):\n"
                  '  setx SMTP_USER hesap@gmail.com\n  setx SMTP_PASS "uygulama-sifresi"')

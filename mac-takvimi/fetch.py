@@ -384,7 +384,15 @@ def main(days=None):
     if days is None:
         days = 45
         if "--days" in sys.argv:
-            days = int(sys.argv[sys.argv.index("--days") + 1])
+            # "--days 45" ve "--days=45" iki bicim de kabul edilir
+            arg = sys.argv[sys.argv.index("--days") + 1] if "--days" in sys.argv else ""
+            for a in sys.argv:
+                if a.startswith("--days="):
+                    arg = a.split("=", 1)[1]
+            try:
+                days = int(arg)
+            except (TypeError, ValueError):
+                days = 45
     horizon = datetime.now(TR) + timedelta(days=days)
 
     events, channels_meta, errors = {}, {}, []
