@@ -1,0 +1,35 @@
+name: Mac Takvimi - 1 saat kala bildirimi
+
+# 10:00-23:00 TR (07:00-20:00 UTC) arasi her 15 dakikada bir.
+# 1 saat icinde baslayan futbol maci yoksa e-posta GONDERILMEZ (--no-empty).
+on:
+  schedule:
+    - cron: "*/15 7-20 * * *"
+  workflow_dispatch: {}
+
+concurrency:
+  group: mac-takvimi-bildirim
+  cancel-in-progress: false
+
+jobs:
+  mail:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Veriyi cek
+        working-directory: mac-takvimi
+        run: python fetch.py --quick
+
+      - name: Bildirim e-postasi
+        working-directory: mac-takvimi
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          SMTP_TO: ${{ secrets.SMTP_TO }}
+        run: python mail.py --no-empty --to "${SMTP_TO:-ugursah@windowslive.com}"
