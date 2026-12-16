@@ -1,30 +1,10 @@
 {
- "generatedAt": "2026-12-16T13:10:07.921961+03:00",
+ "generatedAt": "2026-12-16T23:11:02.868902+03:00",
  "source": "sporekrani.com kanal yayın akışları ve takım fikstürleri",
  "horizonDays": 45,
  "channels": {
   "Bein Sports 1": {
    "name": "Bein Sports 1",
-   "platforms": [
-    "Digiturk",
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ]
-  },
-  "Bein Sports 2": {
-   "name": "Bein Sports 2",
-   "platforms": [
-    "Digiturk",
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ]
-  },
-  "Bein Sports 5": {
-   "name": "Bein Sports 5",
    "platforms": [
     "Digiturk",
     "Web"
@@ -50,8 +30,30 @@
     "trt"
    ]
   },
-  "Bein Sports Max 1": {
-   "name": "Bein Sports Max 1",
+  "Bein Sports 2": {
+   "name": "Bein Sports 2",
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ]
+  },
+  "beIN Sports Haber": {
+   "name": "beIN Sports Haber",
+   "platforms": [
+    "Digiturk",
+    "Kablo TV",
+    "Şifresiz",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ]
+  },
+  "Bein Sports 5": {
+   "name": "Bein Sports 5",
    "platforms": [
     "Digiturk",
     "Web"
@@ -177,18 +179,6 @@
     "tv+",
     "bein",
     "trt"
-   ]
-  },
-  "beIN Sports Haber": {
-   "name": "beIN Sports Haber",
-   "platforms": [
-    "Digiturk",
-    "Kablo TV",
-    "Şifresiz",
-    "Web"
-   ],
-   "tags": [
-    "bein"
    ]
   },
   "TRT Spor Yildiz": {
@@ -434,6 +424,27 @@
    "city": "Londra",
    "url": "https://www.sporekrani.com/502079/2026/12/16/j.rock-a.gawlas-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
    "iso": "2026-12-16T17:45:00+03:00"
+  },
+  {
+   "eventId": 502083,
+   "id": "502083-353",
+   "dt": "2026-12-16 19:00:00",
+   "name": "PSG - Mamelodi Sundowns",
+   "league": "FIFA Intercontinental Cup",
+   "sport": "Futbol",
+   "channel": "Bein Sports 2",
+   "channelId": 353,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Ahmed bin Ali",
+   "city": "Doha",
+   "url": "https://www.sporekrani.com/502083/2026/12/16/psg-mamelodi-sundowns-fifa-intercontinental-cup-hangi-kanalda",
+   "iso": "2026-12-16T19:00:00+03:00"
   },
   {
    "eventId": 501407,
@@ -1244,6 +1255,27 @@
   },
   {
    "eventId": 489834,
+   "id": "489834-353",
+   "dt": "2026-12-17 17:00:00",
+   "name": "Mardin 1969 - Sarıyer",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 2",
+   "channelId": 353,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "21 Kasım Şehir",
+   "city": "Mardin",
+   "url": "https://www.sporekrani.com/489834/2026/12/17/mardin-1969-sariyer-trendyol-1.-lig-hangi-kanalda",
+   "iso": "2026-12-17T17:00:00+03:00"
+  },
+  {
+   "eventId": 489834,
    "id": "489834-356",
    "dt": "2026-12-17 17:00:00",
    "name": "Mardin 1969 - Bandırmaspor",
@@ -1267,7 +1299,7 @@
    "eventId": 489834,
    "id": "489834-340",
    "dt": "2026-12-17 17:00:00",
-   "name": "Mardin 1969 - Bandırmaspor",
+   "name": "Mardin 1969 - Sarıyer",
    "league": "Trendyol 1. Lig",
    "sport": "Futbol",
    "channel": "TRT Spor",
@@ -1288,7 +1320,7 @@
    ],
    "stadium": "21 Kasım Şehir",
    "city": "Mardin",
-   "url": "https://www.sporekrani.com/489834/2026/12/17/mardin-1969-bandirmaspor-trendyol-1.-lig-hangi-kanalda",
+   "url": "https://www.sporekrani.com/489834/2026/12/17/mardin-1969-sariyer-trendyol-1.-lig-hangi-kanalda",
    "iso": "2026-12-17T17:00:00+03:00"
   },
   {
@@ -1899,6 +1931,29 @@
    "iso": "2026-12-18T19:00:00+03:00"
   },
   {
+   "eventId": 493835,
+   "id": "493835-346",
+   "dt": "2026-12-18 19:00:00",
+   "name": "Trabzonspor - Galatasaray MCT Technic",
+   "league": "Basketbol Süper Ligi",
+   "sport": "Basketbol",
+   "channel": "beIN Sports Haber",
+   "channelId": 346,
+   "platforms": [
+    "Digiturk",
+    "Kablo TV",
+    "Şifresiz",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Hayri Gür Spor Salonu",
+   "city": "Trabzon",
+   "url": "https://www.sporekrani.com/493835/2026/12/18/trabzonspor-galatasaray-mct-technic-basketbol-super-ligi-hangi-kanalda",
+   "iso": "2026-12-18T19:00:00+03:00"
+  },
+  {
    "eventId": 501424,
    "id": "501424-439",
    "dt": "2026-12-18 19:45:00",
@@ -2211,7 +2266,7 @@
    "eventId": 497520,
    "id": "497520-362",
    "dt": "2026-12-18 22:30:00",
-   "name": "Kizilyildiz - Beşiktaş",
+   "name": "Kizilyildiz - Beşiktaş Fuzul",
    "league": "Euroleague",
    "sport": "Basketbol",
    "channel": "S Sport",
@@ -2228,7 +2283,7 @@
    ],
    "stadium": "Aleksandar Nikolic Salonu",
    "city": "Belgrad",
-   "url": "https://www.sporekrani.com/497520/2026/12/18/kizilyildiz-besiktas-euroleague-hangi-kanalda",
+   "url": "https://www.sporekrani.com/497520/2026/12/18/kizilyildiz-besiktas-fuzul-euroleague-hangi-kanalda",
    "iso": "2026-12-18T22:30:00+03:00"
   },
   {
@@ -2256,7 +2311,7 @@
    "eventId": 497520,
    "id": "497520-363",
    "dt": "2026-12-18 22:30:00",
-   "name": "Kizilyildiz - Beşiktaş",
+   "name": "Kizilyildiz - Beşiktaş Fuzul",
    "league": "Euroleague",
    "sport": "Basketbol",
    "channel": "S Sport Plus",
@@ -2270,7 +2325,7 @@
    ],
    "stadium": "Aleksandar Nikolic Salonu",
    "city": "Belgrad",
-   "url": "https://www.sporekrani.com/497520/2026/12/18/kizilyildiz-besiktas-euroleague-hangi-kanalda",
+   "url": "https://www.sporekrani.com/497520/2026/12/18/kizilyildiz-besiktas-fuzul-euroleague-hangi-kanalda",
    "iso": "2026-12-18T22:30:00+03:00"
   },
   {
@@ -2602,6 +2657,29 @@
    "channelId": 899,
    "platforms": [
     "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Şehit Polis Recep Topaloğlu Spor Salonu",
+   "city": "Kocaeli",
+   "url": "https://www.sporekrani.com/493836/2026/12/19/korfez-basket-bursaspor-basketbol-super-ligi-hangi-kanalda",
+   "iso": "2026-12-19T13:00:00+03:00"
+  },
+  {
+   "eventId": 493836,
+   "id": "493836-346",
+   "dt": "2026-12-19 13:00:00",
+   "name": "Körfez Basket - Bursaspor",
+   "league": "Basketbol Süper Ligi",
+   "sport": "Basketbol",
+   "channel": "beIN Sports Haber",
+   "channelId": 346,
+   "platforms": [
+    "Digiturk",
+    "Kablo TV",
+    "Şifresiz",
     "Web"
    ],
    "tags": [
@@ -3153,26 +3231,6 @@
    "iso": "2026-12-19T18:00:00+03:00"
   },
   {
-   "eventId": 499143,
-   "id": "499143-351",
-   "dt": "2026-12-19 18:00:00",
-   "name": "Bournemouth - Coventry",
-   "league": "İngiltere Premier Lig",
-   "sport": "Futbol",
-   "channel": "Bein Sports beIN Connect",
-   "channelId": 351,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ],
-   "stadium": "Vitality",
-   "city": "Bournemouth",
-   "url": "https://www.sporekrani.com/499143/2026/12/19/bournemouth-coventry-ingiltere-premier-lig-hangi-kanalda",
-   "iso": "2026-12-19T18:00:00+03:00"
-  },
-  {
    "eventId": 499144,
    "id": "499144-351",
    "dt": "2026-12-19 18:00:00",
@@ -3210,6 +3268,26 @@
    "stadium": "Etihad",
    "city": "Manchester",
    "url": "https://www.sporekrani.com/499145/2026/12/19/manchester-city-hull-city-ingiltere-premier-lig-hangi-kanalda",
+   "iso": "2026-12-19T18:00:00+03:00"
+  },
+  {
+   "eventId": 499143,
+   "id": "499143-351",
+   "dt": "2026-12-19 18:00:00",
+   "name": "Bournemouth - Coventry",
+   "league": "İngiltere Premier Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports beIN Connect",
+   "channelId": 351,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Vitality",
+   "city": "Bournemouth",
+   "url": "https://www.sporekrani.com/499143/2026/12/19/bournemouth-coventry-ingiltere-premier-lig-hangi-kanalda",
    "iso": "2026-12-19T18:00:00+03:00"
   },
   {
@@ -4216,10 +4294,10 @@
    "iso": "2026-12-20T16:30:00+03:00"
   },
   {
-   "eventId": 499149,
-   "id": "499149-351",
+   "eventId": 499147,
+   "id": "499147-351",
    "dt": "2026-12-20 17:00:00",
-   "name": "Sunderland - Crystal Palace",
+   "name": "Brighton - Ipswich Town",
    "league": "İngiltere Premier Lig",
    "sport": "Futbol",
    "channel": "Bein Sports beIN Connect",
@@ -4230,9 +4308,9 @@
    "tags": [
     "bein"
    ],
-   "stadium": "Stadium of Light",
-   "city": "Sunderland",
-   "url": "https://www.sporekrani.com/499149/2026/12/20/sunderland-crystal-palace-ingiltere-premier-lig-hangi-kanalda",
+   "stadium": "Amex",
+   "city": "Brighton",
+   "url": "https://www.sporekrani.com/499147/2026/12/20/brighton-ipswich-town-ingiltere-premier-lig-hangi-kanalda",
    "iso": "2026-12-20T17:00:00+03:00"
   },
   {
@@ -4256,10 +4334,10 @@
    "iso": "2026-12-20T17:00:00+03:00"
   },
   {
-   "eventId": 499147,
-   "id": "499147-351",
+   "eventId": 499149,
+   "id": "499149-351",
    "dt": "2026-12-20 17:00:00",
-   "name": "Brighton - Ipswich Town",
+   "name": "Sunderland - Crystal Palace",
    "league": "İngiltere Premier Lig",
    "sport": "Futbol",
    "channel": "Bein Sports beIN Connect",
@@ -4270,9 +4348,9 @@
    "tags": [
     "bein"
    ],
-   "stadium": "Amex",
-   "city": "Brighton",
-   "url": "https://www.sporekrani.com/499147/2026/12/20/brighton-ipswich-town-ingiltere-premier-lig-hangi-kanalda",
+   "stadium": "Stadium of Light",
+   "city": "Sunderland",
+   "url": "https://www.sporekrani.com/499149/2026/12/20/sunderland-crystal-palace-ingiltere-premier-lig-hangi-kanalda",
    "iso": "2026-12-20T17:00:00+03:00"
   },
   {
@@ -7824,6 +7902,69 @@
    "city": "Diyarbakır",
    "url": "https://www.sporekrani.com/501542/2027/01/29/amedspor-kocaelispor-trendyol-super-lig-hangi-kanalda",
    "iso": "2027-01-29T20:00:00+03:00"
+  },
+  {
+   "eventId": 501543,
+   "id": "501543-352",
+   "dt": "2027-01-30 13:30:00",
+   "name": "Kasımpaşa - Çorum FK",
+   "league": "Trendyol Süper Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 1",
+   "channelId": 352,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Recep Tayyip Erdoğan",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/501543/2027/01/30/kasimpasa-corum-fk-trendyol-super-lig-hangi-kanalda",
+   "iso": "2027-01-30T13:30:00+03:00"
+  },
+  {
+   "eventId": 501544,
+   "id": "501544-352",
+   "dt": "2027-01-30 16:00:00",
+   "name": "Gençlerbirliği - Göztepe",
+   "league": "Trendyol Süper Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 1",
+   "channelId": 352,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Eryaman",
+   "city": "Ankara",
+   "url": "https://www.sporekrani.com/501544/2027/01/30/genclerbirligi-goztepe-trendyol-super-lig-hangi-kanalda",
+   "iso": "2027-01-30T16:00:00+03:00"
+  },
+  {
+   "eventId": 501545,
+   "id": "501545-352",
+   "dt": "2027-01-30 19:00:00",
+   "name": "İstanbul Başakşehir - Trabzonspor",
+   "league": "Trendyol Süper Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 1",
+   "channelId": 352,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "İstanbul Başakşehir Fatih Terim",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/501545/2027/01/30/istanbul-basaksehir-trabzonspor-trendyol-super-lig-hangi-kanalda",
+   "iso": "2027-01-30T19:00:00+03:00"
   }
  ],
  "teams": [
@@ -7879,8 +8020,8 @@
    "leagues": [
     "Trendyol 1. Lig"
    ],
-   "matchCount": 3,
-   "next": "2026-12-17T17:00:00+03:00"
+   "matchCount": 2,
+   "next": "2026-12-19T16:00:00+03:00"
   },
   {
    "slug": "barcelona",
@@ -8044,7 +8185,7 @@
    "leagues": [
     "Trendyol Süper Lig"
    ],
-   "matchCount": 3,
+   "matchCount": 4,
    "next": "2026-12-20T13:30:00+03:00"
   },
   {
@@ -8064,7 +8205,7 @@
    "leagues": [
     "Trendyol Süper Lig"
    ],
-   "matchCount": 3,
+   "matchCount": 4,
    "next": "2026-12-18T20:00:00+03:00"
   },
   {
@@ -8098,7 +8239,7 @@
    "leagues": [
     "Trendyol Süper Lig"
    ],
-   "matchCount": 3,
+   "matchCount": 4,
    "next": "2026-12-18T20:00:00+03:00"
   },
   {
@@ -8184,7 +8325,7 @@
    "slug": "psg",
    "name": "PSG",
    "league": "Fransa Ligue 1",
-   "logo": "https://img.sporekrani.com/teams/vT83Qm2l2szjSnqWfm2KAsDRlfizzRaQPwBTLDXN.png",
+   "logo": "https://img.sporekrani.com/teams/V4H7yH7E3GBuSO94SIr4WuLrfqCZsFEC5hMm5mWH.png",
    "leagues": [],
    "matchCount": 0,
    "next": ""
@@ -8220,8 +8361,8 @@
    "leagues": [
     "Trendyol 1. Lig"
    ],
-   "matchCount": 2,
-   "next": "2026-12-21T20:00:00+03:00"
+   "matchCount": 3,
+   "next": "2026-12-17T17:00:00+03:00"
   },
   {
    "slug": "trabzonspor",
@@ -8232,7 +8373,7 @@
     "Trendyol Süper Lig",
     "UEFA Avrupa Konferans Ligi"
    ],
-   "matchCount": 4,
+   "matchCount": 5,
    "next": "2026-12-17T23:00:00+03:00"
   },
   {
@@ -8254,7 +8395,7 @@
    "leagues": [
     "Trendyol Süper Lig"
    ],
-   "matchCount": 3,
+   "matchCount": 4,
    "next": "2026-12-20T13:30:00+03:00"
   },
   {
@@ -8276,7 +8417,7 @@
    "leagues": [
     "Trendyol Süper Lig"
    ],
-   "matchCount": 3,
+   "matchCount": 4,
    "next": "2026-12-19T16:00:00+03:00"
   },
   {
@@ -8395,6 +8536,59 @@
    "city": "Mardin",
    "url": "https://www.sporekrani.com/489834/2026/12/17/mardin-1969-bandirmaspor-trendyol-1.-lig-hangi-kanalda",
    "team": "Bandırmaspor",
+   "home": false,
+   "iso": "2026-12-17T17:00:00+03:00"
+  },
+  {
+   "eventId": 489834,
+   "id": "tsariyer-489834-340",
+   "dt": "2026-12-17 17:00:00",
+   "name": "Mardin 1969 - Sarıyer",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "TRT Spor",
+   "channelId": 340,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein",
+    "trt"
+   ],
+   "stadium": "21 Kasım Şehir",
+   "city": "Mardin",
+   "url": "https://www.sporekrani.com/489834/2026/12/17/mardin-1969-sariyer-trendyol-1.-lig-hangi-kanalda",
+   "team": "Sarıyer",
+   "home": false,
+   "iso": "2026-12-17T17:00:00+03:00"
+  },
+  {
+   "eventId": 489834,
+   "id": "tsariyer-489834-353",
+   "dt": "2026-12-17 17:00:00",
+   "name": "Mardin 1969 - Sarıyer",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 2",
+   "channelId": 353,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "21 Kasım Şehir",
+   "city": "Mardin",
+   "url": "https://www.sporekrani.com/489834/2026/12/17/mardin-1969-sariyer-trendyol-1.-lig-hangi-kanalda",
+   "team": "Sarıyer",
    "home": false,
    "iso": "2026-12-17T17:00:00+03:00"
   },
@@ -8654,6 +8848,29 @@
   },
   {
    "eventId": 501551,
+   "id": "tumraniyespor-501551-356",
+   "dt": "2026-12-18 20:00:00",
+   "name": "Bursaspor - Ümraniyespor",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports Max 1",
+   "channelId": 356,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Atatürk Spor Kompleksi Matlı",
+   "city": "Bursa",
+   "url": "https://www.sporekrani.com/501551/2026/12/18/bursaspor-umraniyespor-trendyol-1.-lig-hangi-kanalda",
+   "team": "Ümraniyespor",
+   "home": false,
+   "iso": "2026-12-18T20:00:00+03:00"
+  },
+  {
+   "eventId": 501551,
    "id": "tumraniyespor-501551-351",
    "dt": "2026-12-18 20:00:00",
    "name": "Bursaspor - Ümraniyespor",
@@ -8778,6 +8995,29 @@
   },
   {
    "eventId": 501552,
+   "id": "tbatman-petrol-501552-353",
+   "dt": "2026-12-19 13:30:00",
+   "name": "Batman Petrol - Antalyaspor",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 2",
+   "channelId": 353,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Batman Şehir",
+   "city": "Batman",
+   "url": "https://www.sporekrani.com/501552/2026/12/19/batman-petrol-antalyaspor-trendyol-1.-lig-hangi-kanalda",
+   "team": "Batman Petrol",
+   "home": true,
+   "iso": "2026-12-19T13:30:00+03:00"
+  },
+  {
+   "eventId": 501552,
    "id": "tbatman-petrol-501552-351",
    "dt": "2026-12-19 13:30:00",
    "name": "Batman Petrol - Antalyaspor",
@@ -8868,6 +9108,29 @@
     "tv+",
     "bein",
     "trt"
+   ],
+   "stadium": "Esenler Erokspor",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/501554/2026/12/19/esenler-erokspor-bandirmaspor-trendyol-1.-lig-hangi-kanalda",
+   "team": "Bandırmaspor",
+   "home": false,
+   "iso": "2026-12-19T16:00:00+03:00"
+  },
+  {
+   "eventId": 501554,
+   "id": "tbandirmaspor-501554-353",
+   "dt": "2026-12-19 16:00:00",
+   "name": "Esenler Erokspor - Bandırmaspor",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 2",
+   "channelId": 353,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
    ],
    "stadium": "Esenler Erokspor",
    "city": "İstanbul",
@@ -11586,8 +11849,161 @@
    "team": "Kocaelispor",
    "home": false,
    "iso": "2027-01-29T20:00:00+03:00"
+  },
+  {
+   "eventId": 501543,
+   "id": "tkasimpasa-501543-352",
+   "dt": "2027-01-30 13:30:00",
+   "name": "Kasımpaşa - Çorum FK",
+   "league": "Trendyol Süper Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 1",
+   "channelId": 352,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Recep Tayyip Erdoğan",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/501543/2027/01/30/kasimpasa-corum-fk-trendyol-super-lig-hangi-kanalda",
+   "team": "Kasımpaşa",
+   "home": true,
+   "iso": "2027-01-30T13:30:00+03:00"
+  },
+  {
+   "eventId": 501543,
+   "id": "tcorum-fk-501543-352",
+   "dt": "2027-01-30 13:30:00",
+   "name": "Kasımpaşa - Çorum FK",
+   "league": "Trendyol Süper Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 1",
+   "channelId": 352,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Recep Tayyip Erdoğan",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/501543/2027/01/30/kasimpasa-corum-fk-trendyol-super-lig-hangi-kanalda",
+   "team": "Çorum FK",
+   "home": false,
+   "iso": "2027-01-30T13:30:00+03:00"
+  },
+  {
+   "eventId": 501544,
+   "id": "tgenclerbirligi-501544-352",
+   "dt": "2027-01-30 16:00:00",
+   "name": "Gençlerbirliği - Göztepe",
+   "league": "Trendyol Süper Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 1",
+   "channelId": 352,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Eryaman",
+   "city": "Ankara",
+   "url": "https://www.sporekrani.com/501544/2027/01/30/genclerbirligi-goztepe-trendyol-super-lig-hangi-kanalda",
+   "team": "Gençlerbirliği",
+   "home": true,
+   "iso": "2027-01-30T16:00:00+03:00"
+  },
+  {
+   "eventId": 501544,
+   "id": "tgoztepe-501544-352",
+   "dt": "2027-01-30 16:00:00",
+   "name": "Gençlerbirliği - Göztepe",
+   "league": "Trendyol Süper Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 1",
+   "channelId": 352,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Eryaman",
+   "city": "Ankara",
+   "url": "https://www.sporekrani.com/501544/2027/01/30/genclerbirligi-goztepe-trendyol-super-lig-hangi-kanalda",
+   "team": "Göztepe",
+   "home": false,
+   "iso": "2027-01-30T16:00:00+03:00"
+  },
+  {
+   "eventId": 501545,
+   "id": "ttrabzonspor-501545-352",
+   "dt": "2027-01-30 19:00:00",
+   "name": "İstanbul Başakşehir - Trabzonspor",
+   "league": "Trendyol Süper Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 1",
+   "channelId": 352,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "İstanbul Başakşehir Fatih Terim",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/501545/2027/01/30/istanbul-basaksehir-trabzonspor-trendyol-super-lig-hangi-kanalda",
+   "team": "Trabzonspor",
+   "home": false,
+   "iso": "2027-01-30T19:00:00+03:00"
+  },
+  {
+   "eventId": 501545,
+   "id": "tistanbul-basaksehir-501545-352",
+   "dt": "2027-01-30 19:00:00",
+   "name": "İstanbul Başakşehir - Trabzonspor",
+   "league": "Trendyol Süper Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 1",
+   "channelId": 352,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "İstanbul Başakşehir Fatih Terim",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/501545/2027/01/30/istanbul-basaksehir-trabzonspor-trendyol-super-lig-hangi-kanalda",
+   "team": "İstanbul Başakşehir",
+   "home": true,
+   "iso": "2027-01-30T19:00:00+03:00"
   }
  ],
  "errors": [],
- "notifications": []
+ "notifications": [
+  {
+   "name": "L.Humphries - O.Bates",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "iso": "2026-12-16T23:30:00+03:00",
+   "minutes": 19,
+   "channels": [
+    "S Sport Plus"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ]
+  }
+ ]
 }
