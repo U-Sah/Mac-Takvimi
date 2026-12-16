@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T02:00:59.558074+03:00",
+ "generatedAt": "2026-12-16T13:10:07.921961+03:00",
  "source": "sporekrani.com kanal yayın akışları ve takım fikstürleri",
  "horizonDays": 45,
  "channels": {
@@ -327,7 +327,7 @@
    "eventId": 501405,
    "id": "501405-363",
    "dt": "2026-12-16 15:30:00",
-   "name": "Yayın 3",
+   "name": "S.Bialecki - C.Perez",
    "league": "PDC Dünya Dart Şampiyonasi",
    "sport": "Dart",
    "channel": "S Sport Plus",
@@ -341,7 +341,7 @@
    ],
    "stadium": "Alexandra Palace",
    "city": "Londra",
-   "url": "https://www.sporekrani.com/501405/2026/12/16/yayin-3-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "url": "https://www.sporekrani.com/501405/2026/12/16/s.bialecki-c.perez-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
    "iso": "2026-12-16T15:30:00+03:00"
   },
   {
@@ -371,6 +371,69 @@
    "city": "İstanbul",
    "url": "https://www.sporekrani.com/501909/2026/12/16/euroleague-mac-ozetleri-hangi-kanalda",
    "iso": "2026-12-16T15:30:00+03:00"
+  },
+  {
+   "eventId": 502077,
+   "id": "502077-363",
+   "dt": "2026-12-16 16:15:00",
+   "name": "R.Owen - D.Cameron",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Alexandra Palace",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/502077/2026/12/16/r.owen-d.cameron-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-16T16:15:00+03:00"
+  },
+  {
+   "eventId": 502078,
+   "id": "502078-363",
+   "dt": "2026-12-16 17:00:00",
+   "name": "K.Doets - D.Herberg",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Alexandra Palace",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/502078/2026/12/16/k.doets-d.herberg-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-16T17:00:00+03:00"
+  },
+  {
+   "eventId": 502079,
+   "id": "502079-363",
+   "dt": "2026-12-16 17:45:00",
+   "name": "J.Rock - A.Gawlas",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Alexandra Palace",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/502079/2026/12/16/j.rock-a.gawlas-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-16T17:45:00+03:00"
   },
   {
    "eventId": 501407,
@@ -662,7 +725,7 @@
    "eventId": 501410,
    "id": "501410-363",
    "dt": "2026-12-16 22:00:00",
-   "name": "Yayın 4",
+   "name": "K.Sedlacek - D.Munyua",
    "league": "PDC Dünya Dart Şampiyonasi",
    "sport": "Dart",
    "channel": "S Sport Plus",
@@ -676,7 +739,7 @@
    ],
    "stadium": "Alexandra Palace",
    "city": "Londra",
-   "url": "https://www.sporekrani.com/501410/2026/12/16/yayin-4-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "url": "https://www.sporekrani.com/501410/2026/12/16/k.sedlacek-d.munyua-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
    "iso": "2026-12-16T22:00:00+03:00"
   },
   {
@@ -791,6 +854,27 @@
    "iso": "2026-12-16T22:30:00+03:00"
   },
   {
+   "eventId": 502080,
+   "id": "502080-363",
+   "dt": "2026-12-16 22:45:00",
+   "name": "R.vBarneveld - G.Hayter",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Alexandra Palace",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/502080/2026/12/16/r.vbarneveld-g.hayter-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-16T22:45:00+03:00"
+  },
+  {
    "eventId": 501412,
    "id": "501412-363",
    "dt": "2026-12-16 23:00:00",
@@ -859,6 +943,48 @@
    "city": "Naples",
    "url": "https://www.sporekrani.com/501859/2026/12/16/napoli-fiorentina-italya-kupasi-hangi-kanalda",
    "iso": "2026-12-16T23:00:00+03:00"
+  },
+  {
+   "eventId": 502081,
+   "id": "502081-363",
+   "dt": "2026-12-16 23:30:00",
+   "name": "L.Humphries - O.Bates",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Alexandra Palace",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/502081/2026/12/16/l.humphries-o.bates-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-16T23:30:00+03:00"
+  },
+  {
+   "eventId": 502082,
+   "id": "502082-363",
+   "dt": "2026-12-17 00:15:00",
+   "name": "N.Springer - T.Bissel",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Alexandra Palace",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/502082/2026/12/17/n.springer-t.bissel-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-17T00:15:00+03:00"
   },
   {
    "eventId": 494961,
@@ -1263,7 +1389,7 @@
     "bein",
     "trt"
    ],
-   "stadium": "Burhan Felek Spor Salonu",
+   "stadium": "Eczacıbaşı Spor Kulübü Hdı Sigorta Spor Salonu",
    "city": "İstanbul",
    "url": "https://www.sporekrani.com/500004/2026/12/17/eczacibasi-scandicci-cev-kadinlar-sampiyonlar-ligi-hangi-kanalda",
    "iso": "2026-12-17T20:00:00+03:00"
@@ -1464,8 +1590,8 @@
     "bein",
     "trt"
    ],
-   "stadium": "Monza Arena",
-   "city": "Monza",
+   "stadium": "Milano-allianz Cloud",
+   "city": "Milano",
    "url": "https://www.sporekrani.com/500005/2026/12/17/vero-volley-monza-fenerbahce-medicana-cev-kadinlar-sampiyonlar-ligi-hangi-kanalda",
    "iso": "2026-12-17T22:30:00+03:00"
   },
@@ -6791,6 +6917,34 @@
    "city": "Afyonkarahisar",
    "url": "https://www.sporekrani.com/502003/2027/01/05/afyon-bld.-eczacibasi-tvf-sultanlar-ligi-hangi-kanalda",
    "iso": "2027-01-05T16:00:00+03:00"
+  },
+  {
+   "eventId": 502076,
+   "id": "502076-340",
+   "dt": "2027-01-06 17:00:00",
+   "name": "Vakifbank - Fenerbahçe Medicana",
+   "league": "TVF Sultanlar Ligi",
+   "sport": "Voleybol",
+   "channel": "TRT Spor",
+   "channelId": 340,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein",
+    "trt"
+   ],
+   "stadium": "Vakıfbank Spor Sarayı",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/502076/2027/01/06/vakifbank-fenerbahce-medicana-tvf-sultanlar-ligi-hangi-kanalda",
+   "iso": "2027-01-06T17:00:00+03:00"
   },
   {
    "eventId": 501561,
