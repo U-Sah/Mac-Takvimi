@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T18:39:28.624480+03:00",
+ "generatedAt": "2026-12-17T23:21:59.167726+03:00",
  "source": "sporekrani.com kanal yayın akışları ve takım fikstürleri",
  "horizonDays": 45,
  "channels": {
@@ -628,27 +628,6 @@
    "stadium": "21 Kasım Şehir",
    "city": "Mardin",
    "url": "https://www.sporekrani.com/489834/2026/12/17/mardin-1969-sariyer-trendyol-1.-lig-hangi-kanalda",
-   "iso": "2026-12-17T17:00:00+03:00"
-  },
-  {
-   "eventId": 489834,
-   "id": "489834-356",
-   "dt": "2026-12-17 17:00:00",
-   "name": "Mardin 1969 - Bandırmaspor",
-   "league": "Trendyol 1. Lig",
-   "sport": "Futbol",
-   "channel": "Bein Sports Max 1",
-   "channelId": 356,
-   "platforms": [
-    "Digiturk",
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ],
-   "stadium": "21 Kasım Şehir",
-   "city": "Mardin",
-   "url": "https://www.sporekrani.com/489834/2026/12/17/mardin-1969-bandirmaspor-trendyol-1.-lig-hangi-kanalda",
    "iso": "2026-12-17T17:00:00+03:00"
   },
   {
@@ -4675,6 +4654,33 @@
   },
   {
    "eventId": 501442,
+   "id": "501442-1118",
+   "dt": "2026-12-20 16:30:00",
+   "name": "3'üncülük",
+   "league": "FiVB Erkekler Kulüpler Şampiyonasi",
+   "sport": "Voleybol",
+   "channel": "HT Spor",
+   "channelId": 1118,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Tivibu",
+    "Kablo TV",
+    "Turkcell TV+",
+    "Web",
+    "Şifresiz"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "DMD Arena Częstochowa",
+   "city": "Częstochowa",
+   "url": "https://www.sporekrani.com/501442/2026/12/20/3unculuk-3unculuk-fivb-erkekler-kulupler-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-20T16:30:00+03:00"
+  },
+  {
+   "eventId": 501442,
    "id": "501442-363",
    "dt": "2026-12-20 16:30:00",
    "name": "3'üncülük",
@@ -5312,6 +5318,33 @@
    "city": "Berlin",
    "url": "https://www.sporekrani.com/499035/2026/12/20/union-berlin-hoffenheim-almanya-bundesliga-hangi-kanalda",
    "iso": "2026-12-20T19:30:00+03:00"
+  },
+  {
+   "eventId": 501445,
+   "id": "501445-1118",
+   "dt": "2026-12-20 20:00:00",
+   "name": "Final",
+   "league": "FiVB Erkekler Kulüpler Şampiyonasi",
+   "sport": "Voleybol",
+   "channel": "HT Spor",
+   "channelId": 1118,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Tivibu",
+    "Kablo TV",
+    "Turkcell TV+",
+    "Web",
+    "Şifresiz"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "DMD Arena Częstochowa",
+   "city": "Częstochowa",
+   "url": "https://www.sporekrani.com/501445/2026/12/20/final-final-fivb-erkekler-kulupler-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-20T20:00:00+03:00"
   },
   {
    "eventId": 499110,
@@ -9647,6 +9680,27 @@
    "city": "Samsun",
    "url": "https://www.sporekrani.com/501547/2027/01/31/samsunspor-c.rizespor-trendyol-super-lig-hangi-kanalda",
    "iso": "2027-01-31T16:00:00+03:00"
+  },
+  {
+   "eventId": 501549,
+   "id": "501549-352",
+   "dt": "2027-01-31 19:00:00",
+   "name": "Galatasaray - Erzurumspor",
+   "league": "Trendyol Süper Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 1",
+   "channelId": 352,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Rams Park",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/501549/2027/01/31/galatasaray-erzurumspor-trendyol-super-lig-hangi-kanalda",
+   "iso": "2027-01-31T19:00:00+03:00"
   }
  ],
  "teams": [
@@ -9656,9 +9710,10 @@
    "league": "Trendyol Süper Lig",
    "logo": "",
    "leagues": [
-    "Trendyol Süper Lig"
+    "Trendyol Süper Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 3,
+   "matchCount": 4,
    "next": "2026-12-19T19:00:00+03:00"
   },
   {
@@ -9667,9 +9722,10 @@
    "league": "Trendyol Süper Lig",
    "logo": "https://img.sporekrani.com/teams/6tysH2wYQ1v9IuI7O08RkwVRJ9t5t9Yot5hLFWo3.png",
    "leagues": [
-    "Trendyol Süper Lig"
+    "Trendyol Süper Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 4,
+   "matchCount": 5,
    "next": "2026-12-18T20:00:00+03:00"
   },
   {
@@ -9700,9 +9756,10 @@
    "league": "Trendyol 1. Lig",
    "logo": "https://img.sporekrani.com/teams/eCMSnOYhdkN1g2KIVMtcLZYKjyzxUghS4LzkHirS.png",
    "leagues": [
-    "Trendyol 1. Lig"
+    "Trendyol 1. Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 2,
+   "matchCount": 3,
    "next": "2026-12-19T16:00:00+03:00"
   },
   {
@@ -9744,9 +9801,10 @@
    "league": "Trendyol Süper Lig",
    "logo": "https://img.sporekrani.com/teams/hjwf6LDOSDAe5pAVEstDbWRaZVrnr6Ve7GgY3x8A.png",
    "leagues": [
-    "Trendyol Süper Lig"
+    "Trendyol Süper Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 3,
+   "matchCount": 4,
    "next": "2026-12-20T19:00:00+03:00"
   },
   {
@@ -9777,9 +9835,10 @@
    "league": "Trendyol 1. Lig",
    "logo": "https://img.sporekrani.com/teams/9SxJfsPRCG6sknLMbGM35rTW2eE6CKAl3MgHN0aU.png",
    "leagues": [
-    "Trendyol 1. Lig"
+    "Trendyol 1. Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 2,
+   "matchCount": 3,
    "next": "2026-12-18T20:00:00+03:00"
   },
   {
@@ -9799,9 +9858,10 @@
    "league": "Trendyol Süper Lig",
    "logo": "https://img.sporekrani.com/teams/nl7AiwO2FssDa5jVO0394Bo1w4GIbsuHiArFtWoc.png",
    "leagues": [
-    "Trendyol Süper Lig"
+    "Trendyol Süper Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 3,
+   "matchCount": 5,
    "next": "2026-12-19T16:00:00+03:00"
   },
   {
@@ -9821,9 +9881,10 @@
    "league": "Trendyol 1. Lig",
    "logo": "https://img.sporekrani.com/teams/EqvXt5CRy7JCwQzYU6FAM2enNFXW4uOG6egqHmhx.png",
    "leagues": [
-    "Trendyol 1. Lig"
+    "Trendyol 1. Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 2,
+   "matchCount": 3,
    "next": "2026-12-19T19:00:00+03:00"
   },
   {
@@ -9833,9 +9894,10 @@
    "logo": "https://img.sporekrani.com/teams/v5HDBvsjiEUsYChq03Jk2EbrNXDHiHvLOdMI6fHR.png",
    "leagues": [
     "TFF Elit U15 Ligi",
-    "Trendyol Süper Lig"
+    "Trendyol Süper Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 5,
+   "matchCount": 6,
    "next": "2026-12-17T15:00:00+03:00"
   },
   {
@@ -9844,9 +9906,10 @@
    "league": "Trendyol Süper Lig",
    "logo": "https://img.sporekrani.com/teams/kQjcQgoD1dzpUesOm4f5dSPaJETNm3RPx7NjPaab.png",
    "leagues": [
-    "Trendyol Süper Lig"
+    "Trendyol Süper Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 3,
+   "matchCount": 5,
    "next": "2026-12-19T19:00:00+03:00"
   },
   {
@@ -9855,9 +9918,10 @@
    "league": "Trendyol Süper Lig",
    "logo": "https://img.sporekrani.com/teams/OyVQ6xMfeEGgedf8cCbSt2te2HbtJfo7Xg1KwtIc.png",
    "leagues": [
-    "Trendyol Süper Lig"
+    "Trendyol Süper Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 4,
+   "matchCount": 5,
    "next": "2026-12-20T16:00:00+03:00"
   },
   {
@@ -9866,9 +9930,10 @@
    "league": "Trendyol Süper Lig",
    "logo": "https://img.sporekrani.com/teams/KlRsFgW5XWpxdPoNf5JCGYFMMxDMdJUBroZOkwYW.png",
    "leagues": [
-    "Trendyol Süper Lig"
+    "Trendyol Süper Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 4,
+   "matchCount": 5,
    "next": "2026-12-20T13:30:00+03:00"
   },
   {
@@ -9886,9 +9951,10 @@
    "league": "Trendyol Süper Lig",
    "logo": "https://img.sporekrani.com/teams/rhkDWoLnwf05KJH0QnbHiFAs9dgUhkE0o7J3pQud.png",
    "leagues": [
-    "Trendyol Süper Lig"
+    "Trendyol Süper Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 4,
+   "matchCount": 5,
    "next": "2026-12-18T20:00:00+03:00"
   },
   {
@@ -9921,9 +9987,10 @@
    "league": "Trendyol Süper Lig",
    "logo": "https://img.sporekrani.com/teams/QlVJzMbt9McYn8WogFGsMHyHHjixg3LpnPWSVIOy.png",
    "leagues": [
-    "Trendyol Süper Lig"
+    "Trendyol Süper Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 4,
+   "matchCount": 5,
    "next": "2026-12-18T20:00:00+03:00"
   },
   {
@@ -9943,9 +10010,10 @@
    "league": "Trendyol Süper Lig",
    "logo": "https://img.sporekrani.com/teams/E5z8Bn4qWHNHmPLyXFt7tPQ1hakiwTMvrJsJoTAt.png",
    "leagues": [
-    "Trendyol Süper Lig"
+    "Trendyol Süper Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 4,
+   "matchCount": 5,
    "next": "2026-12-21T20:00:00+03:00"
   },
   {
@@ -9954,9 +10022,10 @@
    "league": "Trendyol Süper Lig",
    "logo": "https://img.sporekrani.com/teams/rrtsbcfkWv3ZkcOrUqjBySbDKkOgnZ4ntn0PfJeh.png",
    "leagues": [
-    "Trendyol Süper Lig"
+    "Trendyol Süper Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 4,
+   "matchCount": 5,
    "next": "2026-12-19T13:30:00+03:00"
   },
   {
@@ -10032,9 +10101,10 @@
    "league": "Trendyol Süper Lig",
    "logo": "https://img.sporekrani.com/teams/8Jp58CuzBxNnoszxM45sBKCAGuwyyp14LKmzBFsM.png",
    "leagues": [
-    "Trendyol Süper Lig"
+    "Trendyol Süper Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 4,
+   "matchCount": 5,
    "next": "2026-12-20T16:00:00+03:00"
   },
   {
@@ -10055,9 +10125,10 @@
    "logo": "https://img.sporekrani.com/teams/du8xrhC2p6tNr2lBt0EpxnnyUp94NYKETlbvtfqe.png",
    "leagues": [
     "Trendyol Süper Lig",
-    "UEFA Avrupa Konferans Ligi"
+    "UEFA Avrupa Konferans Ligi",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 5,
+   "matchCount": 6,
    "next": "2026-12-17T23:00:00+03:00"
   },
   {
@@ -10066,9 +10137,10 @@
    "league": "Trendyol Süper Lig",
    "logo": "https://img.sporekrani.com/teams/waQK8xTE7bph6TcQIzdIgIgyXNSKXSd9FDuqjNWh.png",
    "leagues": [
-    "Trendyol Süper Lig"
+    "Trendyol Süper Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 4,
+   "matchCount": 5,
    "next": "2026-12-20T19:00:00+03:00"
   },
   {
@@ -10077,9 +10149,10 @@
    "league": "Trendyol Süper Lig",
    "logo": "https://img.sporekrani.com/teams/ul472wqFpxYMSgwffkI2iBvLOVijrewsahXT1Yew.png",
    "leagues": [
-    "Trendyol Süper Lig"
+    "Trendyol Süper Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 4,
+   "matchCount": 5,
    "next": "2026-12-20T13:30:00+03:00"
   },
   {
@@ -10088,9 +10161,10 @@
    "league": "Trendyol 1. Lig",
    "logo": "https://img.sporekrani.com/teams/JfAl81ZTfdntqyJ9AhKJOynyQKpfbu5iK2fw962V.png",
    "leagues": [
-    "Trendyol 1. Lig"
+    "Trendyol 1. Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 2,
+   "matchCount": 3,
    "next": "2026-12-18T20:00:00+03:00"
   },
   {
@@ -10099,9 +10173,10 @@
    "league": "Trendyol Süper Lig",
    "logo": "https://img.sporekrani.com/teams/leegznr7sPrTlAhxaFZxPIyEYcV4Ai9xCFtx674y.png",
    "leagues": [
-    "Trendyol Süper Lig"
+    "Trendyol Süper Lig",
+    "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 4,
+   "matchCount": 5,
    "next": "2026-12-19T16:00:00+03:00"
   },
   {
@@ -10146,59 +10221,6 @@
    "team": "Fenerbahçe",
    "home": true,
    "iso": "2026-12-17T15:00:00+03:00"
-  },
-  {
-   "eventId": 489834,
-   "id": "tbandirmaspor-489834-340",
-   "dt": "2026-12-17 17:00:00",
-   "name": "Mardin 1969 - Bandırmaspor",
-   "league": "Trendyol 1. Lig",
-   "sport": "Futbol",
-   "channel": "TRT Spor",
-   "channelId": 340,
-   "platforms": [
-    "Digiturk",
-    "D Smart",
-    "Kablo TV",
-    "Şifresiz",
-    "Tivibu",
-    "Web",
-    "Turkcell TV+"
-   ],
-   "tags": [
-    "tv+",
-    "bein",
-    "trt"
-   ],
-   "stadium": "21 Kasım Şehir",
-   "city": "Mardin",
-   "url": "https://www.sporekrani.com/489834/2026/12/17/mardin-1969-bandirmaspor-trendyol-1.-lig-hangi-kanalda",
-   "team": "Bandırmaspor",
-   "home": false,
-   "iso": "2026-12-17T17:00:00+03:00"
-  },
-  {
-   "eventId": 489834,
-   "id": "tbandirmaspor-489834-356",
-   "dt": "2026-12-17 17:00:00",
-   "name": "Mardin 1969 - Bandırmaspor",
-   "league": "Trendyol 1. Lig",
-   "sport": "Futbol",
-   "channel": "Bein Sports Max 1",
-   "channelId": 356,
-   "platforms": [
-    "Digiturk",
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ],
-   "stadium": "21 Kasım Şehir",
-   "city": "Mardin",
-   "url": "https://www.sporekrani.com/489834/2026/12/17/mardin-1969-bandirmaspor-trendyol-1.-lig-hangi-kanalda",
-   "team": "Bandırmaspor",
-   "home": false,
-   "iso": "2026-12-17T17:00:00+03:00"
   },
   {
    "eventId": 489834,
@@ -12145,6 +12167,209 @@
    "iso": "2026-12-21T23:00:00+03:00"
   },
   {
+   "eventId": 502205,
+   "id": "tkonyaspor-502205-131",
+   "dt": "2026-12-22 14:30:00",
+   "name": "Konyaspor - Ümraniyespor",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "A Spor",
+   "channelId": 131,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Chobani",
+   "city": "Konya",
+   "url": "https://www.sporekrani.com/502205/2026/12/22/konyaspor-umraniyespor-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Konyaspor",
+   "home": true,
+   "iso": "2026-12-22T14:30:00+03:00"
+  },
+  {
+   "eventId": 502205,
+   "id": "tumraniyespor-502205-131",
+   "dt": "2026-12-22 14:30:00",
+   "name": "Konyaspor - Ümraniyespor",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "A Spor",
+   "channelId": 131,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Chobani",
+   "city": "Konya",
+   "url": "https://www.sporekrani.com/502205/2026/12/22/konyaspor-umraniyespor-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Ümraniyespor",
+   "home": false,
+   "iso": "2026-12-22T14:30:00+03:00"
+  },
+  {
+   "eventId": 502220,
+   "id": "tkasimpasa-502220-131",
+   "dt": "2026-12-22 16:30:00",
+   "name": "Kasımpaşa - Y.Malatyaspor",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "A Spor",
+   "channelId": 131,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Recep Tayyip Erdoğan",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/502220/2026/12/22/kasimpasa-y.malatyaspor-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Kasımpaşa",
+   "home": true,
+   "iso": "2026-12-22T16:30:00+03:00"
+  },
+  {
+   "eventId": 502206,
+   "id": "tamedspor-502206-131",
+   "dt": "2026-12-22 18:00:00",
+   "name": "Adanaspor - Amedspor",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "A Spor",
+   "channelId": 131,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Yeni Adana",
+   "city": "Adana",
+   "url": "https://www.sporekrani.com/502206/2026/12/22/adanaspor-amedspor-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Amedspor",
+   "home": false,
+   "iso": "2026-12-22T18:00:00+03:00"
+  },
+  {
+   "eventId": 502207,
+   "id": "tbursaspor-502207-131",
+   "dt": "2026-12-22 18:30:00",
+   "name": "İstanbul Başakşehir - Bursaspor",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "A Spor",
+   "channelId": 131,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Başakşehir Fatih Terim",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/502207/2026/12/22/istanbul-basaksehir-bursaspor-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Bursaspor",
+   "home": false,
+   "iso": "2026-12-22T18:30:00+03:00"
+  },
+  {
+   "eventId": 502207,
+   "id": "tistanbul-basaksehir-502207-131",
+   "dt": "2026-12-22 18:30:00",
+   "name": "İstanbul Başakşehir - Bursaspor",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "A Spor",
+   "channelId": 131,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Başakşehir Fatih Terim",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/502207/2026/12/22/istanbul-basaksehir-bursaspor-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "İstanbul Başakşehir",
+   "home": true,
+   "iso": "2026-12-22T18:30:00+03:00"
+  },
+  {
+   "eventId": 502208,
+   "id": "tfenerbahce-502208-26",
+   "dt": "2026-12-22 20:30:00",
+   "name": "Fenerbahçe - 24 Erzincanspor",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "ATV",
+   "channelId": 26,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Chobani",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/502208/2026/12/22/fenerbahce-24-erzincanspor-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Fenerbahçe",
+   "home": true,
+   "iso": "2026-12-22T20:30:00+03:00"
+  },
+  {
    "eventId": 502156,
    "id": "tinter-502156-363",
    "dt": "2026-12-22 23:00:00",
@@ -12166,6 +12391,412 @@
    "team": "Inter",
    "home": true,
    "iso": "2026-12-22T23:00:00+03:00"
+  },
+  {
+   "eventId": 502209,
+   "id": "tbandirmaspor-502209-131",
+   "dt": "2026-12-23 13:00:00",
+   "name": "Bandırmaspor - Gençlerbirliği",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "A Spor",
+   "channelId": 131,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Bandırma 17 Eylül",
+   "city": "Bandırma",
+   "url": "https://www.sporekrani.com/502209/2026/12/23/bandirmaspor-genclerbirligi-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Bandırmaspor",
+   "home": true,
+   "iso": "2026-12-23T13:00:00+03:00"
+  },
+  {
+   "eventId": 502209,
+   "id": "tgenclerbirligi-502209-131",
+   "dt": "2026-12-23 13:00:00",
+   "name": "Bandırmaspor - Gençlerbirliği",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "A Spor",
+   "channelId": 131,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Bandırma 17 Eylül",
+   "city": "Bandırma",
+   "url": "https://www.sporekrani.com/502209/2026/12/23/bandirmaspor-genclerbirligi-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Gençlerbirliği",
+   "home": false,
+   "iso": "2026-12-23T13:00:00+03:00"
+  },
+  {
+   "eventId": 502210,
+   "id": "tsamsunspor-502210-131",
+   "dt": "2026-12-23 15:00:00",
+   "name": "Sivasspor - Samsunspor",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "A Spor",
+   "channelId": 131,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Yeni 4 Eylül",
+   "city": "Sivas",
+   "url": "https://www.sporekrani.com/502210/2026/12/23/sivasspor-samsunspor-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Samsunspor",
+   "home": false,
+   "iso": "2026-12-23T15:00:00+03:00"
+  },
+  {
+   "eventId": 502211,
+   "id": "terzurumspor-502211-131",
+   "dt": "2026-12-23 16:00:00",
+   "name": "Erzurumspor - Antalyaspor",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "A Spor",
+   "channelId": 131,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Kazım Karabekir",
+   "city": "Erzurum",
+   "url": "https://www.sporekrani.com/502211/2026/12/23/erzurumspor-antalyaspor-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Erzurumspor",
+   "home": true,
+   "iso": "2026-12-23T16:00:00+03:00"
+  },
+  {
+   "eventId": 502212,
+   "id": "tkaragumruk-502212-131",
+   "dt": "2026-12-23 17:00:00",
+   "name": "Fatih Karagümrük - Ç.Rizespor",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "A Spor",
+   "channelId": 131,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Yusuf Ziya Onis",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/502212/2026/12/23/fatih-karagumruk-c.rizespor-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Fatih Karagümrük",
+   "home": true,
+   "iso": "2026-12-23T17:00:00+03:00"
+  },
+  {
+   "eventId": 502212,
+   "id": "trizespor-502212-131",
+   "dt": "2026-12-23 17:00:00",
+   "name": "Fatih Karagümrük - Ç.Rizespor",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "A Spor",
+   "channelId": 131,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Yusuf Ziya Onis",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/502212/2026/12/23/fatih-karagumruk-c.rizespor-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Ç.Rizespor",
+   "home": false,
+   "iso": "2026-12-23T17:00:00+03:00"
+  },
+  {
+   "eventId": 502213,
+   "id": "talanyaspor-502213-131",
+   "dt": "2026-12-23 19:00:00",
+   "name": "Alanyaspor - 1461 Trabzon",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "A Spor",
+   "channelId": 131,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Alanya Oba",
+   "city": "Antalya",
+   "url": "https://www.sporekrani.com/502213/2026/12/23/alanyaspor-1461-trabzon-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Alanyaspor",
+   "home": true,
+   "iso": "2026-12-23T19:00:00+03:00"
+  },
+  {
+   "eventId": 502214,
+   "id": "tgalatasaray-502214-26",
+   "dt": "2026-12-23 20:30:00",
+   "name": "Galatasaray - Muşspor",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "ATV",
+   "channelId": 26,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Rams park",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/502214/2026/12/23/galatasaray-musspor-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Galatasaray",
+   "home": true,
+   "iso": "2026-12-23T20:30:00+03:00"
+  },
+  {
+   "eventId": 502215,
+   "id": "tgaziantep-fk-502215-131",
+   "dt": "2026-12-24 13:00:00",
+   "name": "Gaziantep FK - Balıkesirspor",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "A Spor",
+   "channelId": 131,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Gaziantep",
+   "city": "Gaziantep",
+   "url": "https://www.sporekrani.com/502215/2026/12/24/gaziantep-fk-balikesirspor-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Gaziantep FK",
+   "home": true,
+   "iso": "2026-12-24T13:00:00+03:00"
+  },
+  {
+   "eventId": 502216,
+   "id": "tkocaelispor-502216-131",
+   "dt": "2026-12-24 15:00:00",
+   "name": "Keçiörengücü - Kocaelispor",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "A Spor",
+   "channelId": 131,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Aktepe",
+   "city": "Ankara",
+   "url": "https://www.sporekrani.com/502216/2026/12/24/keciorengucu-kocaelispor-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Kocaelispor",
+   "home": false,
+   "iso": "2026-12-24T15:00:00+03:00"
+  },
+  {
+   "eventId": 502217,
+   "id": "tgoztepe-502217-131",
+   "dt": "2026-12-24 17:00:00",
+   "name": "Göztepe - Çorum FK",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "A Spor",
+   "channelId": 131,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Gürsel Aksel",
+   "city": "İzmir",
+   "url": "https://www.sporekrani.com/502217/2026/12/24/goztepe-corum-fk-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Göztepe",
+   "home": true,
+   "iso": "2026-12-24T17:00:00+03:00"
+  },
+  {
+   "eventId": 502217,
+   "id": "tcorum-fk-502217-131",
+   "dt": "2026-12-24 17:00:00",
+   "name": "Göztepe - Çorum FK",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "A Spor",
+   "channelId": 131,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Gürsel Aksel",
+   "city": "İzmir",
+   "url": "https://www.sporekrani.com/502217/2026/12/24/goztepe-corum-fk-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Çorum FK",
+   "home": false,
+   "iso": "2026-12-24T17:00:00+03:00"
+  },
+  {
+   "eventId": 502218,
+   "id": "ttrabzonspor-502218-131",
+   "dt": "2026-12-24 19:00:00",
+   "name": "Trabzonspor - Sebat Gençlik",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "A Spor",
+   "channelId": 131,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Papara Park",
+   "city": "Trabzon",
+   "url": "https://www.sporekrani.com/502218/2026/12/24/trabzonspor-sebat-genclik-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Trabzonspor",
+   "home": true,
+   "iso": "2026-12-24T19:00:00+03:00"
+  },
+  {
+   "eventId": 502219,
+   "id": "tbesiktas-502219-26",
+   "dt": "2026-12-24 20:30:00",
+   "name": "Beşiktaş - Eskişehirspor",
+   "league": "Ziraat Türkiye Kupasi ZTK",
+   "sport": "Futbol",
+   "channel": "ATV",
+   "channelId": 26,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Beşiktaş Park",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/502219/2026/12/24/besiktas-eskisehirspor-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
+   "team": "Beşiktaş",
+   "home": true,
+   "iso": "2026-12-24T20:30:00+03:00"
   },
   {
    "eventId": 499157,
@@ -14108,23 +14739,82 @@
    "team": "Ç.Rizespor",
    "home": false,
    "iso": "2027-01-31T16:00:00+03:00"
+  },
+  {
+   "eventId": 501549,
+   "id": "terzurumspor-501549-352",
+   "dt": "2027-01-31 19:00:00",
+   "name": "Galatasaray - Erzurumspor",
+   "league": "Trendyol Süper Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 1",
+   "channelId": 352,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Rams Park",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/501549/2027/01/31/galatasaray-erzurumspor-trendyol-super-lig-hangi-kanalda",
+   "team": "Erzurumspor",
+   "home": false,
+   "iso": "2027-01-31T19:00:00+03:00"
+  },
+  {
+   "eventId": 501549,
+   "id": "tgalatasaray-501549-352",
+   "dt": "2027-01-31 19:00:00",
+   "name": "Galatasaray - Erzurumspor",
+   "league": "Trendyol Süper Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 1",
+   "channelId": 352,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Rams Park",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/501549/2027/01/31/galatasaray-erzurumspor-trendyol-super-lig-hangi-kanalda",
+   "team": "Galatasaray",
+   "home": true,
+   "iso": "2027-01-31T19:00:00+03:00"
   }
  ],
  "errors": [],
  "notifications": [
   {
-   "name": "Vakifbank - UNI Opole",
-   "league": "CEV Kadinlar Şampiyonlar Ligi",
-   "sport": "Voleybol",
-   "iso": "2026-12-17T19:00:00+03:00",
-   "minutes": 21,
+   "name": "G.Price - R.Smith",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "iso": "2026-12-17T23:30:00+03:00",
+   "minutes": 8,
    "channels": [
-    "TRT Spor"
+    "S Sport Plus"
    ],
    "tags": [
     "bein",
-    "trt",
-    "tv+"
+    "ssport"
+   ]
+  },
+  {
+   "name": "R.Evans - D.Pilgrim",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "iso": "2026-12-18T00:15:00+03:00",
+   "minutes": 53,
+   "channels": [
+    "S Sport Plus"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
    ]
   }
  ]
