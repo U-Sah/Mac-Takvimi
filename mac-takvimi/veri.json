@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T04:43:23.737813+03:00",
+ "generatedAt": "2026-12-17T11:08:26.548412+03:00",
  "source": "sporekrani.com kanal yayın akışları ve takım fikstürleri",
  "horizonDays": 45,
  "channels": {
@@ -140,8 +140,70 @@
     "tabii"
    ]
   },
+  "tabii Spor 2": {
+   "name": "tabii Spor 2",
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ]
+  },
+  "tabii Spor 3": {
+   "name": "tabii Spor 3",
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ]
+  },
+  "tabii Spor 4": {
+   "name": "tabii Spor 4",
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ]
+  },
+  "tabii Spor 5": {
+   "name": "tabii Spor 5",
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ]
+  },
+  "tabii Spor 6": {
+   "name": "tabii Spor 6",
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ]
+  },
   "tabii Spor": {
    "name": "tabii Spor",
+   "platforms": [
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein",
+    "tabii"
+   ]
+  },
+  "tabii Spor 7": {
+   "name": "tabii Spor 7",
    "platforms": [
     "Web",
     "Turkcell TV+"
@@ -700,6 +762,27 @@
    "iso": "2026-12-17T20:00:00+03:00"
   },
   {
+   "eventId": 502129,
+   "id": "502129-352",
+   "dt": "2026-12-17 21:00:00",
+   "name": "beIN Garaj",
+   "league": "Motor Sporlari Programi",
+   "sport": "Programlar",
+   "channel": "Bein Sports 1",
+   "channelId": 352,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "İstanbul",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/502129/2026/12/17/bein-garaj-motor-sporlari-programi-hangi-kanalda",
+   "iso": "2026-12-17T21:00:00+03:00"
+  },
+  {
    "eventId": 497513,
    "id": "497513-363",
    "dt": "2026-12-17 21:00:00",
@@ -1041,24 +1124,26 @@
    "iso": "2026-12-17T23:00:00+03:00"
   },
   {
-   "eventId": 499605,
-   "id": "499605-1104",
+   "eventId": 499616,
+   "id": "499616-1112",
    "dt": "2026-12-17 23:00:00",
-   "name": "Atalanta - Mjallby",
+   "name": "Monaco - Lincoln City",
    "league": "UEFA Avrupa Konferans Ligi",
    "sport": "Futbol",
-   "channel": "tabii Spor 1",
-   "channelId": 1104,
+   "channel": "tabii Spor",
+   "channelId": 1112,
    "platforms": [
-    "Web"
+    "Web",
+    "Turkcell TV+"
    ],
    "tags": [
+    "tv+",
     "bein",
     "tabii"
    ],
-   "stadium": "New Balance Arena",
-   "city": "Bergamo",
-   "url": "https://www.sporekrani.com/499605/2026/12/17/atalanta-mjallby-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "stadium": "Stade Louis II",
+   "city": "Monaco",
+   "url": "https://www.sporekrani.com/499616/2026/12/17/monaco-lincoln-city-uefa-avrupa-konferans-ligi-hangi-kanalda",
    "iso": "2026-12-17T23:00:00+03:00"
   },
   {
@@ -1104,27 +1189,6 @@
    "iso": "2026-12-17T23:00:00+03:00"
   },
   {
-   "eventId": 499619,
-   "id": "499619-1104",
-   "dt": "2026-12-17 23:00:00",
-   "name": "Panathinaikos - Brighton",
-   "league": "UEFA Avrupa Konferans Ligi",
-   "sport": "Futbol",
-   "channel": "tabii Spor 1",
-   "channelId": 1104,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "tabii"
-   ],
-   "stadium": "Atina Olimpiyat",
-   "city": "Atina",
-   "url": "https://www.sporekrani.com/499619/2026/12/17/panathinaikos-brighton-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
-   "iso": "2026-12-17T23:00:00+03:00"
-  },
-  {
    "eventId": 499618,
    "id": "499618-1104",
    "dt": "2026-12-17 23:00:00",
@@ -1167,27 +1231,6 @@
    "iso": "2026-12-17T23:00:00+03:00"
   },
   {
-   "eventId": 499616,
-   "id": "499616-1104",
-   "dt": "2026-12-17 23:00:00",
-   "name": "Monaco - Lincoln City",
-   "league": "UEFA Avrupa Konferans Ligi",
-   "sport": "Futbol",
-   "channel": "tabii Spor 1",
-   "channelId": 1104,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "tabii"
-   ],
-   "stadium": "Stade Louis II",
-   "city": "Monaco",
-   "url": "https://www.sporekrani.com/499616/2026/12/17/monaco-lincoln-city-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
-   "iso": "2026-12-17T23:00:00+03:00"
-  },
-  {
    "eventId": 499615,
    "id": "499615-1104",
    "dt": "2026-12-17 23:00:00",
@@ -1206,48 +1249,6 @@
    "stadium": "MCH Arena",
    "city": "Herning",
    "url": "https://www.sporekrani.com/499615/2026/12/17/midtjylland-hajduk-split-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
-   "iso": "2026-12-17T23:00:00+03:00"
-  },
-  {
-   "eventId": 499614,
-   "id": "499614-1104",
-   "dt": "2026-12-17 23:00:00",
-   "name": "Lugano - St.Truiden",
-   "league": "UEFA Avrupa Konferans Ligi",
-   "sport": "Futbol",
-   "channel": "tabii Spor 1",
-   "channelId": 1104,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "tabii"
-   ],
-   "stadium": "Cornaredo",
-   "city": "Lugano",
-   "url": "https://www.sporekrani.com/499614/2026/12/17/lugano-st.truiden-uefa-avrupa-konferans-ligi-hangi-kanalda",
-   "iso": "2026-12-17T23:00:00+03:00"
-  },
-  {
-   "eventId": 499613,
-   "id": "499613-1104",
-   "dt": "2026-12-17 23:00:00",
-   "name": "Kauno Zalgiris - Freiburg",
-   "league": "UEFA Avrupa Konferans Ligi",
-   "sport": "Futbol",
-   "channel": "tabii Spor 1",
-   "channelId": 1104,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "tabii"
-   ],
-   "stadium": "Darius and Girenas",
-   "city": "Kaunas",
-   "url": "https://www.sporekrani.com/499613/2026/12/17/kauno-zalgiris-freiburg-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
    "iso": "2026-12-17T23:00:00+03:00"
   },
   {
@@ -1290,27 +1291,6 @@
    "stadium": "Estadi de la FAF",
    "city": "Encamp",
    "url": "https://www.sporekrani.com/499611/2026/12/17/inter-escaldes-aarhus-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
-   "iso": "2026-12-17T23:00:00+03:00"
-  },
-  {
-   "eventId": 499610,
-   "id": "499610-1104",
-   "dt": "2026-12-17 23:00:00",
-   "name": "KAA Gent - Brann",
-   "league": "UEFA Avrupa Konferans Ligi",
-   "sport": "Futbol",
-   "channel": "tabii Spor 1",
-   "channelId": 1104,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "tabii"
-   ],
-   "stadium": "Planet Group Arena",
-   "city": "Gent",
-   "url": "https://www.sporekrani.com/499610/2026/12/17/kaa-gent-brann-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
    "iso": "2026-12-17T23:00:00+03:00"
   },
   {
@@ -1377,6 +1357,132 @@
    "iso": "2026-12-17T23:00:00+03:00"
   },
   {
+   "eventId": 499605,
+   "id": "499605-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Atalanta - Mjallby",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "New Balance Arena",
+   "city": "Bergamo",
+   "url": "https://www.sporekrani.com/499605/2026/12/17/atalanta-mjallby-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499619,
+   "id": "499619-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Panathinaikos - Brighton",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Atina Olimpiyat",
+   "city": "Atina",
+   "url": "https://www.sporekrani.com/499619/2026/12/17/panathinaikos-brighton-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499616,
+   "id": "499616-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Monaco - Lincoln City",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Stade Louis II",
+   "city": "Monaco",
+   "url": "https://www.sporekrani.com/499616/2026/12/17/monaco-lincoln-city-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499614,
+   "id": "499614-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Lugano - St.Truiden",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Cornaredo",
+   "city": "Lugano",
+   "url": "https://www.sporekrani.com/499614/2026/12/17/lugano-st.truiden-uefa-avrupa-konferans-ligi-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499613,
+   "id": "499613-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Kauno Zalgiris - Freiburg",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Darius and Girenas",
+   "city": "Kaunas",
+   "url": "https://www.sporekrani.com/499613/2026/12/17/kauno-zalgiris-freiburg-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499610,
+   "id": "499610-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "KAA Gent - Brann",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Planet Group Arena",
+   "city": "Gent",
+   "url": "https://www.sporekrani.com/499610/2026/12/17/kaa-gent-brann-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
    "eventId": 499604,
    "id": "499604-1104",
    "dt": "2026-12-17 23:00:00",
@@ -1395,6 +1501,134 @@
    "stadium": "Johan Cruijff Arena",
    "city": "Amsterdam",
    "url": "https://www.sporekrani.com/499604/2026/12/17/ajax-getafe-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499619,
+   "id": "499619-1105",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Panathinaikos - Brighton",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 2",
+   "channelId": 1105,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Atina Olimpiyat",
+   "city": "Atina",
+   "url": "https://www.sporekrani.com/499619/2026/12/17/panathinaikos-brighton-uefa-avrupa-konferans-ligi-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499614,
+   "id": "499614-1106",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Lugano - St.Truiden",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 3",
+   "channelId": 1106,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Cornaredo",
+   "city": "Lugano",
+   "url": "https://www.sporekrani.com/499614/2026/12/17/lugano-st.truiden-uefa-avrupa-konferans-ligi-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499604,
+   "id": "499604-1107",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Ajax - Getafe",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 4",
+   "channelId": 1107,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Johan Cruijff Arena",
+   "city": "Amsterdam",
+   "url": "https://www.sporekrani.com/499604/2026/12/17/ajax-getafe-uefa-avrupa-konferans-ligi-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499613,
+   "id": "499613-1108",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Kauno Zalgiris - Freiburg",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 5",
+   "channelId": 1108,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Darius and Girenas",
+   "city": "Kaunas",
+   "url": "https://www.sporekrani.com/499613/2026/12/17/kauno-zalgiris-freiburg-uefa-avrupa-konferans-ligi-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499610,
+   "id": "499610-1109",
+   "dt": "2026-12-17 23:00:00",
+   "name": "KAA Gent - Brann",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 6",
+   "channelId": 1109,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Planet Group Arena",
+   "city": "Gent",
+   "url": "https://www.sporekrani.com/499610/2026/12/17/kaa-gent-brann-uefa-avrupa-konferans-ligi-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499605,
+   "id": "499605-1165",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Atalanta - Mjallby",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 7",
+   "channelId": 1165,
+   "platforms": [
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein",
+    "tabii"
+   ],
+   "stadium": "New Balance Arena",
+   "city": "Bergamo",
+   "url": "https://www.sporekrani.com/499605/2026/12/17/atalanta-mjallby-uefa-avrupa-konferans-ligi-hangi-kanalda",
    "iso": "2026-12-17T23:00:00+03:00"
   },
   {
@@ -8992,12 +9226,13 @@
    "slug": "fenerbahce",
    "name": "Fenerbahçe",
    "league": "Trendyol Süper Lig",
-   "logo": "https://img.sporekrani.com/teams/zzpVsnZrNaFlSQFTooGrDx19wnxoL9HLFdr2FfCm.png",
+   "logo": "https://img.sporekrani.com/teams/v5HDBvsjiEUsYChq03Jk2EbrNXDHiHvLOdMI6fHR.png",
    "leagues": [
+    "TFF Elit U15 Ligi",
     "Trendyol Süper Lig"
    ],
-   "matchCount": 3,
-   "next": "2026-12-18T20:00:00+03:00"
+   "matchCount": 4,
+   "next": "2026-12-17T15:00:00+03:00"
   },
   {
    "slug": "galatasaray",
@@ -9277,6 +9512,36 @@
   }
  ],
  "fixtures": [
+  {
+   "eventId": 502122,
+   "id": "tfenerbahce-502122-35",
+   "dt": "2026-12-17 15:00:00",
+   "name": "Fenerbahçe - Başakşehir",
+   "league": "TFF Elit U15 Ligi",
+   "sport": "Futbol",
+   "channel": "FB TV",
+   "channelId": 35,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Fil Box",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Dereağzı Lefter Küçükandonyadis Tesisleri",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/502122/2026/12/17/fenerbahce-basaksehir-tff-elit-u15-ligi-hangi-kanalda",
+   "team": "Fenerbahçe",
+   "home": true,
+   "iso": "2026-12-17T15:00:00+03:00"
+  },
   {
    "eventId": 489834,
    "id": "tbandirmaspor-489834-340",
@@ -13080,23 +13345,5 @@
   }
  ],
  "errors": [],
- "notifications": [
-  {
-   "name": "Minnesota TW - LA Lakers",
-   "league": "NBA",
-   "sport": "Basketbol",
-   "iso": "2026-12-17T05:30:00+03:00",
-   "minutes": 47,
-   "channels": [
-    "Prime Video",
-    "S Sport",
-    "S Sport Plus"
-   ],
-   "tags": [
-    "bein",
-    "ssport",
-    "tv+"
-   ]
-  }
- ]
+ "notifications": []
 }
