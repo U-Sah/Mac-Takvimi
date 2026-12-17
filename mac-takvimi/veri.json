@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T23:11:02.868902+03:00",
+ "generatedAt": "2026-12-17T04:43:23.737813+03:00",
  "source": "sporekrani.com kanal yayın akışları ve takım fikstürleri",
  "horizonDays": 45,
  "channels": {
@@ -11,6 +11,25 @@
    ],
    "tags": [
     "bein"
+   ]
+  },
+  "TRT Türk": {
+   "name": "TRT Türk",
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+",
+    "Fil Box",
+    "Vodafone TV"
+   ],
+   "tags": [
+    "tv+",
+    "bein",
+    "trt"
    ]
   },
   "TRT Spor": {
@@ -32,6 +51,26 @@
   },
   "Bein Sports 2": {
    "name": "Bein Sports 2",
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ]
+  },
+  "Bein Sports 3": {
+   "name": "Bein Sports 3",
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ]
+  },
+  "Bein Sports 4": {
+   "name": "Bein Sports 4",
    "platforms": [
     "Digiturk",
     "Web"
@@ -62,23 +101,24 @@
     "bein"
    ]
   },
-  "TRT Türk": {
-   "name": "TRT Türk",
+  "Bein Sports Max 1": {
+   "name": "Bein Sports Max 1",
    "platforms": [
     "Digiturk",
-    "D Smart",
-    "Kablo TV",
-    "Şifresiz",
-    "Tivibu",
-    "Web",
-    "Turkcell TV+",
-    "Fil Box",
-    "Vodafone TV"
+    "Web"
    ],
    "tags": [
-    "tv+",
-    "bein",
-    "trt"
+    "bein"
+   ]
+  },
+  "Bein Sports Max 2": {
+   "name": "Bein Sports Max 2",
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
    ]
   },
   "Bein Sports beIN Connect": {
@@ -88,6 +128,16 @@
    ],
    "tags": [
     "bein"
+   ]
+  },
+  "tabii Spor 1": {
+   "name": "tabii Spor 1",
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
    ]
   },
   "tabii Spor": {
@@ -199,783 +249,6 @@
   }
  },
  "events": [
-  {
-   "eventId": 502009,
-   "id": "502009-363",
-   "dt": "2026-12-16 00:15:00",
-   "name": "D.Heta - A.Ostlund",
-   "league": "PDC Dünya Dart Şampiyonasi",
-   "sport": "Dart",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Alexandra Palace",
-   "city": "Londra",
-   "url": "https://www.sporekrani.com/502009/2026/12/16/d.heta-a.ostlund-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
-   "iso": "2026-12-16T00:15:00+03:00"
-  },
-  {
-   "eventId": 494959,
-   "id": "494959-1144",
-   "dt": "2026-12-16 04:00:00",
-   "name": "Cleveland Cavaliers - SA Spurs",
-   "league": "NBA",
-   "sport": "Basketbol",
-   "channel": "Prime Video",
-   "channelId": 1144,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ],
-   "stadium": "Rocket Mortgage FieldHouse",
-   "city": "Cleveland",
-   "url": "https://www.sporekrani.com/494959/2026/12/16/cleveland-cavaliers-sa-spurs-nba-hangi-kanalda",
-   "iso": "2026-12-16T04:00:00+03:00"
-  },
-  {
-   "eventId": 494959,
-   "id": "494959-362",
-   "dt": "2026-12-16 04:00:00",
-   "name": "Cleveland Cavaliers - SA Spurs",
-   "league": "NBA",
-   "sport": "Basketbol",
-   "channel": "S Sport",
-   "channelId": 362,
-   "platforms": [
-    "Turkcell TV+",
-    "Disney Plus",
-    "Web"
-   ],
-   "tags": [
-    "tv+",
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Rocket Mortgage FieldHouse",
-   "city": "Cleveland",
-   "url": "https://www.sporekrani.com/494959/2026/12/16/cleveland-cavaliers-sa-spurs-nba-hangi-kanalda",
-   "iso": "2026-12-16T04:00:00+03:00"
-  },
-  {
-   "eventId": 494959,
-   "id": "494959-363",
-   "dt": "2026-12-16 04:00:00",
-   "name": "Cleveland Cavaliers - SA Spurs",
-   "league": "NBA",
-   "sport": "Basketbol",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Rocket Mortgage FieldHouse",
-   "city": "Cleveland",
-   "url": "https://www.sporekrani.com/494959/2026/12/16/cleveland-cavaliers-sa-spurs-nba-hangi-kanalda",
-   "iso": "2026-12-16T04:00:00+03:00"
-  },
-  {
-   "eventId": 501907,
-   "id": "501907-340",
-   "dt": "2026-12-16 12:30:00",
-   "name": "Set Sayısı",
-   "league": "Voleybol Programi",
-   "sport": "Programlar",
-   "channel": "TRT Spor",
-   "channelId": 340,
-   "platforms": [
-    "Digiturk",
-    "D Smart",
-    "Kablo TV",
-    "Şifresiz",
-    "Tivibu",
-    "Web",
-    "Turkcell TV+"
-   ],
-   "tags": [
-    "tv+",
-    "bein",
-    "trt"
-   ],
-   "stadium": "İstanbul",
-   "city": "İstanbul",
-   "url": "https://www.sporekrani.com/501907/2026/12/16/set-sayisi-voleybol-programi-hangi-kanalda",
-   "iso": "2026-12-16T12:30:00+03:00"
-  },
-  {
-   "eventId": 501405,
-   "id": "501405-363",
-   "dt": "2026-12-16 15:30:00",
-   "name": "S.Bialecki - C.Perez",
-   "league": "PDC Dünya Dart Şampiyonasi",
-   "sport": "Dart",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Alexandra Palace",
-   "city": "Londra",
-   "url": "https://www.sporekrani.com/501405/2026/12/16/s.bialecki-c.perez-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
-   "iso": "2026-12-16T15:30:00+03:00"
-  },
-  {
-   "eventId": 501909,
-   "id": "501909-340",
-   "dt": "2026-12-16 15:30:00",
-   "name": "Euroleague",
-   "league": "Maç Özetleri",
-   "sport": "Programlar",
-   "channel": "TRT Spor",
-   "channelId": 340,
-   "platforms": [
-    "Digiturk",
-    "D Smart",
-    "Kablo TV",
-    "Şifresiz",
-    "Tivibu",
-    "Web",
-    "Turkcell TV+"
-   ],
-   "tags": [
-    "tv+",
-    "bein",
-    "trt"
-   ],
-   "stadium": "İstanbul",
-   "city": "İstanbul",
-   "url": "https://www.sporekrani.com/501909/2026/12/16/euroleague-mac-ozetleri-hangi-kanalda",
-   "iso": "2026-12-16T15:30:00+03:00"
-  },
-  {
-   "eventId": 502077,
-   "id": "502077-363",
-   "dt": "2026-12-16 16:15:00",
-   "name": "R.Owen - D.Cameron",
-   "league": "PDC Dünya Dart Şampiyonasi",
-   "sport": "Dart",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Alexandra Palace",
-   "city": "Londra",
-   "url": "https://www.sporekrani.com/502077/2026/12/16/r.owen-d.cameron-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
-   "iso": "2026-12-16T16:15:00+03:00"
-  },
-  {
-   "eventId": 502078,
-   "id": "502078-363",
-   "dt": "2026-12-16 17:00:00",
-   "name": "K.Doets - D.Herberg",
-   "league": "PDC Dünya Dart Şampiyonasi",
-   "sport": "Dart",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Alexandra Palace",
-   "city": "Londra",
-   "url": "https://www.sporekrani.com/502078/2026/12/16/k.doets-d.herberg-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
-   "iso": "2026-12-16T17:00:00+03:00"
-  },
-  {
-   "eventId": 502079,
-   "id": "502079-363",
-   "dt": "2026-12-16 17:45:00",
-   "name": "J.Rock - A.Gawlas",
-   "league": "PDC Dünya Dart Şampiyonasi",
-   "sport": "Dart",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Alexandra Palace",
-   "city": "Londra",
-   "url": "https://www.sporekrani.com/502079/2026/12/16/j.rock-a.gawlas-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
-   "iso": "2026-12-16T17:45:00+03:00"
-  },
-  {
-   "eventId": 502083,
-   "id": "502083-353",
-   "dt": "2026-12-16 19:00:00",
-   "name": "PSG - Mamelodi Sundowns",
-   "league": "FIFA Intercontinental Cup",
-   "sport": "Futbol",
-   "channel": "Bein Sports 2",
-   "channelId": 353,
-   "platforms": [
-    "Digiturk",
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ],
-   "stadium": "Ahmed bin Ali",
-   "city": "Doha",
-   "url": "https://www.sporekrani.com/502083/2026/12/16/psg-mamelodi-sundowns-fifa-intercontinental-cup-hangi-kanalda",
-   "iso": "2026-12-16T19:00:00+03:00"
-  },
-  {
-   "eventId": 501407,
-   "id": "501407-363",
-   "dt": "2026-12-16 19:00:00",
-   "name": "Al Fayha - Al Nassr",
-   "league": "Suudi Arabistan Pro Lig",
-   "sport": "Futbol",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Prince Abdullah al-Faisal",
-   "city": "Jeddah",
-   "url": "https://www.sporekrani.com/501407/2026/12/16/al-fayha-al-nassr-suudi-arabistan-pro-lig-hangi-kanalda",
-   "iso": "2026-12-16T19:00:00+03:00"
-  },
-  {
-   "eventId": 500659,
-   "id": "500659-753",
-   "dt": "2026-12-16 19:00:00",
-   "name": "Esenler Erokspor - Kolossos Rhodes",
-   "league": "FIBA Europe Cup",
-   "sport": "Basketbol",
-   "channel": "TRT Spor Yildiz",
-   "channelId": 753,
-   "platforms": [
-    "Digiturk",
-    "Kablo TV",
-    "Şifresiz",
-    "Tivibu",
-    "Web",
-    "Turkcell TV+"
-   ],
-   "tags": [
-    "tv+",
-    "bein",
-    "trt"
-   ],
-   "stadium": "Sinan Erdem Spor Salonu",
-   "city": "İstanbul",
-   "url": "https://www.sporekrani.com/500659/2026/12/16/esenler-erokspor-kolossos-rhodes-fiba-europe-cup-hangi-kanalda",
-   "iso": "2026-12-16T19:00:00+03:00"
-  },
-  {
-   "eventId": 501406,
-   "id": "501406-362",
-   "dt": "2026-12-16 19:15:00",
-   "name": "EuroLeague Maça Doğru",
-   "league": "Basketbol Programi",
-   "sport": "Programlar",
-   "channel": "S Sport",
-   "channelId": 362,
-   "platforms": [
-    "Turkcell TV+",
-    "Disney Plus",
-    "Web"
-   ],
-   "tags": [
-    "tv+",
-    "bein",
-    "ssport"
-   ],
-   "stadium": "İstanbul",
-   "city": "İstanbul",
-   "url": "https://www.sporekrani.com/501406/2026/12/16/euroleague-maca-dogru-basketbol-programi-hangi-kanalda",
-   "iso": "2026-12-16T19:15:00+03:00"
-  },
-  {
-   "eventId": 501406,
-   "id": "501406-363",
-   "dt": "2026-12-16 19:15:00",
-   "name": "EuroLeague Maça Doğru",
-   "league": "Basketbol Programi",
-   "sport": "Programlar",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "İstanbul",
-   "city": "İstanbul",
-   "url": "https://www.sporekrani.com/501406/2026/12/16/euroleague-maca-dogru-basketbol-programi-hangi-kanalda",
-   "iso": "2026-12-16T19:15:00+03:00"
-  },
-  {
-   "eventId": 499670,
-   "id": "499670-340",
-   "dt": "2026-12-16 19:30:00",
-   "name": "Türk Telekom - Venezia",
-   "league": "Eurocup",
-   "sport": "Basketbol",
-   "channel": "TRT Spor",
-   "channelId": 340,
-   "platforms": [
-    "Digiturk",
-    "D Smart",
-    "Kablo TV",
-    "Şifresiz",
-    "Tivibu",
-    "Web",
-    "Turkcell TV+"
-   ],
-   "tags": [
-    "tv+",
-    "bein",
-    "trt"
-   ],
-   "stadium": "Ankara Arena",
-   "city": "Ankara",
-   "url": "https://www.sporekrani.com/499670/2026/12/16/turk-telekom-venezia-eurocup-hangi-kanalda",
-   "iso": "2026-12-16T19:30:00+03:00"
-  },
-  {
-   "eventId": 497509,
-   "id": "497509-362",
-   "dt": "2026-12-16 20:00:00",
-   "name": "Beşiktaş Fuzul - Olimpia Milano",
-   "league": "Euroleague",
-   "sport": "Basketbol",
-   "channel": "S Sport",
-   "channelId": 362,
-   "platforms": [
-    "Turkcell TV+",
-    "Disney Plus",
-    "Web"
-   ],
-   "tags": [
-    "tv+",
-    "bein",
-    "ssport"
-   ],
-   "stadium": "BJK Akatlar Spor Kompleksi",
-   "city": "İstanbul",
-   "url": "https://www.sporekrani.com/497509/2026/12/16/besiktas-fuzul-olimpia-milano-euroleague-hangi-kanalda",
-   "iso": "2026-12-16T20:00:00+03:00"
-  },
-  {
-   "eventId": 497509,
-   "id": "497509-363",
-   "dt": "2026-12-16 20:00:00",
-   "name": "Beşiktaş Fuzul - Olimpia Milano",
-   "league": "Euroleague",
-   "sport": "Basketbol",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "BJK Akatlar Spor Kompleksi",
-   "city": "İstanbul",
-   "url": "https://www.sporekrani.com/497509/2026/12/16/besiktas-fuzul-olimpia-milano-euroleague-hangi-kanalda",
-   "iso": "2026-12-16T20:00:00+03:00"
-  },
-  {
-   "eventId": 501409,
-   "id": "501409-362",
-   "dt": "2026-12-16 20:45:00",
-   "name": "EuroLeague Maçın Ardından",
-   "league": "Basketbol Programi",
-   "sport": "Programlar",
-   "channel": "S Sport",
-   "channelId": 362,
-   "platforms": [
-    "Turkcell TV+",
-    "Disney Plus",
-    "Web"
-   ],
-   "tags": [
-    "tv+",
-    "bein",
-    "ssport"
-   ],
-   "stadium": "İstanbul",
-   "city": "İstanbul",
-   "url": "https://www.sporekrani.com/501409/2026/12/16/euroleague-macin-ardindan-basketbol-programi-hangi-kanalda",
-   "iso": "2026-12-16T20:45:00+03:00"
-  },
-  {
-   "eventId": 501409,
-   "id": "501409-363",
-   "dt": "2026-12-16 20:45:00",
-   "name": "EuroLeague Maçın Ardından",
-   "league": "Basketbol Programi",
-   "sport": "Programlar",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "İstanbul",
-   "city": "İstanbul",
-   "url": "https://www.sporekrani.com/501409/2026/12/16/euroleague-macin-ardindan-basketbol-programi-hangi-kanalda",
-   "iso": "2026-12-16T20:45:00+03:00"
-  },
-  {
-   "eventId": 499673,
-   "id": "499673-753",
-   "dt": "2026-12-16 21:00:00",
-   "name": "Buducnost - Tofaş",
-   "league": "Eurocup",
-   "sport": "Basketbol",
-   "channel": "TRT Spor Yildiz",
-   "channelId": 753,
-   "platforms": [
-    "Digiturk",
-    "Kablo TV",
-    "Şifresiz",
-    "Tivibu",
-    "Web",
-    "Turkcell TV+"
-   ],
-   "tags": [
-    "tv+",
-    "bein",
-    "trt"
-   ],
-   "stadium": "Moraca Sports Center",
-   "city": "Podgorica",
-   "url": "https://www.sporekrani.com/499673/2026/12/16/buducnost-tofas-eurocup-hangi-kanalda",
-   "iso": "2026-12-16T21:00:00+03:00"
-  },
-  {
-   "eventId": 501408,
-   "id": "501408-1118",
-   "dt": "2026-12-16 21:30:00",
-   "name": "Zawiercie - Ziraat Bankkart",
-   "league": "FiVB Erkekler Kulüpler Şampiyonasi",
-   "sport": "Voleybol",
-   "channel": "HT Spor",
-   "channelId": 1118,
-   "platforms": [
-    "Digiturk",
-    "D Smart",
-    "Tivibu",
-    "Kablo TV",
-    "Turkcell TV+",
-    "Web",
-    "Şifresiz"
-   ],
-   "tags": [
-    "tv+",
-    "bein"
-   ],
-   "stadium": "Arena Sosnowiec",
-   "city": "Aluron",
-   "url": "https://www.sporekrani.com/501408/2026/12/16/zawiercie-ziraat-bankkart-fivb-erkekler-kulupler-sampiyonasi-hangi-kanalda",
-   "iso": "2026-12-16T21:30:00+03:00"
-  },
-  {
-   "eventId": 501408,
-   "id": "501408-363",
-   "dt": "2026-12-16 21:30:00",
-   "name": "Zawiercie - Ziraat Bankkart",
-   "league": "FiVB Erkekler Kulüpler Şampiyonasi",
-   "sport": "Voleybol",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Arena Sosnowiec",
-   "city": "Aluron",
-   "url": "https://www.sporekrani.com/501408/2026/12/16/zawiercie-ziraat-bankkart-fivb-erkekler-kulupler-sampiyonasi-hangi-kanalda",
-   "iso": "2026-12-16T21:30:00+03:00"
-  },
-  {
-   "eventId": 501410,
-   "id": "501410-363",
-   "dt": "2026-12-16 22:00:00",
-   "name": "K.Sedlacek - D.Munyua",
-   "league": "PDC Dünya Dart Şampiyonasi",
-   "sport": "Dart",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Alexandra Palace",
-   "city": "Londra",
-   "url": "https://www.sporekrani.com/501410/2026/12/16/k.sedlacek-d.munyua-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
-   "iso": "2026-12-16T22:00:00+03:00"
-  },
-  {
-   "eventId": 497510,
-   "id": "497510-439",
-   "dt": "2026-12-16 22:15:00",
-   "name": "Panathinaikos - Kizilyildiz",
-   "league": "Euroleague",
-   "sport": "Basketbol",
-   "channel": "S Sport 2",
-   "channelId": 439,
-   "platforms": [
-    "Turkcell TV+",
-    "Disney Plus",
-    "Web"
-   ],
-   "tags": [
-    "tv+",
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Olimpic Sports Center",
-   "city": "Atina",
-   "url": "https://www.sporekrani.com/497510/2026/12/16/panathinaikos-kizilyildiz-euroleague-hangi-kanalda",
-   "iso": "2026-12-16T22:15:00+03:00"
-  },
-  {
-   "eventId": 497510,
-   "id": "497510-363",
-   "dt": "2026-12-16 22:15:00",
-   "name": "Panathinaikos - Kizilyildiz",
-   "league": "Euroleague",
-   "sport": "Basketbol",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Olimpic Sports Center",
-   "city": "Atina",
-   "url": "https://www.sporekrani.com/497510/2026/12/16/panathinaikos-kizilyildiz-euroleague-hangi-kanalda",
-   "iso": "2026-12-16T22:15:00+03:00"
-  },
-  {
-   "eventId": 497511,
-   "id": "497511-362",
-   "dt": "2026-12-16 22:30:00",
-   "name": "Baskonia - Barcelona",
-   "league": "Euroleague",
-   "sport": "Basketbol",
-   "channel": "S Sport",
-   "channelId": 362,
-   "platforms": [
-    "Turkcell TV+",
-    "Disney Plus",
-    "Web"
-   ],
-   "tags": [
-    "tv+",
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Fernando Buesa Arena",
-   "city": "Vitoria-Gasteiz",
-   "url": "https://www.sporekrani.com/497511/2026/12/16/baskonia-barcelona-euroleague-hangi-kanalda",
-   "iso": "2026-12-16T22:30:00+03:00"
-  },
-  {
-   "eventId": 497511,
-   "id": "497511-363",
-   "dt": "2026-12-16 22:30:00",
-   "name": "Baskonia - Barcelona",
-   "league": "Euroleague",
-   "sport": "Basketbol",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Fernando Buesa Arena",
-   "city": "Vitoria-Gasteiz",
-   "url": "https://www.sporekrani.com/497511/2026/12/16/baskonia-barcelona-euroleague-hangi-kanalda",
-   "iso": "2026-12-16T22:30:00+03:00"
-  },
-  {
-   "eventId": 501411,
-   "id": "501411-363",
-   "dt": "2026-12-16 22:30:00",
-   "name": "Crystal Palace - Sunderland",
-   "league": "İngiltere Lig Kupasi",
-   "sport": "Futbol",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Selhurst Park",
-   "city": "Londra",
-   "url": "https://www.sporekrani.com/501411/2026/12/16/crystal-palace-sunderland-ingiltere-lig-kupasi-ceyrek-final-hangi-kanalda",
-   "iso": "2026-12-16T22:30:00+03:00"
-  },
-  {
-   "eventId": 502080,
-   "id": "502080-363",
-   "dt": "2026-12-16 22:45:00",
-   "name": "R.vBarneveld - G.Hayter",
-   "league": "PDC Dünya Dart Şampiyonasi",
-   "sport": "Dart",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Alexandra Palace",
-   "city": "Londra",
-   "url": "https://www.sporekrani.com/502080/2026/12/16/r.vbarneveld-g.hayter-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
-   "iso": "2026-12-16T22:45:00+03:00"
-  },
-  {
-   "eventId": 501412,
-   "id": "501412-363",
-   "dt": "2026-12-16 23:00:00",
-   "name": "Liverpool - Bournemouth",
-   "league": "İngiltere Lig Kupasi",
-   "sport": "Futbol",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Anfield",
-   "city": "Liverpool",
-   "url": "https://www.sporekrani.com/501412/2026/12/16/liverpool-bournemouth-ingiltere-lig-kupasi-ceyrek-final-hangi-kanalda",
-   "iso": "2026-12-16T23:00:00+03:00"
-  },
-  {
-   "eventId": 501413,
-   "id": "501413-363",
-   "dt": "2026-12-16 23:00:00",
-   "name": "PSV - Vitesse",
-   "league": "Hollanda KNVB Beker",
-   "sport": "Futbol",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Philips Stadion",
-   "city": "Eindhoven",
-   "url": "https://www.sporekrani.com/501413/2026/12/16/psv-vitesse-hollanda-knvb-beker-hangi-kanalda",
-   "iso": "2026-12-16T23:00:00+03:00"
-  },
-  {
-   "eventId": 501859,
-   "id": "501859-340",
-   "dt": "2026-12-16 23:00:00",
-   "name": "Napoli - Fiorentina",
-   "league": "İtalya Kupasi",
-   "sport": "Futbol",
-   "channel": "TRT Spor",
-   "channelId": 340,
-   "platforms": [
-    "Digiturk",
-    "D Smart",
-    "Kablo TV",
-    "Şifresiz",
-    "Tivibu",
-    "Web",
-    "Turkcell TV+"
-   ],
-   "tags": [
-    "tv+",
-    "bein",
-    "trt"
-   ],
-   "stadium": "Stadio Diego Armando Maradona",
-   "city": "Naples",
-   "url": "https://www.sporekrani.com/501859/2026/12/16/napoli-fiorentina-italya-kupasi-hangi-kanalda",
-   "iso": "2026-12-16T23:00:00+03:00"
-  },
-  {
-   "eventId": 502081,
-   "id": "502081-363",
-   "dt": "2026-12-16 23:30:00",
-   "name": "L.Humphries - O.Bates",
-   "league": "PDC Dünya Dart Şampiyonasi",
-   "sport": "Dart",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Alexandra Palace",
-   "city": "Londra",
-   "url": "https://www.sporekrani.com/502081/2026/12/16/l.humphries-o.bates-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
-   "iso": "2026-12-16T23:30:00+03:00"
-  },
   {
    "eventId": 502082,
    "id": "502082-363",
@@ -1768,6 +1041,363 @@
    "iso": "2026-12-17T23:00:00+03:00"
   },
   {
+   "eventId": 499605,
+   "id": "499605-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Atalanta - Mjallby",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "New Balance Arena",
+   "city": "Bergamo",
+   "url": "https://www.sporekrani.com/499605/2026/12/17/atalanta-mjallby-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499621,
+   "id": "499621-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Uni. Craiova - Kopenhag",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Stadionul Ion Oblemenco",
+   "city": "Craiova",
+   "url": "https://www.sporekrani.com/499621/2026/12/17/uni.-craiova-kopenhag-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499620,
+   "id": "499620-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Twente - Kairat Almaty",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "De Grolsch Veste",
+   "city": "Enschede",
+   "url": "https://www.sporekrani.com/499620/2026/12/17/twente-kairat-almaty-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499619,
+   "id": "499619-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Panathinaikos - Brighton",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Atina Olimpiyat",
+   "city": "Atina",
+   "url": "https://www.sporekrani.com/499619/2026/12/17/panathinaikos-brighton-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499618,
+   "id": "499618-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Pafos - Hearts",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Alphamega",
+   "city": "Kolossi",
+   "url": "https://www.sporekrani.com/499618/2026/12/17/pafos-hearts-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499617,
+   "id": "499617-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Nordsjaelland - KuPS",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Right to Dream Park",
+   "city": "Farum",
+   "url": "https://www.sporekrani.com/499617/2026/12/17/nordsjaelland-kups-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499616,
+   "id": "499616-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Monaco - Lincoln City",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Stade Louis II",
+   "city": "Monaco",
+   "url": "https://www.sporekrani.com/499616/2026/12/17/monaco-lincoln-city-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499615,
+   "id": "499615-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Midtjylland - Hajduk Split",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "MCH Arena",
+   "city": "Herning",
+   "url": "https://www.sporekrani.com/499615/2026/12/17/midtjylland-hajduk-split-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499614,
+   "id": "499614-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Lugano - St.Truiden",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Cornaredo",
+   "city": "Lugano",
+   "url": "https://www.sporekrani.com/499614/2026/12/17/lugano-st.truiden-uefa-avrupa-konferans-ligi-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499613,
+   "id": "499613-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Kauno Zalgiris - Freiburg",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Darius and Girenas",
+   "city": "Kaunas",
+   "url": "https://www.sporekrani.com/499613/2026/12/17/kauno-zalgiris-freiburg-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499612,
+   "id": "499612-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Jablonec - Iberia 1999",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Stadion Strelnice",
+   "city": "Jablonec nad Niso",
+   "url": "https://www.sporekrani.com/499612/2026/12/17/jablonec-iberia-1999-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499611,
+   "id": "499611-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Inter Escaldes - Aarhus",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Estadi de la FAF",
+   "city": "Encamp",
+   "url": "https://www.sporekrani.com/499611/2026/12/17/inter-escaldes-aarhus-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499610,
+   "id": "499610-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "KAA Gent - Brann",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Planet Group Arena",
+   "city": "Gent",
+   "url": "https://www.sporekrani.com/499610/2026/12/17/kaa-gent-brann-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499609,
+   "id": "499609-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "CSKA Sofya - Thun",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "National Stadium Vasil Levski",
+   "city": "Sofya",
+   "url": "https://www.sporekrani.com/499609/2026/12/17/cska-sofya-thun-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499607,
+   "id": "499607-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Braga - Egnatia",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Estádio Municipal de Braga",
+   "city": "Braga",
+   "url": "https://www.sporekrani.com/499607/2026/12/17/braga-egnatia-uefa-avrupa-konferans-ligi-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499606,
+   "id": "499606-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Borac Banja Luka - Riga",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Gradski stadion Banja Luka",
+   "city": "Banja Luka",
+   "url": "https://www.sporekrani.com/499606/2026/12/17/borac-banja-luka-riga-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
+   "eventId": 499604,
+   "id": "499604-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Ajax - Getafe",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Johan Cruijff Arena",
+   "city": "Amsterdam",
+   "url": "https://www.sporekrani.com/499604/2026/12/17/ajax-getafe-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "iso": "2026-12-17T23:00:00+03:00"
+  },
+  {
    "eventId": 494976,
    "id": "494976-1144",
    "dt": "2026-12-18 05:00:00",
@@ -2038,6 +1668,48 @@
    "stadium": "Diyarbakır",
    "city": "Diyarbakır",
    "url": "https://www.sporekrani.com/497175/2026/12/18/amedspor-goztepe-trendyol-super-lig-hangi-kanalda",
+   "iso": "2026-12-18T20:00:00+03:00"
+  },
+  {
+   "eventId": 502086,
+   "id": "502086-355",
+   "dt": "2026-12-18 20:00:00",
+   "name": "Nice - Toulouse",
+   "league": "Fransa Kupasi",
+   "sport": "Futbol",
+   "channel": "Bein Sports 4",
+   "channelId": 355,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Allianz Riviera",
+   "city": "Nice",
+   "url": "https://www.sporekrani.com/502086/2026/12/18/nice-toulouse-fransa-kupasi-hangi-kanalda",
+   "iso": "2026-12-18T20:00:00+03:00"
+  },
+  {
+   "eventId": 501551,
+   "id": "501551-356",
+   "dt": "2026-12-18 20:00:00",
+   "name": "Bursaspor - Ümraniyespor",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports Max 1",
+   "channelId": 356,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Atatürk Spor Kompleksi Matlı",
+   "city": "Bursa",
+   "url": "https://www.sporekrani.com/501551/2026/12/18/bursaspor-umraniyespor-trendyol-1.-lig-hangi-kanalda",
    "iso": "2026-12-18T20:00:00+03:00"
   },
   {
@@ -2348,6 +2020,48 @@
    "city": "Münih",
    "url": "https://www.sporekrani.com/499028/2026/12/18/bayern-munih-werder-bremen-almanya-bundesliga-hangi-kanalda",
    "iso": "2026-12-18T22:30:00+03:00"
+  },
+  {
+   "eventId": 502088,
+   "id": "502088-354",
+   "dt": "2026-12-18 22:45:00",
+   "name": "Stade Bordelais - Lorient",
+   "league": "Fransa Kupasi",
+   "sport": "Futbol",
+   "channel": "Bein Sports 3",
+   "channelId": 354,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Stade Sainte-Germaine",
+   "city": "Le-Bouscat",
+   "url": "https://www.sporekrani.com/502088/2026/12/18/stade-bordelais-lorient-fransa-kupasi-hangi-kanalda",
+   "iso": "2026-12-18T22:45:00+03:00"
+  },
+  {
+   "eventId": 502087,
+   "id": "502087-355",
+   "dt": "2026-12-18 22:45:00",
+   "name": "Oberlauterbach - Strasbourg",
+   "league": "Fransa Kupasi",
+   "sport": "Futbol",
+   "channel": "Bein Sports 4",
+   "channelId": 355,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Stade de la Meinau",
+   "city": "Strasbourg",
+   "url": "https://www.sporekrani.com/502087/2026/12/18/oberlauterbach-strasbourg-fransa-kupasi-hangi-kanalda",
+   "iso": "2026-12-18T22:45:00+03:00"
   },
   {
    "eventId": 499103,
@@ -2736,6 +2450,27 @@
   },
   {
    "eventId": 501552,
+   "id": "501552-353",
+   "dt": "2026-12-19 13:30:00",
+   "name": "Batman Petrol - Antalyaspor",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 2",
+   "channelId": 353,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Batman Şehir",
+   "city": "Batman",
+   "url": "https://www.sporekrani.com/501552/2026/12/19/batman-petrol-antalyaspor-trendyol-1.-lig-hangi-kanalda",
+   "iso": "2026-12-19T13:30:00+03:00"
+  },
+  {
+   "eventId": 501552,
    "id": "501552-351",
    "dt": "2026-12-19 13:30:00",
    "name": "Batman Petrol - Antalyaspor",
@@ -2802,6 +2537,27 @@
    "city": "Hamburg",
    "url": "https://www.sporekrani.com/499058/2026/12/19/st.pauli-hertha-berlin-almanya-bundesliga-2-hangi-kanalda",
    "iso": "2026-12-19T15:00:00+03:00"
+  },
+  {
+   "eventId": 499142,
+   "id": "499142-354",
+   "dt": "2026-12-19 15:30:00",
+   "name": "Brentford - Newcastle",
+   "league": "İngiltere Premier Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 3",
+   "channelId": 354,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Brentford Community",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/499142/2026/12/19/brentford-newcastle-ingiltere-premier-lig-hangi-kanalda",
+   "iso": "2026-12-19T15:30:00+03:00"
   },
   {
    "eventId": 493837,
@@ -2884,6 +2640,27 @@
    "stadium": "İstanbul Başakşehir Fatih Terim",
    "city": "İstanbul",
    "url": "https://www.sporekrani.com/497177/2026/12/19/istanbul-basaksehir-erzurumspor-trendyol-super-lig-hangi-kanalda",
+   "iso": "2026-12-19T16:00:00+03:00"
+  },
+  {
+   "eventId": 501554,
+   "id": "501554-353",
+   "dt": "2026-12-19 16:00:00",
+   "name": "Esenler Erokspor - Bandırmaspor",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 2",
+   "channelId": 353,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Esenler Erokspor",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/501554/2026/12/19/esenler-erokspor-bandirmaspor-trendyol-1.-lig-hangi-kanalda",
    "iso": "2026-12-19T16:00:00+03:00"
   },
   {
@@ -3060,6 +2837,33 @@
    "iso": "2026-12-19T16:00:00+03:00"
   },
   {
+   "eventId": 501430,
+   "id": "501430-1118",
+   "dt": "2026-12-19 17:00:00",
+   "name": "Yarı Final Maç 1",
+   "league": "FiVB Erkekler Kulüpler Şampiyonasi",
+   "sport": "Voleybol",
+   "channel": "HT Spor",
+   "channelId": 1118,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Tivibu",
+    "Kablo TV",
+    "Turkcell TV+",
+    "Web",
+    "Şifresiz"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "DMD Arena Częstochowa",
+   "city": "Częstochowa",
+   "url": "https://www.sporekrani.com/501430/2026/12/19/yari-final-mac-1-yari-final-fivb-erkekler-kulupler-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-19T17:00:00+03:00"
+  },
+  {
    "eventId": 499104,
    "id": "499104-439",
    "dt": "2026-12-19 17:00:00",
@@ -3210,6 +3014,48 @@
    "iso": "2026-12-19T17:30:00+03:00"
   },
   {
+   "eventId": 499145,
+   "id": "499145-354",
+   "dt": "2026-12-19 18:00:00",
+   "name": "Manchester City - Hull City",
+   "league": "İngiltere Premier Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 3",
+   "channelId": 354,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Etihad",
+   "city": "Manchester",
+   "url": "https://www.sporekrani.com/499145/2026/12/19/manchester-city-hull-city-ingiltere-premier-lig-hangi-kanalda",
+   "iso": "2026-12-19T18:00:00+03:00"
+  },
+  {
+   "eventId": 499144,
+   "id": "499144-355",
+   "dt": "2026-12-19 18:00:00",
+   "name": "Leeds United - Fulham",
+   "league": "İngiltere Premier Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 4",
+   "channelId": 355,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Elland Road",
+   "city": "Leeds",
+   "url": "https://www.sporekrani.com/499144/2026/12/19/leeds-united-fulham-ingiltere-premier-lig-hangi-kanalda",
+   "iso": "2026-12-19T18:00:00+03:00"
+  },
+  {
    "eventId": 493838,
    "id": "493838-899",
    "dt": "2026-12-19 18:00:00",
@@ -3228,6 +3074,27 @@
    "stadium": "Pamukkale Üniversitesi Spor Salonu",
    "city": "Denizli",
    "url": "https://www.sporekrani.com/493838/2026/12/19/denizli-basket-bandirma-bordo-basketbol-super-ligi-hangi-kanalda",
+   "iso": "2026-12-19T18:00:00+03:00"
+  },
+  {
+   "eventId": 499143,
+   "id": "499143-356",
+   "dt": "2026-12-19 18:00:00",
+   "name": "Bournemouth - Coventry",
+   "league": "İngiltere Premier Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports Max 1",
+   "channelId": 356,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Vitality",
+   "city": "Bournemouth",
+   "url": "https://www.sporekrani.com/499143/2026/12/19/bournemouth-coventry-ingiltere-premier-lig-hangi-kanalda",
    "iso": "2026-12-19T18:00:00+03:00"
   },
   {
@@ -3406,6 +3273,27 @@
   },
   {
    "eventId": 501555,
+   "id": "501555-353",
+   "dt": "2026-12-19 19:00:00",
+   "name": "Fatih Karagümrük - Bodrumspor",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 2",
+   "channelId": 353,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Yusuf Ziya Öniş",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/501555/2026/12/19/fatih-karagumruk-bodrumspor-trendyol-1.-lig-hangi-kanalda",
+   "iso": "2026-12-19T19:00:00+03:00"
+  },
+  {
+   "eventId": 501555,
    "id": "501555-351",
    "dt": "2026-12-19 19:00:00",
    "name": "Fatih Karagümrük - Bodrumspor",
@@ -3543,6 +3431,27 @@
    "iso": "2026-12-19T19:00:00+03:00"
   },
   {
+   "eventId": 502089,
+   "id": "502089-355",
+   "dt": "2026-12-19 20:00:00",
+   "name": "Lannion - Le Mans",
+   "league": "Fransa Kupasi",
+   "sport": "Futbol",
+   "channel": "Bein Sports 4",
+   "channelId": 355,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Stade Rene Guillou",
+   "city": "Lannion",
+   "url": "https://www.sporekrani.com/502089/2026/12/19/lannion-le-mans-fransa-kupasi-hangi-kanalda",
+   "iso": "2026-12-19T20:00:00+03:00"
+  },
+  {
    "eventId": 499105,
    "id": "499105-439",
    "dt": "2026-12-19 20:00:00",
@@ -3610,6 +3519,27 @@
   },
   {
    "eventId": 499146,
+   "id": "499146-354",
+   "dt": "2026-12-19 20:30:00",
+   "name": "Liverpool - Tottenham",
+   "league": "İngiltere Premier Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 3",
+   "channelId": 354,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Anfield",
+   "city": "Liverpool",
+   "url": "https://www.sporekrani.com/499146/2026/12/19/liverpool-tottenham-ingiltere-premier-lig-hangi-kanalda",
+   "iso": "2026-12-19T20:30:00+03:00"
+  },
+  {
+   "eventId": 499146,
    "id": "499146-351",
    "dt": "2026-12-19 20:30:00",
    "name": "Liverpool - Tottenham",
@@ -3626,6 +3556,33 @@
    "stadium": "Anfield",
    "city": "Liverpool",
    "url": "https://www.sporekrani.com/499146/2026/12/19/liverpool-tottenham-ingiltere-premier-lig-hangi-kanalda",
+   "iso": "2026-12-19T20:30:00+03:00"
+  },
+  {
+   "eventId": 501436,
+   "id": "501436-1118",
+   "dt": "2026-12-19 20:30:00",
+   "name": "Yarı Final Maç 2",
+   "league": "FiVB Erkekler Kulüpler Şampiyonasi",
+   "sport": "Voleybol",
+   "channel": "HT Spor",
+   "channelId": 1118,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Tivibu",
+    "Kablo TV",
+    "Turkcell TV+",
+    "Web",
+    "Şifresiz"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "DMD Arena Częstochowa",
+   "city": "Częstochowa",
+   "url": "https://www.sporekrani.com/501436/2026/12/19/yari-final-mac-2-yari-final-fivb-erkekler-kulupler-sampiyonasi-hangi-kanalda",
    "iso": "2026-12-19T20:30:00+03:00"
   },
   {
@@ -3716,6 +3673,27 @@
    "iso": "2026-12-19T20:30:00+03:00"
   },
   {
+   "eventId": 502084,
+   "id": "502084-356",
+   "dt": "2026-12-19 22:00:00",
+   "name": "Stan Wawrinka Farewell",
+   "league": "Stan Wawrinka",
+   "sport": "Tenis",
+   "channel": "Bein Sports Max 1",
+   "channelId": 356,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "İstanbul",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/502084/2026/12/19/stan-wawrinka-farewell-stan-wawrinka-hangi-kanalda",
+   "iso": "2026-12-19T22:00:00+03:00"
+  },
+  {
    "eventId": 501437,
    "id": "501437-363",
    "dt": "2026-12-19 22:00:00",
@@ -3780,6 +3758,27 @@
    "city": "Roma",
    "url": "https://www.sporekrani.com/499106/2026/12/19/roma-juventus-italya-serie-a-hangi-kanalda",
    "iso": "2026-12-19T22:45:00+03:00"
+  },
+  {
+   "eventId": 502090,
+   "id": "502090-355",
+   "dt": "2026-12-19 23:00:00",
+   "name": "Milizac - PSG",
+   "league": "Fransa Kupasi",
+   "sport": "Futbol",
+   "channel": "Bein Sports 4",
+   "channelId": 355,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Paradis G.",
+   "city": "Milizac",
+   "url": "https://www.sporekrani.com/502090/2026/12/19/milizac-psg-fransa-kupasi-hangi-kanalda",
+   "iso": "2026-12-19T23:00:00+03:00"
   },
   {
    "eventId": 500709,
@@ -4004,6 +4003,27 @@
   },
   {
    "eventId": 501556,
+   "id": "501556-353",
+   "dt": "2026-12-20 13:30:00",
+   "name": "İstanbulspor - Sivasspor",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 2",
+   "channelId": 353,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Necmi Kadıoğlu",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/501556/2026/12/20/istanbulspor-sivasspor-trendyol-1.-lig-hangi-kanalda",
+   "iso": "2026-12-20T13:30:00+03:00"
+  },
+  {
+   "eventId": 501556,
    "id": "501556-351",
    "dt": "2026-12-20 13:30:00",
    "name": "İstanbulspor - Sivasspor",
@@ -4181,6 +4201,27 @@
   },
   {
    "eventId": 501557,
+   "id": "501557-353",
+   "dt": "2026-12-20 16:00:00",
+   "name": "Iğdir FK - Vanspor",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 2",
+   "channelId": 353,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Aktepe",
+   "city": "Ankara",
+   "url": "https://www.sporekrani.com/501557/2026/12/20/igdir-fk-vanspor-trendyol-1.-lig-hangi-kanalda",
+   "iso": "2026-12-20T16:00:00+03:00"
+  },
+  {
+   "eventId": 501557,
    "id": "501557-351",
    "dt": "2026-12-20 16:00:00",
    "name": "Iğdir FK - Vanspor",
@@ -4292,6 +4333,170 @@
    "city": "Częstochowa",
    "url": "https://www.sporekrani.com/501442/2026/12/20/3unculuk-3unculuk-fivb-erkekler-kulupler-sampiyonasi-hangi-kanalda",
    "iso": "2026-12-20T16:30:00+03:00"
+  },
+  {
+   "eventId": 502095,
+   "id": "502095-357",
+   "dt": "2026-12-20 16:45:00",
+   "name": "Valenciennes - Lille",
+   "league": "Fransa Kupasi",
+   "sport": "Futbol",
+   "channel": "Bein Sports Max 2",
+   "channelId": 357,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Stade du Hainaut",
+   "city": "Valenciennes",
+   "url": "https://www.sporekrani.com/502095/2026/12/20/valenciennes-lille-fransa-kupasi-hangi-kanalda",
+   "iso": "2026-12-20T16:45:00+03:00"
+  },
+  {
+   "eventId": 502092,
+   "id": "502092-351",
+   "dt": "2026-12-20 16:45:00",
+   "name": "Paris FC - Sochaux",
+   "league": "Fransa Kupasi",
+   "sport": "Futbol",
+   "channel": "Bein Sports beIN Connect",
+   "channelId": 351,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Stade Jean Bouin",
+   "city": "Paris",
+   "url": "https://www.sporekrani.com/502092/2026/12/20/paris-fc-sochaux-fransa-kupasi-hangi-kanalda",
+   "iso": "2026-12-20T16:45:00+03:00"
+  },
+  {
+   "eventId": 502093,
+   "id": "502093-351",
+   "dt": "2026-12-20 16:45:00",
+   "name": "Sable - Rennes",
+   "league": "Fransa Kupasi",
+   "sport": "Futbol",
+   "channel": "Bein Sports beIN Connect",
+   "channelId": 351,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Stade Remy Lambert",
+   "city": "Sable-sur-Sarthe",
+   "url": "https://www.sporekrani.com/502093/2026/12/20/sable-rennes-fransa-kupasi-hangi-kanalda",
+   "iso": "2026-12-20T16:45:00+03:00"
+  },
+  {
+   "eventId": 502094,
+   "id": "502094-351",
+   "dt": "2026-12-20 16:45:00",
+   "name": "US Castanet - Marsilya",
+   "league": "Fransa Kupasi",
+   "sport": "Futbol",
+   "channel": "Bein Sports beIN Connect",
+   "channelId": 351,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Stadium de Toulouse",
+   "city": "Toulouse",
+   "url": "https://www.sporekrani.com/502094/2026/12/20/us-castanet-marsilya-fransa-kupasi-hangi-kanalda",
+   "iso": "2026-12-20T16:45:00+03:00"
+  },
+  {
+   "eventId": 502091,
+   "id": "502091-351",
+   "dt": "2026-12-20 16:45:00",
+   "name": "Lyon - Nancy",
+   "league": "Fransa Kupasi",
+   "sport": "Futbol",
+   "channel": "Bein Sports beIN Connect",
+   "channelId": 351,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Parc Olympique Lyonnais",
+   "city": "Lyon",
+   "url": "https://www.sporekrani.com/502091/2026/12/20/lyon-nancy-fransa-kupasi-hangi-kanalda",
+   "iso": "2026-12-20T16:45:00+03:00"
+  },
+  {
+   "eventId": 499147,
+   "id": "499147-354",
+   "dt": "2026-12-20 17:00:00",
+   "name": "Brighton - Ipswich Town",
+   "league": "İngiltere Premier Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 3",
+   "channelId": 354,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Amex",
+   "city": "Brighton",
+   "url": "https://www.sporekrani.com/499147/2026/12/20/brighton-ipswich-town-ingiltere-premier-lig-hangi-kanalda",
+   "iso": "2026-12-20T17:00:00+03:00"
+  },
+  {
+   "eventId": 499148,
+   "id": "499148-355",
+   "dt": "2026-12-20 17:00:00",
+   "name": "Nottingham Forest - Everton",
+   "league": "İngiltere Premier Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 4",
+   "channelId": 355,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "City Ground",
+   "city": "Nottingham",
+   "url": "https://www.sporekrani.com/499148/2026/12/20/nottingham-forest-everton-ingiltere-premier-lig-hangi-kanalda",
+   "iso": "2026-12-20T17:00:00+03:00"
+  },
+  {
+   "eventId": 499149,
+   "id": "499149-356",
+   "dt": "2026-12-20 17:00:00",
+   "name": "Sunderland - Crystal Palace",
+   "league": "İngiltere Premier Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports Max 1",
+   "channelId": 356,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Stadium of Light",
+   "city": "Sunderland",
+   "url": "https://www.sporekrani.com/499149/2026/12/20/sunderland-crystal-palace-ingiltere-premier-lig-hangi-kanalda",
+   "iso": "2026-12-20T17:00:00+03:00"
   },
   {
    "eventId": 499147,
@@ -4550,6 +4755,27 @@
   },
   {
    "eventId": 501558,
+   "id": "501558-353",
+   "dt": "2026-12-20 19:00:00",
+   "name": "Muğlaspor - Keçiörengücü",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 2",
+   "channelId": 353,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Muğla Atatürk",
+   "city": "Muğla",
+   "url": "https://www.sporekrani.com/501558/2026/12/20/muglaspor-keciorengucu-trendyol-1.-lig-hangi-kanalda",
+   "iso": "2026-12-20T19:00:00+03:00"
+  },
+  {
+   "eventId": 501558,
    "id": "501558-351",
    "dt": "2026-12-20 19:00:00",
    "name": "Muğlaspor - Keçiörengücü",
@@ -4643,6 +4869,48 @@
    "city": "İstanbul",
    "url": "https://www.sporekrani.com/499501/2026/12/20/galatasaray-daikin-thy-tvf-sultanlar-ligi-hangi-kanalda",
    "iso": "2026-12-20T19:00:00+03:00"
+  },
+  {
+   "eventId": 499150,
+   "id": "499150-354",
+   "dt": "2026-12-20 19:30:00",
+   "name": "Arsenal - Manchester Utd",
+   "league": "İngiltere Premier Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 3",
+   "channelId": 354,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Emirates",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/499150/2026/12/20/arsenal-manchester-utd-ingiltere-premier-lig-hangi-kanalda",
+   "iso": "2026-12-20T19:30:00+03:00"
+  },
+  {
+   "eventId": 502096,
+   "id": "502096-355",
+   "dt": "2026-12-20 19:30:00",
+   "name": "Riviera - Monaco",
+   "league": "Fransa Kupasi",
+   "sport": "Futbol",
+   "channel": "Bein Sports 4",
+   "channelId": 355,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Stade de la Plaine du Var",
+   "city": "Nice",
+   "url": "https://www.sporekrani.com/502096/2026/12/20/riviera-monaco-fransa-kupasi-hangi-kanalda",
+   "iso": "2026-12-20T19:30:00+03:00"
   },
   {
    "eventId": 499150,
@@ -4965,6 +5233,27 @@
    "iso": "2026-12-20T22:45:00+03:00"
   },
   {
+   "eventId": 502097,
+   "id": "502097-355",
+   "dt": "2026-12-20 23:00:00",
+   "name": "Lens - Reipertswiller",
+   "league": "Fransa Kupasi",
+   "sport": "Futbol",
+   "channel": "Bein Sports 4",
+   "channelId": 355,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Stade Bollaert-Delelis",
+   "city": "Lens",
+   "url": "https://www.sporekrani.com/502097/2026/12/20/lens-reipertswiller-fransa-kupasi-hangi-kanalda",
+   "iso": "2026-12-20T23:00:00+03:00"
+  },
+  {
    "eventId": 500714,
    "id": "500714-362",
    "dt": "2026-12-20 23:00:00",
@@ -5225,6 +5514,27 @@
   },
   {
    "eventId": 501559,
+   "id": "501559-353",
+   "dt": "2026-12-21 17:00:00",
+   "name": "Mardin 1969 - Pendikspor",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 2",
+   "channelId": 353,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "21 Kasım Şehir",
+   "city": "Mardin",
+   "url": "https://www.sporekrani.com/501559/2026/12/21/mardin-1969-pendikspor-trendyol-1.-lig-hangi-kanalda",
+   "iso": "2026-12-21T17:00:00+03:00"
+  },
+  {
+   "eventId": 501559,
    "id": "501559-351",
    "dt": "2026-12-21 17:00:00",
    "name": "Mardin 1969 - Pendikspor",
@@ -5294,6 +5604,27 @@
   },
   {
    "eventId": 501560,
+   "id": "501560-353",
+   "dt": "2026-12-21 20:00:00",
+   "name": "Manisa FK - Sarıyer",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 2",
+   "channelId": 353,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Manisa 19 Mayıs",
+   "city": "Manisa",
+   "url": "https://www.sporekrani.com/501560/2026/12/21/manisa-fk-sariyer-trendyol-1.-lig-hangi-kanalda",
+   "iso": "2026-12-21T20:00:00+03:00"
+  },
+  {
+   "eventId": 501560,
    "id": "501560-351",
    "dt": "2026-12-21 20:00:00",
    "name": "Manisa FK - Sarıyer",
@@ -5341,6 +5672,27 @@
    "iso": "2026-12-21T20:00:00+03:00"
   },
   {
+   "eventId": 502098,
+   "id": "502098-355",
+   "dt": "2026-12-21 21:45:00",
+   "name": "Rio Ave - Benfica",
+   "league": "Portekiz Liga NOS",
+   "sport": "Futbol",
+   "channel": "Bein Sports 4",
+   "channelId": 355,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Estádio do Rio Ave",
+   "city": "Vila do Conde",
+   "url": "https://www.sporekrani.com/502098/2026/12/21/rio-ave-benfica-portekiz-liga-nos-hangi-kanalda",
+   "iso": "2026-12-21T21:45:00+03:00"
+  },
+  {
    "eventId": 501455,
    "id": "501455-363",
    "dt": "2026-12-21 22:00:00",
@@ -5360,6 +5712,27 @@
    "city": "Londra",
    "url": "https://www.sporekrani.com/501455/2026/12/21/yayin-14-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
    "iso": "2026-12-21T22:00:00+03:00"
+  },
+  {
+   "eventId": 499151,
+   "id": "499151-354",
+   "dt": "2026-12-21 23:00:00",
+   "name": "Chelsea - Aston Villa",
+   "league": "İngiltere Premier Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 3",
+   "channelId": 354,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Stamford Bridge",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/499151/2026/12/21/chelsea-aston-villa-ingiltere-premier-lig-hangi-kanalda",
+   "iso": "2026-12-21T23:00:00+03:00"
   },
   {
    "eventId": 499151,
@@ -5425,6 +5798,27 @@
    "city": "Bilbao",
    "url": "https://www.sporekrani.com/500715/2026/12/21/athletic-bilbao-real-betis-ispanya-la-liga-hangi-kanalda",
    "iso": "2026-12-21T23:00:00+03:00"
+  },
+  {
+   "eventId": 502099,
+   "id": "502099-355",
+   "dt": "2026-12-21 23:45:00",
+   "name": "Famalicao - Porto",
+   "league": "Portekiz Liga NOS",
+   "sport": "Futbol",
+   "channel": "Bein Sports 4",
+   "channelId": 355,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Municipal de Famalicao",
+   "city": "Vila Nova de Famalicao",
+   "url": "https://www.sporekrani.com/502099/2026/12/21/famalicao-porto-portekiz-liga-nos-hangi-kanalda",
+   "iso": "2026-12-21T23:45:00+03:00"
   },
   {
    "eventId": 500317,
@@ -6492,6 +6886,96 @@
    "iso": "2026-12-28T19:00:00+03:00"
   },
   {
+   "eventId": 497532,
+   "id": "497532-362",
+   "dt": "2026-12-29 20:45:00",
+   "name": "Fenerbahçe Tarfin - Panathinaikos",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport",
+   "channelId": 362,
+   "platforms": [
+    "Turkcell TV+",
+    "Disney Plus",
+    "Web"
+   ],
+   "tags": [
+    "tv+",
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Ülker Sports Arena",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/497532/2026/12/29/fenerbahce-tarfin-panathinaikos-euroleague-hangi-kanalda",
+   "iso": "2026-12-29T20:45:00+03:00"
+  },
+  {
+   "eventId": 497532,
+   "id": "497532-363",
+   "dt": "2026-12-29 20:45:00",
+   "name": "Fenerbahçe Tarfin - Panathinaikos",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Ülker Sports Arena",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/497532/2026/12/29/fenerbahce-tarfin-panathinaikos-euroleague-hangi-kanalda",
+   "iso": "2026-12-29T20:45:00+03:00"
+  },
+  {
+   "eventId": 497533,
+   "id": "497533-362",
+   "dt": "2026-12-29 21:00:00",
+   "name": "Hapoel Tel Aviv - Maccabi Fox",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport",
+   "channelId": 362,
+   "platforms": [
+    "Turkcell TV+",
+    "Disney Plus",
+    "Web"
+   ],
+   "tags": [
+    "tv+",
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Drive in Arena",
+   "city": "Tel Aviv",
+   "url": "https://www.sporekrani.com/497533/2026/12/29/hapoel-tel-aviv-maccabi-fox-euroleague-hangi-kanalda",
+   "iso": "2026-12-29T21:00:00+03:00"
+  },
+  {
+   "eventId": 497533,
+   "id": "497533-363",
+   "dt": "2026-12-29 21:00:00",
+   "name": "Hapoel Tel Aviv - Maccabi Fox",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Drive in Arena",
+   "city": "Tel Aviv",
+   "url": "https://www.sporekrani.com/497533/2026/12/29/hapoel-tel-aviv-maccabi-fox-euroleague-hangi-kanalda",
+   "iso": "2026-12-29T21:00:00+03:00"
+  },
+  {
    "eventId": 499162,
    "id": "499162-351",
    "dt": "2026-12-29 22:30:00",
@@ -6532,6 +7016,141 @@
    "iso": "2026-12-29T22:30:00+03:00"
   },
   {
+   "eventId": 497534,
+   "id": "497534-362",
+   "dt": "2026-12-29 22:30:00",
+   "name": "Baskonia - Valencia Basket",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport",
+   "channelId": 362,
+   "platforms": [
+    "Turkcell TV+",
+    "Disney Plus",
+    "Web"
+   ],
+   "tags": [
+    "tv+",
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Fernando Buesa Arena",
+   "city": "Vitoria-Gasteiz",
+   "url": "https://www.sporekrani.com/497534/2026/12/29/baskonia-valencia-basket-euroleague-hangi-kanalda",
+   "iso": "2026-12-29T22:30:00+03:00"
+  },
+  {
+   "eventId": 497534,
+   "id": "497534-363",
+   "dt": "2026-12-29 22:30:00",
+   "name": "Baskonia - Valencia Basket",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Fernando Buesa Arena",
+   "city": "Vitoria-Gasteiz",
+   "url": "https://www.sporekrani.com/497534/2026/12/29/baskonia-valencia-basket-euroleague-hangi-kanalda",
+   "iso": "2026-12-29T22:30:00+03:00"
+  },
+  {
+   "eventId": 497535,
+   "id": "497535-362",
+   "dt": "2026-12-29 22:45:00",
+   "name": "Partizan - Zalgiris Kaunas",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport",
+   "channelId": 362,
+   "platforms": [
+    "Turkcell TV+",
+    "Disney Plus",
+    "Web"
+   ],
+   "tags": [
+    "tv+",
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Barış ve Dostluk Salonu",
+   "city": "Pire",
+   "url": "https://www.sporekrani.com/497535/2026/12/29/partizan-zalgiris-kaunas-euroleague-hangi-kanalda",
+   "iso": "2026-12-29T22:45:00+03:00"
+  },
+  {
+   "eventId": 497535,
+   "id": "497535-363",
+   "dt": "2026-12-29 22:45:00",
+   "name": "Partizan - Zalgiris Kaunas",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Barış ve Dostluk Salonu",
+   "city": "Pire",
+   "url": "https://www.sporekrani.com/497535/2026/12/29/partizan-zalgiris-kaunas-euroleague-hangi-kanalda",
+   "iso": "2026-12-29T22:45:00+03:00"
+  },
+  {
+   "eventId": 497536,
+   "id": "497536-362",
+   "dt": "2026-12-29 23:00:00",
+   "name": "Real Madrid - Dubai Basket",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport",
+   "channelId": 362,
+   "platforms": [
+    "Turkcell TV+",
+    "Disney Plus",
+    "Web"
+   ],
+   "tags": [
+    "tv+",
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Movistar Arena",
+   "city": "Madrid",
+   "url": "https://www.sporekrani.com/497536/2026/12/29/real-madrid-dubai-basket-euroleague-hangi-kanalda",
+   "iso": "2026-12-29T23:00:00+03:00"
+  },
+  {
+   "eventId": 497536,
+   "id": "497536-363",
+   "dt": "2026-12-29 23:00:00",
+   "name": "Real Madrid - Dubai Basket",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Movistar Arena",
+   "city": "Madrid",
+   "url": "https://www.sporekrani.com/497536/2026/12/29/real-madrid-dubai-basket-euroleague-hangi-kanalda",
+   "iso": "2026-12-29T23:00:00+03:00"
+  },
+  {
    "eventId": 499164,
    "id": "499164-351",
    "dt": "2026-12-29 23:15:00",
@@ -6550,6 +7169,141 @@
    "city": "Liverpool",
    "url": "https://www.sporekrani.com/499164/2026/12/29/everton-manchester-city-ingiltere-premier-lig-hangi-kanalda",
    "iso": "2026-12-29T23:15:00+03:00"
+  },
+  {
+   "eventId": 497537,
+   "id": "497537-362",
+   "dt": "2026-12-30 20:30:00",
+   "name": "Anadolu Efes - Barcelona",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport",
+   "channelId": 362,
+   "platforms": [
+    "Turkcell TV+",
+    "Disney Plus",
+    "Web"
+   ],
+   "tags": [
+    "tv+",
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Sinan Erdem Spor Salonu",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/497537/2026/12/30/anadolu-efes-barcelona-euroleague-hangi-kanalda",
+   "iso": "2026-12-30T20:30:00+03:00"
+  },
+  {
+   "eventId": 497537,
+   "id": "497537-363",
+   "dt": "2026-12-30 20:30:00",
+   "name": "Anadolu Efes - Barcelona",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Sinan Erdem Spor Salonu",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/497537/2026/12/30/anadolu-efes-barcelona-euroleague-hangi-kanalda",
+   "iso": "2026-12-30T20:30:00+03:00"
+  },
+  {
+   "eventId": 497538,
+   "id": "497538-362",
+   "dt": "2026-12-30 22:00:00",
+   "name": "Bayern Münih - Beşiktaş",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport",
+   "channelId": 362,
+   "platforms": [
+    "Turkcell TV+",
+    "Disney Plus",
+    "Web"
+   ],
+   "tags": [
+    "tv+",
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Audi Spor Salonu",
+   "city": "Münih",
+   "url": "https://www.sporekrani.com/497538/2026/12/30/bayern-munih-besiktas-euroleague-hangi-kanalda",
+   "iso": "2026-12-30T22:00:00+03:00"
+  },
+  {
+   "eventId": 497539,
+   "id": "497539-362",
+   "dt": "2026-12-30 22:00:00",
+   "name": "Asvel Villeurbanne - Olympiakos",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport",
+   "channelId": 362,
+   "platforms": [
+    "Turkcell TV+",
+    "Disney Plus",
+    "Web"
+   ],
+   "tags": [
+    "tv+",
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Aleksandar Nikolic Salonu",
+   "city": "Belgrad",
+   "url": "https://www.sporekrani.com/497539/2026/12/30/asvel-villeurbanne-olympiakos-euroleague-hangi-kanalda",
+   "iso": "2026-12-30T22:00:00+03:00"
+  },
+  {
+   "eventId": 497538,
+   "id": "497538-363",
+   "dt": "2026-12-30 22:00:00",
+   "name": "Bayern Münih - Beşiktaş",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Audi Spor Salonu",
+   "city": "Münih",
+   "url": "https://www.sporekrani.com/497538/2026/12/30/bayern-munih-besiktas-euroleague-hangi-kanalda",
+   "iso": "2026-12-30T22:00:00+03:00"
+  },
+  {
+   "eventId": 497539,
+   "id": "497539-363",
+   "dt": "2026-12-30 22:00:00",
+   "name": "Asvel Villeurbanne - Olympiakos",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Aleksandar Nikolic Salonu",
+   "city": "Belgrad",
+   "url": "https://www.sporekrani.com/497539/2026/12/30/asvel-villeurbanne-olympiakos-euroleague-hangi-kanalda",
+   "iso": "2026-12-30T22:00:00+03:00"
   },
   {
    "eventId": 499165,
@@ -6572,10 +7326,10 @@
    "iso": "2026-12-30T22:30:00+03:00"
   },
   {
-   "eventId": 499166,
-   "id": "499166-351",
+   "eventId": 499169,
+   "id": "499169-351",
    "dt": "2026-12-30 22:30:00",
-   "name": "Crystal Palace - Bournemouth",
+   "name": "Newcastle - Nottingham Forest",
    "league": "İngiltere Premier Lig",
    "sport": "Futbol",
    "channel": "Bein Sports beIN Connect",
@@ -6586,29 +7340,9 @@
    "tags": [
     "bein"
    ],
-   "stadium": "Selhurst Park",
-   "city": "Londra",
-   "url": "https://www.sporekrani.com/499166/2026/12/30/crystal-palace-bournemouth-ingiltere-premier-lig-hangi-kanalda",
-   "iso": "2026-12-30T22:30:00+03:00"
-  },
-  {
-   "eventId": 499167,
-   "id": "499167-351",
-   "dt": "2026-12-30 22:30:00",
-   "name": "Fulham - Arsenal",
-   "league": "İngiltere Premier Lig",
-   "sport": "Futbol",
-   "channel": "Bein Sports beIN Connect",
-   "channelId": 351,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ],
-   "stadium": "Craven Cottage",
-   "city": "Londra",
-   "url": "https://www.sporekrani.com/499167/2026/12/30/fulham-arsenal-ingiltere-premier-lig-hangi-kanalda",
+   "stadium": "St.James Park",
+   "city": "Newcastle",
+   "url": "https://www.sporekrani.com/499169/2026/12/30/newcastle-nottingham-forest-ingiltere-premier-lig-hangi-kanalda",
    "iso": "2026-12-30T22:30:00+03:00"
   },
   {
@@ -6632,10 +7366,10 @@
    "iso": "2026-12-30T22:30:00+03:00"
   },
   {
-   "eventId": 499169,
-   "id": "499169-351",
+   "eventId": 499167,
+   "id": "499167-351",
    "dt": "2026-12-30 22:30:00",
-   "name": "Newcastle - Nottingham Forest",
+   "name": "Fulham - Arsenal",
    "league": "İngiltere Premier Lig",
    "sport": "Futbol",
    "channel": "Bein Sports beIN Connect",
@@ -6646,10 +7380,120 @@
    "tags": [
     "bein"
    ],
-   "stadium": "St.James Park",
-   "city": "Newcastle",
-   "url": "https://www.sporekrani.com/499169/2026/12/30/newcastle-nottingham-forest-ingiltere-premier-lig-hangi-kanalda",
+   "stadium": "Craven Cottage",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/499167/2026/12/30/fulham-arsenal-ingiltere-premier-lig-hangi-kanalda",
    "iso": "2026-12-30T22:30:00+03:00"
+  },
+  {
+   "eventId": 499166,
+   "id": "499166-351",
+   "dt": "2026-12-30 22:30:00",
+   "name": "Crystal Palace - Bournemouth",
+   "league": "İngiltere Premier Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports beIN Connect",
+   "channelId": 351,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Selhurst Park",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/499166/2026/12/30/crystal-palace-bournemouth-ingiltere-premier-lig-hangi-kanalda",
+   "iso": "2026-12-30T22:30:00+03:00"
+  },
+  {
+   "eventId": 497540,
+   "id": "497540-362",
+   "dt": "2026-12-30 22:30:00",
+   "name": "Virtus Bologna - Olimpia Milano",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport",
+   "channelId": 362,
+   "platforms": [
+    "Turkcell TV+",
+    "Disney Plus",
+    "Web"
+   ],
+   "tags": [
+    "tv+",
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Segafredo Arena",
+   "city": "Bologna",
+   "url": "https://www.sporekrani.com/497540/2026/12/30/virtus-bologna-olimpia-milano-euroleague-hangi-kanalda",
+   "iso": "2026-12-30T22:30:00+03:00"
+  },
+  {
+   "eventId": 497540,
+   "id": "497540-363",
+   "dt": "2026-12-30 22:30:00",
+   "name": "Virtus Bologna - Olimpia Milano",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Segafredo Arena",
+   "city": "Bologna",
+   "url": "https://www.sporekrani.com/497540/2026/12/30/virtus-bologna-olimpia-milano-euroleague-hangi-kanalda",
+   "iso": "2026-12-30T22:30:00+03:00"
+  },
+  {
+   "eventId": 497541,
+   "id": "497541-362",
+   "dt": "2026-12-30 22:45:00",
+   "name": "Paris - Kizilyildiz",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport",
+   "channelId": 362,
+   "platforms": [
+    "Turkcell TV+",
+    "Disney Plus",
+    "Web"
+   ],
+   "tags": [
+    "tv+",
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Adidas Arena",
+   "city": "Paris",
+   "url": "https://www.sporekrani.com/497541/2026/12/30/paris-kizilyildiz-euroleague-hangi-kanalda",
+   "iso": "2026-12-30T22:45:00+03:00"
+  },
+  {
+   "eventId": 497541,
+   "id": "497541-363",
+   "dt": "2026-12-30 22:45:00",
+   "name": "Paris - Kizilyildiz",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Adidas Arena",
+   "city": "Paris",
+   "url": "https://www.sporekrani.com/497541/2026/12/30/paris-kizilyildiz-euroleague-hangi-kanalda",
+   "iso": "2026-12-30T22:45:00+03:00"
   },
   {
    "eventId": 499170,
@@ -7994,7 +8838,7 @@
    "slug": "arsenal",
    "name": "Arsenal",
    "league": "İngiltere Premier Lig",
-   "logo": "https://img.sporekrani.com/teams/LlHGXLlwczv2lKg5JDOqyMsKI2X81JWcbpc8eB7j.png",
+   "logo": "https://img.sporekrani.com/teams/Oyf1KjdNrQ3JRqlad56loSKdEvRBippxrf4sgKYr.png",
    "leagues": [
     "İngiltere Premier Lig"
    ],
@@ -8027,7 +8871,7 @@
    "slug": "barcelona",
    "name": "Barcelona",
    "league": "İspanya La Liga",
-   "logo": "https://img.sporekrani.com/teams/7MUp2L8u51DRJY7mdKX7PLHGiHV79C9GdACApKen.png",
+   "logo": "https://img.sporekrani.com/teams/V1BNoPDhMg8Ga7F3BZsRmaWtFdoylxIakmdCFFVH.png",
    "leagues": [
     "İspanya La Liga"
    ],
@@ -8049,7 +8893,7 @@
    "slug": "bayern-munih",
    "name": "Bayern Münih",
    "league": "Almanya Bundesliga",
-   "logo": "https://img.sporekrani.com/teams/rb4WlJNqNEP0AfifKIVhyQkDtaFFCSNatet1g0lx.png",
+   "logo": "https://img.sporekrani.com/teams/ChFzT4HIC7RNIALJSZU1Nf6N5rhhmbxxtCkmDe3h.png",
    "leagues": [
     "Almanya Bundesliga"
    ],
@@ -8104,7 +8948,7 @@
    "slug": "chelsea",
    "name": "Chelsea",
    "league": "İngiltere Premier Lig",
-   "logo": "https://img.sporekrani.com/teams/fQ57rqQNG1jN48OCyy7Y6BDvDfQWHvzV673ZvTX8.png",
+   "logo": "https://img.sporekrani.com/teams/HEaOoDOTOZxr47Y7oapYCUYyrX7oXF1kObvuta1I.png",
    "leagues": [
     "İngiltere Premier Lig"
    ],
@@ -8212,7 +9056,7 @@
    "slug": "inter",
    "name": "Inter",
    "league": "İtalya Serie A",
-   "logo": "https://img.sporekrani.com/teams/b30e2b88-0b94-44ca-924b-4e32350b43a1.png",
+   "logo": "https://img.sporekrani.com/teams/Jk9UQlFMIc8hH5fIxu2O8Y1O90kymjO6iIPHWnsY.png",
    "leagues": [
     "UEFA Avrupa Konferans Ligi",
     "İtalya Serie A"
@@ -8281,17 +9125,16 @@
    "league": "İngiltere Premier Lig",
    "logo": "https://img.sporekrani.com/teams/X76hf7UqTjpEwibxSUfBvyeMdUHQDmX8kfAU6hfR.png",
    "leagues": [
-    "İngiltere Lig Kupasi",
     "İngiltere Premier Lig"
    ],
-   "matchCount": 4,
-   "next": "2026-12-16T23:00:00+03:00"
+   "matchCount": 3,
+   "next": "2026-12-19T20:30:00+03:00"
   },
   {
    "slug": "manchester-city",
    "name": "Manchester City",
    "league": "İngiltere Premier Lig",
-   "logo": "https://img.sporekrani.com/teams/3c6f5d5a-4f40-4819-9a16-dfc0127e3da7.png",
+   "logo": "https://img.sporekrani.com/teams/n3uuqjXHIoLIVKbPeILQ1vH7Q4Gv1altDVjBN12B.png",
    "leagues": [
     "İngiltere Premier Lig"
    ],
@@ -8315,26 +9158,27 @@
    "league": "İtalya Serie A",
    "logo": "https://img.sporekrani.com/teams/HabaH51e4AEYIabuLgRB8Jmh6BMr3XqLhJmQxwYV.png",
    "leagues": [
-    "İtalya Kupasi",
     "İtalya Serie A"
    ],
-   "matchCount": 2,
-   "next": "2026-12-16T23:00:00+03:00"
+   "matchCount": 1,
+   "next": "2026-12-20T22:45:00+03:00"
   },
   {
    "slug": "psg",
    "name": "PSG",
-   "league": "Fransa Ligue 1",
+   "league": "Fransa Kupasi",
    "logo": "https://img.sporekrani.com/teams/V4H7yH7E3GBuSO94SIr4WuLrfqCZsFEC5hMm5mWH.png",
-   "leagues": [],
-   "matchCount": 0,
-   "next": ""
+   "leagues": [
+    "Fransa Kupasi"
+   ],
+   "matchCount": 1,
+   "next": "2026-12-19T23:00:00+03:00"
   },
   {
    "slug": "real-madrid",
    "name": "Real Madrid",
    "league": "İspanya La Liga",
-   "logo": "https://img.sporekrani.com/teams/cBa85Z6I0KcY2nCiaWz65BOAV88ryegMo7LGN20Y.png",
+   "logo": "https://img.sporekrani.com/teams/Clc4LOfTBSjPOeXnGfF4ot90t40BMgo2YiuAluuI.png",
    "leagues": [
     "İspanya Kral Kupasi Copa Del Rey",
     "İspanya La Liga"
@@ -8433,59 +9277,6 @@
   }
  ],
  "fixtures": [
-  {
-   "eventId": 501412,
-   "id": "tliverpool-501412-363",
-   "dt": "2026-12-16 23:00:00",
-   "name": "Liverpool - Bournemouth",
-   "league": "İngiltere Lig Kupasi",
-   "sport": "Futbol",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Anfield",
-   "city": "Liverpool",
-   "url": "https://www.sporekrani.com/501412/2026/12/16/liverpool-bournemouth-ingiltere-lig-kupasi-ceyrek-final-hangi-kanalda",
-   "team": "Liverpool",
-   "home": true,
-   "iso": "2026-12-16T23:00:00+03:00"
-  },
-  {
-   "eventId": 501859,
-   "id": "tnapoli-501859-340",
-   "dt": "2026-12-16 23:00:00",
-   "name": "Napoli - Fiorentina",
-   "league": "İtalya Kupasi",
-   "sport": "Futbol",
-   "channel": "TRT Spor",
-   "channelId": 340,
-   "platforms": [
-    "Digiturk",
-    "D Smart",
-    "Kablo TV",
-    "Şifresiz",
-    "Tivibu",
-    "Web",
-    "Turkcell TV+"
-   ],
-   "tags": [
-    "tv+",
-    "bein",
-    "trt"
-   ],
-   "stadium": "Stadio Diego Armando Maradona",
-   "city": "Naples",
-   "url": "https://www.sporekrani.com/501859/2026/12/16/napoli-fiorentina-italya-kupasi-hangi-kanalda",
-   "team": "Napoli",
-   "home": true,
-   "iso": "2026-12-16T23:00:00+03:00"
-  },
   {
    "eventId": 489834,
    "id": "tbandirmaspor-489834-340",
@@ -8591,6 +9382,29 @@
    "team": "Sarıyer",
    "home": false,
    "iso": "2026-12-17T17:00:00+03:00"
+  },
+  {
+   "eventId": 499611,
+   "id": "tinter-499611-1104",
+   "dt": "2026-12-17 23:00:00",
+   "name": "Inter Escaldes - Aarhus",
+   "league": "UEFA Avrupa Konferans Ligi",
+   "sport": "Futbol",
+   "channel": "tabii Spor 1",
+   "channelId": 1104,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Estadi de la FAF",
+   "city": "Encamp",
+   "url": "https://www.sporekrani.com/499611/2026/12/17/inter-escaldes-aarhus-uefa-avrupa-konferans-ligi-konferans-yayin-hangi-kanalda",
+   "team": "Inter",
+   "home": true,
+   "iso": "2026-12-17T23:00:00+03:00"
   },
   {
    "eventId": 499611,
@@ -8717,6 +9531,29 @@
     "tv+",
     "bein",
     "trt"
+   ],
+   "stadium": "Atatürk Spor Kompleksi Matlı",
+   "city": "Bursa",
+   "url": "https://www.sporekrani.com/501551/2026/12/18/bursaspor-umraniyespor-trendyol-1.-lig-hangi-kanalda",
+   "team": "Bursaspor",
+   "home": true,
+   "iso": "2026-12-18T20:00:00+03:00"
+  },
+  {
+   "eventId": 501551,
+   "id": "tbursaspor-501551-356",
+   "dt": "2026-12-18 20:00:00",
+   "name": "Bursaspor - Ümraniyespor",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports Max 1",
+   "channelId": 356,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
    ],
    "stadium": "Atatürk Spor Kompleksi Matlı",
    "city": "Bursa",
@@ -9416,6 +10253,29 @@
   },
   {
    "eventId": 499145,
+   "id": "tmanchester-city-499145-354",
+   "dt": "2026-12-19 18:00:00",
+   "name": "Manchester City - Hull City",
+   "league": "İngiltere Premier Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 3",
+   "channelId": 354,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Etihad",
+   "city": "Manchester",
+   "url": "https://www.sporekrani.com/499145/2026/12/19/manchester-city-hull-city-ingiltere-premier-lig-hangi-kanalda",
+   "team": "Manchester City",
+   "home": true,
+   "iso": "2026-12-19T18:00:00+03:00"
+  },
+  {
+   "eventId": 499145,
    "id": "tmanchester-city-499145-351",
    "dt": "2026-12-19 18:00:00",
    "name": "Manchester City - Hull City",
@@ -9491,6 +10351,29 @@
   },
   {
    "eventId": 501555,
+   "id": "tbodrumspor-501555-353",
+   "dt": "2026-12-19 19:00:00",
+   "name": "Fatih Karagümrük - Bodrumspor",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 2",
+   "channelId": 353,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Yusuf Ziya Öniş",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/501555/2026/12/19/fatih-karagumruk-bodrumspor-trendyol-1.-lig-hangi-kanalda",
+   "team": "Bodrumspor",
+   "home": false,
+   "iso": "2026-12-19T19:00:00+03:00"
+  },
+  {
+   "eventId": 501555,
    "id": "tbodrumspor-501555-351",
    "dt": "2026-12-19 19:00:00",
    "name": "Fatih Karagümrük - Bodrumspor",
@@ -9543,6 +10426,29 @@
   },
   {
    "eventId": 501555,
+   "id": "tkaragumruk-501555-353",
+   "dt": "2026-12-19 19:00:00",
+   "name": "Fatih Karagümrük - Bodrumspor",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 2",
+   "channelId": 353,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Yusuf Ziya Öniş",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/501555/2026/12/19/fatih-karagumruk-bodrumspor-trendyol-1.-lig-hangi-kanalda",
+   "team": "Fatih Karagümrük",
+   "home": true,
+   "iso": "2026-12-19T19:00:00+03:00"
+  },
+  {
+   "eventId": 501555,
    "id": "tkaragumruk-501555-351",
    "dt": "2026-12-19 19:00:00",
    "name": "Fatih Karagümrük - Bodrumspor",
@@ -9585,6 +10491,29 @@
    "team": "Galatasaray",
    "home": true,
    "iso": "2026-12-19T19:00:00+03:00"
+  },
+  {
+   "eventId": 499146,
+   "id": "tliverpool-499146-354",
+   "dt": "2026-12-19 20:30:00",
+   "name": "Liverpool - Tottenham",
+   "league": "İngiltere Premier Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 3",
+   "channelId": 354,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Anfield",
+   "city": "Liverpool",
+   "url": "https://www.sporekrani.com/499146/2026/12/19/liverpool-tottenham-ingiltere-premier-lig-hangi-kanalda",
+   "team": "Liverpool",
+   "home": true,
+   "iso": "2026-12-19T20:30:00+03:00"
   },
   {
    "eventId": 499146,
@@ -9655,6 +10584,29 @@
    "url": "https://www.sporekrani.com/500709/2026/12/19/barcelona-real-sociedad-ispanya-la-liga-hangi-kanalda",
    "team": "Barcelona",
    "home": true,
+   "iso": "2026-12-19T23:00:00+03:00"
+  },
+  {
+   "eventId": 502090,
+   "id": "tpsg-502090-355",
+   "dt": "2026-12-19 23:00:00",
+   "name": "Milizac - PSG",
+   "league": "Fransa Kupasi",
+   "sport": "Futbol",
+   "channel": "Bein Sports 4",
+   "channelId": 355,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Paradis G.",
+   "city": "Milizac",
+   "url": "https://www.sporekrani.com/502090/2026/12/19/milizac-psg-fransa-kupasi-hangi-kanalda",
+   "team": "PSG",
+   "home": false,
    "iso": "2026-12-19T23:00:00+03:00"
   },
   {
@@ -9735,6 +10687,29 @@
   },
   {
    "eventId": 501556,
+   "id": "tistanbulspor-501556-353",
+   "dt": "2026-12-20 13:30:00",
+   "name": "İstanbulspor - Sivasspor",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 2",
+   "channelId": 353,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Necmi Kadıoğlu",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/501556/2026/12/20/istanbulspor-sivasspor-trendyol-1.-lig-hangi-kanalda",
+   "team": "İstanbulspor",
+   "home": true,
+   "iso": "2026-12-20T13:30:00+03:00"
+  },
+  {
+   "eventId": 501556,
    "id": "tistanbulspor-501556-351",
    "dt": "2026-12-20 13:30:00",
    "name": "İstanbulspor - Sivasspor",
@@ -9800,6 +10775,29 @@
     "tv+",
     "bein",
     "trt"
+   ],
+   "stadium": "Aktepe",
+   "city": "Ankara",
+   "url": "https://www.sporekrani.com/501557/2026/12/20/igdir-fk-vanspor-trendyol-1.-lig-hangi-kanalda",
+   "team": "Iğdır FK",
+   "home": true,
+   "iso": "2026-12-20T16:00:00+03:00"
+  },
+  {
+   "eventId": 501557,
+   "id": "tigdir-fk-501557-353",
+   "dt": "2026-12-20 16:00:00",
+   "name": "Iğdir FK - Vanspor",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 2",
+   "channelId": 353,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
    ],
    "stadium": "Aktepe",
    "city": "Ankara",
@@ -9950,6 +10948,29 @@
   },
   {
    "eventId": 499150,
+   "id": "tarsenal-499150-354",
+   "dt": "2026-12-20 19:30:00",
+   "name": "Arsenal - Manchester Utd",
+   "league": "İngiltere Premier Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 3",
+   "channelId": 354,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Emirates",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/499150/2026/12/20/arsenal-manchester-utd-ingiltere-premier-lig-hangi-kanalda",
+   "team": "Arsenal",
+   "home": true,
+   "iso": "2026-12-20T19:30:00+03:00"
+  },
+  {
+   "eventId": 499150,
    "id": "tarsenal-499150-351",
    "dt": "2026-12-20 19:30:00",
    "name": "Arsenal - Manchester Utd",
@@ -9968,6 +10989,29 @@
    "url": "https://www.sporekrani.com/499150/2026/12/20/arsenal-manchester-utd-ingiltere-premier-lig-hangi-kanalda",
    "team": "Arsenal",
    "home": true,
+   "iso": "2026-12-20T19:30:00+03:00"
+  },
+  {
+   "eventId": 499150,
+   "id": "tmanchester-utd-499150-354",
+   "dt": "2026-12-20 19:30:00",
+   "name": "Arsenal - Manchester Utd",
+   "league": "İngiltere Premier Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 3",
+   "channelId": 354,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Emirates",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/499150/2026/12/20/arsenal-manchester-utd-ingiltere-premier-lig-hangi-kanalda",
+   "team": "Manchester Utd",
+   "home": false,
    "iso": "2026-12-20T19:30:00+03:00"
   },
   {
@@ -10119,6 +11163,29 @@
   },
   {
    "eventId": 501560,
+   "id": "tsariyer-501560-353",
+   "dt": "2026-12-21 20:00:00",
+   "name": "Manisa FK - Sarıyer",
+   "league": "Trendyol 1. Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 2",
+   "channelId": 353,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Manisa 19 Mayıs",
+   "city": "Manisa",
+   "url": "https://www.sporekrani.com/501560/2026/12/21/manisa-fk-sariyer-trendyol-1.-lig-hangi-kanalda",
+   "team": "Sarıyer",
+   "home": false,
+   "iso": "2026-12-21T20:00:00+03:00"
+  },
+  {
+   "eventId": 501560,
    "id": "tsariyer-501560-351",
    "dt": "2026-12-21 20:00:00",
    "name": "Manisa FK - Sarıyer",
@@ -10161,6 +11228,29 @@
    "team": "Trabzonspor",
    "home": true,
    "iso": "2026-12-21T20:00:00+03:00"
+  },
+  {
+   "eventId": 499151,
+   "id": "tchelsea-499151-354",
+   "dt": "2026-12-21 23:00:00",
+   "name": "Chelsea - Aston Villa",
+   "league": "İngiltere Premier Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 3",
+   "channelId": 354,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Stamford Bridge",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/499151/2026/12/21/chelsea-aston-villa-ingiltere-premier-lig-hangi-kanalda",
+   "team": "Chelsea",
+   "home": true,
+   "iso": "2026-12-21T23:00:00+03:00"
   },
   {
    "eventId": 499151,
@@ -11992,17 +13082,20 @@
  "errors": [],
  "notifications": [
   {
-   "name": "L.Humphries - O.Bates",
-   "league": "PDC Dünya Dart Şampiyonasi",
-   "sport": "Dart",
-   "iso": "2026-12-16T23:30:00+03:00",
-   "minutes": 19,
+   "name": "Minnesota TW - LA Lakers",
+   "league": "NBA",
+   "sport": "Basketbol",
+   "iso": "2026-12-17T05:30:00+03:00",
+   "minutes": 47,
    "channels": [
+    "Prime Video",
+    "S Sport",
     "S Sport Plus"
    ],
    "tags": [
     "bein",
-    "ssport"
+    "ssport",
+    "tv+"
    ]
   }
  ]
