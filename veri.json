@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T03:15:56.689510+03:00",
+ "generatedAt": "2026-12-18T09:19:10.191191+03:00",
  "source": "sporekrani.com kanal yayın akışları ve takım fikstürleri",
  "horizonDays": 45,
  "channels": {
@@ -606,6 +606,33 @@
    "iso": "2026-12-18T20:00:00+03:00"
   },
   {
+   "eventId": 502224,
+   "id": "502224-753",
+   "dt": "2026-12-18 20:00:00",
+   "name": "Macaristan - Almanya",
+   "league": "Hentbol Kadinlar Avrupa Şampiyonasi",
+   "sport": "Hentbol",
+   "channel": "TRT Spor Yildiz",
+   "channelId": 753,
+   "platforms": [
+    "Digiturk",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein",
+    "trt"
+   ],
+   "stadium": "Spodek",
+   "city": "Katowice",
+   "url": "https://www.sporekrani.com/502224/2026/12/18/macaristan-almanya-hentbol-kadinlar-avrupa-sampiyonasi-yari-final-hangi-kanalda",
+   "iso": "2026-12-18T20:00:00+03:00"
+  },
+  {
    "eventId": 497516,
    "id": "497516-439",
    "dt": "2026-12-18 20:30:00",
@@ -864,6 +891,33 @@
    "stadium": "Allianz Arena",
    "city": "Münih",
    "url": "https://www.sporekrani.com/499028/2026/12/18/bayern-munih-werder-bremen-almanya-bundesliga-hangi-kanalda",
+   "iso": "2026-12-18T22:30:00+03:00"
+  },
+  {
+   "eventId": 502225,
+   "id": "502225-753",
+   "dt": "2026-12-18 22:30:00",
+   "name": "Norveç - Fransa",
+   "league": "Hentbol Kadinlar Avrupa Şampiyonasi",
+   "sport": "Hentbol",
+   "channel": "TRT Spor Yildiz",
+   "channelId": 753,
+   "platforms": [
+    "Digiturk",
+    "Kablo TV",
+    "Şifresiz",
+    "Tivibu",
+    "Web",
+    "Turkcell TV+"
+   ],
+   "tags": [
+    "tv+",
+    "bein",
+    "trt"
+   ],
+   "stadium": "Spodek",
+   "city": "Katowice",
+   "url": "https://www.sporekrani.com/502225/2026/12/18/norvec-fransa-hentbol-kadinlar-avrupa-sampiyonasi-yari-final-hangi-kanalda",
    "iso": "2026-12-18T22:30:00+03:00"
   },
   {
@@ -13639,5 +13693,21 @@
   }
  ],
  "errors": [],
- "notifications": []
+ "notifications": [
+  {
+   "name": "UEFA Avrupa Konferans Ligi",
+   "league": "Maç Özetleri",
+   "sport": "Programlar",
+   "iso": "2026-12-18T10:15:00+03:00",
+   "minutes": 56,
+   "channels": [
+    "TRT Spor"
+   ],
+   "tags": [
+    "bein",
+    "trt",
+    "tv+"
+   ]
+  }
+ ]
 }
