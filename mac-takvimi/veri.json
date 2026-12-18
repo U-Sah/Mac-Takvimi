@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T09:19:10.191191+03:00",
+ "generatedAt": "2026-12-18T16:41:03.954430+03:00",
  "source": "sporekrani.com kanal yayın akışları ve takım fikstürleri",
  "horizonDays": 45,
  "channels": {
@@ -367,7 +367,7 @@
    "eventId": 501423,
    "id": "501423-363",
    "dt": "2026-12-18 15:30:00",
-   "name": "Yayın 7",
+   "name": "B.Dolan - R.Arihara",
    "league": "PDC Dünya Dart Şampiyonasi",
    "sport": "Dart",
    "channel": "S Sport Plus",
@@ -381,8 +381,115 @@
    ],
    "stadium": "Alexandra Palace",
    "city": "Londra",
-   "url": "https://www.sporekrani.com/501423/2026/12/18/yayin-7-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "url": "https://www.sporekrani.com/501423/2026/12/18/b.dolan-r.arihara-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
    "iso": "2026-12-18T15:30:00+03:00"
+  },
+  {
+   "eventId": 502253,
+   "id": "502253-363",
+   "dt": "2026-12-18 16:15:00",
+   "name": "R.Joyce - L.Weber",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Alexandra Palace",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/502253/2026/12/18/r.joyce-l.weber-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-18T16:15:00+03:00"
+  },
+  {
+   "eventId": 502254,
+   "id": "502254-363",
+   "dt": "2026-12-18 17:00:00",
+   "name": "P.Wright - H.Coates",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Alexandra Palace",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/502254/2026/12/18/p.wright-h.coates-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-18T17:00:00+03:00"
+  },
+  {
+   "eventId": 502255,
+   "id": "502255-363",
+   "dt": "2026-12-18 17:45:00",
+   "name": "M.Schindler - M.Vandenbogaerde",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Alexandra Palace",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/502255/2026/12/18/m.schindler-m.vandenbogaerde-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-18T17:45:00+03:00"
+  },
+  {
+   "eventId": 502240,
+   "id": "502240-899",
+   "dt": "2026-12-18 18:40:00",
+   "name": "beIN Basket Maç Önü",
+   "league": "Basketbol Programi",
+   "sport": "Programlar",
+   "channel": "Bein Sports 5",
+   "channelId": 899,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "İstanbul",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/502240/2026/12/18/bein-basket-mac-onu-basketbol-programi-hangi-kanalda",
+   "iso": "2026-12-18T18:40:00+03:00"
+  },
+  {
+   "eventId": 502240,
+   "id": "502240-346",
+   "dt": "2026-12-18 18:40:00",
+   "name": "beIN Basket Maç Önü",
+   "league": "Basketbol Programi",
+   "sport": "Programlar",
+   "channel": "beIN Sports Haber",
+   "channelId": 346,
+   "platforms": [
+    "Digiturk",
+    "Kablo TV",
+    "Şifresiz",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "İstanbul",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/502240/2026/12/18/bein-basket-mac-onu-basketbol-programi-hangi-kanalda",
+   "iso": "2026-12-18T18:40:00+03:00"
   },
   {
    "eventId": 493835,
@@ -699,6 +806,50 @@
    "iso": "2026-12-18T20:30:00+03:00"
   },
   {
+   "eventId": 502241,
+   "id": "502241-899",
+   "dt": "2026-12-18 21:00:00",
+   "name": "beIN Basket Maç Sonu",
+   "league": "Basketbol Programi",
+   "sport": "Programlar",
+   "channel": "Bein Sports 5",
+   "channelId": 899,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "İstanbul",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/502241/2026/12/18/bein-basket-mac-sonu-basketbol-programi-hangi-kanalda",
+   "iso": "2026-12-18T21:00:00+03:00"
+  },
+  {
+   "eventId": 502241,
+   "id": "502241-346",
+   "dt": "2026-12-18 21:00:00",
+   "name": "beIN Basket Maç Sonu",
+   "league": "Basketbol Programi",
+   "sport": "Programlar",
+   "channel": "beIN Sports Haber",
+   "channelId": 346,
+   "platforms": [
+    "Digiturk",
+    "Kablo TV",
+    "Şifresiz",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "İstanbul",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/502241/2026/12/18/bein-basket-mac-sonu-basketbol-programi-hangi-kanalda",
+   "iso": "2026-12-18T21:00:00+03:00"
+  },
+  {
    "eventId": 501426,
    "id": "501426-439",
    "dt": "2026-12-18 21:15:00",
@@ -789,7 +940,7 @@
    "eventId": 501425,
    "id": "501425-363",
    "dt": "2026-12-18 22:00:00",
-   "name": "Yayın 8",
+   "name": "M.Mansell - C.Crabtree",
    "league": "PDC Dünya Dart Şampiyonasi",
    "sport": "Dart",
    "channel": "S Sport Plus",
@@ -803,7 +954,7 @@
    ],
    "stadium": "Alexandra Palace",
    "city": "Londra",
-   "url": "https://www.sporekrani.com/501425/2026/12/18/yayin-8-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "url": "https://www.sporekrani.com/501425/2026/12/18/m.mansell-c.crabtree-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
    "iso": "2026-12-18T22:00:00+03:00"
   },
   {
@@ -1029,6 +1180,27 @@
    "iso": "2026-12-18T22:45:00+03:00"
   },
   {
+   "eventId": 502256,
+   "id": "502256-363",
+   "dt": "2026-12-18 22:45:00",
+   "name": "K.Barry - F.Sherrock",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Alexandra Palace",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/502256/2026/12/18/k.barry-f.sherrock-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-18T22:45:00+03:00"
+  },
+  {
    "eventId": 501427,
    "id": "501427-363",
    "dt": "2026-12-18 23:00:00",
@@ -1048,6 +1220,48 @@
    "city": "West Bromwich",
    "url": "https://www.sporekrani.com/501427/2026/12/18/wba-sheffield-utd-ingiltere-championship-hangi-kanalda",
    "iso": "2026-12-18T23:00:00+03:00"
+  },
+  {
+   "eventId": 502257,
+   "id": "502257-363",
+   "dt": "2026-12-18 23:30:00",
+   "name": "M.van Gerwen - J.Marques",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Alexandra Palace",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/502257/2026/12/18/m.van-gerwen-j.marques-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-18T23:30:00+03:00"
+  },
+  {
+   "eventId": 502258,
+   "id": "502258-363",
+   "dt": "2026-12-19 00:15:00",
+   "name": "W.O'Connor - L.Wen",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Alexandra Palace",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/502258/2026/12/19/w.oconnor-l.wen-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-19T00:15:00+03:00"
   },
   {
    "eventId": 501428,
@@ -5594,7 +5808,7 @@
     "bein",
     "ssport"
    ],
-   "stadium": "Jaber International",
+   "stadium": "Jaber Al-Ahmad Uluslararası",
    "city": "Kuveyt",
    "url": "https://www.sporekrani.com/502158/2026/12/23/final-suudi-arabistan-super-kupasi-hangi-kanalda",
    "iso": "2026-12-23T20:00:00+03:00"
@@ -9090,7 +9304,7 @@
    "slug": "kayserispor",
    "name": "Kayserispor",
    "league": "Trendyol 1. Lig",
-   "logo": "https://img.sporekrani.com/teams/cuHREC7IXrZhmU3nTbi49i98H4BrfVOanYQNBdBw.png",
+   "logo": "https://img.sporekrani.com/teams/5d1f5f72-f1eb-4605-941b-ca0bf3ab209b.png",
    "leagues": [
     "Trendyol 1. Lig"
    ],
@@ -11093,7 +11307,7 @@
     "tv+",
     "bein"
    ],
-   "stadium": "Chobani",
+   "stadium": "Medaş Konya Büyükşehir",
    "city": "Konya",
    "url": "https://www.sporekrani.com/502205/2026/12/22/konyaspor-umraniyespor-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
    "team": "Konyaspor",
@@ -11122,7 +11336,7 @@
     "tv+",
     "bein"
    ],
-   "stadium": "Chobani",
+   "stadium": "Medaş Konya Büyükşehir",
    "city": "Konya",
    "url": "https://www.sporekrani.com/502205/2026/12/22/konyaspor-umraniyespor-ziraat-turkiye-kupasi-ztk-hangi-kanalda",
    "team": "Ümraniyespor",
@@ -13695,18 +13909,17 @@
  "errors": [],
  "notifications": [
   {
-   "name": "UEFA Avrupa Konferans Ligi",
-   "league": "Maç Özetleri",
-   "sport": "Programlar",
-   "iso": "2026-12-18T10:15:00+03:00",
-   "minutes": 56,
+   "name": "P.Wright - H.Coates",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "iso": "2026-12-18T17:00:00+03:00",
+   "minutes": 19,
    "channels": [
-    "TRT Spor"
+    "S Sport Plus"
    ],
    "tags": [
     "bein",
-    "trt",
-    "tv+"
+    "ssport"
    ]
   }
  ]
