@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T16:41:03.954430+03:00",
+ "generatedAt": "2026-12-18T21:40:25.976861+03:00",
  "source": "sporekrani.com kanal yayın akışları ve takım fikstürleri",
  "horizonDays": 45,
  "channels": {
@@ -2025,7 +2025,7 @@
    "eventId": 501430,
    "id": "501430-363",
    "dt": "2026-12-19 17:00:00",
-   "name": "Yarı Final Maç 1",
+   "name": "Zawiercie - Al Ahly",
    "league": "FiVB Erkekler Kulüpler Şampiyonasi",
    "sport": "Voleybol",
    "channel": "S Sport Plus",
@@ -2039,7 +2039,7 @@
    ],
    "stadium": "DMD Arena Częstochowa",
    "city": "Częstochowa",
-   "url": "https://www.sporekrani.com/501430/2026/12/19/yari-final-mac-1-yari-final-fivb-erkekler-kulupler-sampiyonasi-hangi-kanalda",
+   "url": "https://www.sporekrani.com/501430/2026/12/19/zawiercie-al-ahly-fivb-erkekler-kulupler-sampiyonasi-yari-final-hangi-kanalda",
    "iso": "2026-12-19T17:00:00+03:00"
   },
   {
@@ -2426,6 +2426,33 @@
    "iso": "2026-12-19T19:00:00+03:00"
   },
   {
+   "eventId": 501434,
+   "id": "501434-1118",
+   "dt": "2026-12-19 19:00:00",
+   "name": "Al Qadisiya - Al Ahli",
+   "league": "Suudi Arabistan Pro Lig",
+   "sport": "Futbol",
+   "channel": "HT Spor",
+   "channelId": 1118,
+   "platforms": [
+    "Digiturk",
+    "D Smart",
+    "Tivibu",
+    "Kablo TV",
+    "Turkcell TV+",
+    "Web",
+    "Şifresiz"
+   ],
+   "tags": [
+    "tv+",
+    "bein"
+   ],
+   "stadium": "Prince Saud bin Jalawi",
+   "city": "Khobar",
+   "url": "https://www.sporekrani.com/501434/2026/12/19/al-qadisiya-al-ahli-suudi-arabistan-pro-lig-hangi-kanalda",
+   "iso": "2026-12-19T19:00:00+03:00"
+  },
+  {
    "eventId": 501432,
    "id": "501432-363",
    "dt": "2026-12-19 19:00:00",
@@ -2768,7 +2795,7 @@
    "eventId": 501436,
    "id": "501436-363",
    "dt": "2026-12-19 20:30:00",
-   "name": "Yarı Final Maç 2",
+   "name": "Perugia - Sirjan",
    "league": "FiVB Erkekler Kulüpler Şampiyonasi",
    "sport": "Voleybol",
    "channel": "S Sport Plus",
@@ -2782,7 +2809,7 @@
    ],
    "stadium": "DMD Arena Częstochowa",
    "city": "Częstochowa",
-   "url": "https://www.sporekrani.com/501436/2026/12/19/yari-final-mac-2-yari-final-fivb-erkekler-kulupler-sampiyonasi-hangi-kanalda",
+   "url": "https://www.sporekrani.com/501436/2026/12/19/perugia-sirjan-fivb-erkekler-kulupler-sampiyonasi-yari-final-hangi-kanalda",
    "iso": "2026-12-19T20:30:00+03:00"
   },
   {
@@ -9010,6 +9037,27 @@
    "city": "İstanbul",
    "url": "https://www.sporekrani.com/501549/2027/01/31/galatasaray-erzurumspor-trendyol-super-lig-hangi-kanalda",
    "iso": "2027-01-31T19:00:00+03:00"
+  },
+  {
+   "eventId": 501550,
+   "id": "501550-352",
+   "dt": "2027-02-01 20:00:00",
+   "name": "Beşiktaş - Alanyaspor",
+   "league": "Trendyol Süper Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 1",
+   "channelId": 352,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Tüpraş",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/501550/2027/02/01/besiktas-alanyaspor-trendyol-super-lig-hangi-kanalda",
+   "iso": "2027-02-01T20:00:00+03:00"
   }
  ],
  "teams": [
@@ -9022,7 +9070,7 @@
     "Trendyol Süper Lig",
     "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 4,
+   "matchCount": 5,
    "next": "2026-12-19T19:00:00+03:00"
   },
   {
@@ -9113,7 +9161,7 @@
     "Trendyol Süper Lig",
     "Ziraat Türkiye Kupasi ZTK"
    ],
-   "matchCount": 4,
+   "matchCount": 5,
    "next": "2026-12-20T19:00:00+03:00"
   },
   {
@@ -13904,22 +13952,141 @@
    "team": "Galatasaray",
    "home": true,
    "iso": "2027-01-31T19:00:00+03:00"
+  },
+  {
+   "eventId": 501550,
+   "id": "talanyaspor-501550-352",
+   "dt": "2027-02-01 20:00:00",
+   "name": "Beşiktaş - Alanyaspor",
+   "league": "Trendyol Süper Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 1",
+   "channelId": 352,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Tüpraş",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/501550/2027/02/01/besiktas-alanyaspor-trendyol-super-lig-hangi-kanalda",
+   "team": "Alanyaspor",
+   "home": false,
+   "iso": "2027-02-01T20:00:00+03:00"
+  },
+  {
+   "eventId": 501550,
+   "id": "tbesiktas-501550-352",
+   "dt": "2027-02-01 20:00:00",
+   "name": "Beşiktaş - Alanyaspor",
+   "league": "Trendyol Süper Lig",
+   "sport": "Futbol",
+   "channel": "Bein Sports 1",
+   "channelId": 352,
+   "platforms": [
+    "Digiturk",
+    "Web"
+   ],
+   "tags": [
+    "bein"
+   ],
+   "stadium": "Tüpraş",
+   "city": "İstanbul",
+   "url": "https://www.sporekrani.com/501550/2027/02/01/besiktas-alanyaspor-trendyol-super-lig-hangi-kanalda",
+   "team": "Beşiktaş",
+   "home": true,
+   "iso": "2027-02-01T20:00:00+03:00"
   }
  ],
  "errors": [],
  "notifications": [
   {
-   "name": "P.Wright - H.Coates",
-   "league": "PDC Dünya Dart Şampiyonasi",
-   "sport": "Dart",
-   "iso": "2026-12-18T17:00:00+03:00",
-   "minutes": 19,
+   "name": "Bayern Münih - Panathinaikos",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "iso": "2026-12-18T22:00:00+03:00",
+   "minutes": 20,
    "channels": [
     "S Sport Plus"
    ],
    "tags": [
     "bein",
     "ssport"
+   ]
+  },
+  {
+   "name": "M.Mansell - C.Crabtree",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "iso": "2026-12-18T22:00:00+03:00",
+   "minutes": 20,
+   "channels": [
+    "S Sport Plus"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ]
+  },
+  {
+   "name": "Kizilyildiz - Beşiktaş Fuzul",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "iso": "2026-12-18T22:30:00+03:00",
+   "minutes": 50,
+   "channels": [
+    "S Sport",
+    "S Sport Plus"
+   ],
+   "tags": [
+    "bein",
+    "ssport",
+    "tv+"
+   ]
+  },
+  {
+   "name": "Baskonia - Paris",
+   "league": "Euroleague",
+   "sport": "Basketbol",
+   "iso": "2026-12-18T22:30:00+03:00",
+   "minutes": 50,
+   "channels": [
+    "S Sport Plus"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ]
+  },
+  {
+   "name": "Bayern Münih - Werder Bremen",
+   "league": "Almanya Bundesliga",
+   "sport": "Futbol",
+   "iso": "2026-12-18T22:30:00+03:00",
+   "minutes": 50,
+   "channels": [
+    "S Sport Plus"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ]
+  },
+  {
+   "name": "Norveç - Fransa",
+   "league": "Hentbol Kadinlar Avrupa Şampiyonasi",
+   "sport": "Hentbol",
+   "iso": "2026-12-18T22:30:00+03:00",
+   "minutes": 50,
+   "channels": [
+    "TRT Spor Yildiz"
+   ],
+   "tags": [
+    "bein",
+    "trt",
+    "tv+"
    ]
   }
  ]
