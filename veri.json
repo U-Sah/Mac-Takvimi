@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T10:36:47.597723+03:00",
+ "generatedAt": "2026-12-19T16:54:16.900389+03:00",
  "source": "sporekrani.com kanal yayın akışları ve takım fikstürleri",
  "horizonDays": 45,
  "channels": {
@@ -523,29 +523,6 @@
   },
   {
    "eventId": 497385,
-   "id": "497385-1112",
-   "dt": "2026-12-19 13:00:00",
-   "name": "Gebze Bld. - Galatasaray",
-   "league": "TVF Efeler Ligi",
-   "sport": "Voleybol",
-   "channel": "tabii Spor",
-   "channelId": 1112,
-   "platforms": [
-    "Web",
-    "Turkcell TV+"
-   ],
-   "tags": [
-    "tv+",
-    "bein",
-    "tabii"
-   ],
-   "stadium": "Gebze Spor Salonu",
-   "city": "Kocaeli",
-   "url": "https://www.sporekrani.com/497385/2026/12/19/gebze-bld.-galatasaray-tvf-efeler-ligi-hangi-kanalda",
-   "iso": "2026-12-19T13:00:00+03:00"
-  },
-  {
-   "eventId": 497385,
    "id": "497385-1109",
    "dt": "2026-12-19 13:00:00",
    "name": "Gebze Bld. - Galatasaray",
@@ -597,26 +574,6 @@
    "channelId": 353,
    "platforms": [
     "Digiturk",
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ],
-   "stadium": "Batman Şehir",
-   "city": "Batman",
-   "url": "https://www.sporekrani.com/501552/2026/12/19/batman-petrol-antalyaspor-trendyol-1.-lig-hangi-kanalda",
-   "iso": "2026-12-19T13:30:00+03:00"
-  },
-  {
-   "eventId": 501552,
-   "id": "501552-351",
-   "dt": "2026-12-19 13:30:00",
-   "name": "Batman Petrol - Antalyaspor",
-   "league": "Trendyol 1. Lig",
-   "sport": "Futbol",
-   "channel": "Bein Sports beIN Connect",
-   "channelId": 351,
-   "platforms": [
     "Web"
    ],
    "tags": [
@@ -742,7 +699,7 @@
    "eventId": 501429,
    "id": "501429-363",
    "dt": "2026-12-19 15:30:00",
-   "name": "Yayın 9",
+   "name": "R.Veenstra - M. L.Leung",
    "league": "PDC Dünya Dart Şampiyonasi",
    "sport": "Dart",
    "channel": "S Sport Plus",
@@ -756,7 +713,7 @@
    ],
    "stadium": "Alexandra Palace",
    "city": "Londra",
-   "url": "https://www.sporekrani.com/501429/2026/12/19/yayin-9-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "url": "https://www.sporekrani.com/501429/2026/12/19/r.veenstra-m.-l.leung-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
    "iso": "2026-12-19T15:30:00+03:00"
   },
   {
@@ -975,6 +932,27 @@
    "iso": "2026-12-19T16:00:00+03:00"
   },
   {
+   "eventId": 502324,
+   "id": "502324-363",
+   "dt": "2026-12-19 16:15:00",
+   "name": "D.Chisnall - L.Ashton",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Alexandra Palace",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/502324/2026/12/19/d.chisnall-l.ashton-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-19T16:15:00+03:00"
+  },
+  {
    "eventId": 501430,
    "id": "501430-1118",
    "dt": "2026-12-19 17:00:00",
@@ -1068,6 +1046,27 @@
    "iso": "2026-12-19T17:00:00+03:00"
   },
   {
+   "eventId": 502325,
+   "id": "502325-363",
+   "dt": "2026-12-19 17:00:00",
+   "name": "K.Ratajski - J.Long",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Alexandra Palace",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/502325/2026/12/19/k.ratajski-j.long-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-19T17:00:00+03:00"
+  },
+  {
    "eventId": 499029,
    "id": "499029-363",
    "dt": "2026-12-19 17:30:00",
@@ -1150,6 +1149,27 @@
    "city": "Mainz",
    "url": "https://www.sporekrani.com/499032/2026/12/19/mainz-koln-almanya-bundesliga-hangi-kanalda",
    "iso": "2026-12-19T17:30:00+03:00"
+  },
+  {
+   "eventId": 502326,
+   "id": "502326-363",
+   "dt": "2026-12-19 17:45:00",
+   "name": "D.Noppert - B.caHall",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Alexandra Palace",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/502326/2026/12/19/d.noppert-b.cahall-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-19T17:45:00+03:00"
   },
   {
    "eventId": 499145,
@@ -1862,7 +1882,7 @@
    "eventId": 501437,
    "id": "501437-363",
    "dt": "2026-12-19 22:00:00",
-   "name": "Yayın 10",
+   "name": "M.Decker - N.Kumar",
    "league": "PDC Dünya Dart Şampiyonasi",
    "sport": "Dart",
    "channel": "S Sport Plus",
@@ -1876,7 +1896,7 @@
    ],
    "stadium": "Alexandra Palace",
    "city": "Londra",
-   "url": "https://www.sporekrani.com/501437/2026/12/19/yayin-10-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "url": "https://www.sporekrani.com/501437/2026/12/19/m.decker-n.kumar-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
    "iso": "2026-12-19T22:00:00+03:00"
   },
   {
@@ -1922,6 +1942,27 @@
    "stadium": "Roma Olimpiyat",
    "city": "Roma",
    "url": "https://www.sporekrani.com/499106/2026/12/19/roma-juventus-italya-serie-a-hangi-kanalda",
+   "iso": "2026-12-19T22:45:00+03:00"
+  },
+  {
+   "eventId": 502327,
+   "id": "502327-363",
+   "dt": "2026-12-19 22:45:00",
+   "name": "R.Pietreczko - D.Klose",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Alexandra Palace",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/502327/2026/12/19/r.pietreczko-d.klose-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
    "iso": "2026-12-19T22:45:00+03:00"
   },
   {
@@ -2010,6 +2051,48 @@
    "city": "Austin",
    "url": "https://www.sporekrani.com/501438/2026/12/19/texas-longhorns-boise-broncos-ncaa-amerikan-futbolu-hangi-kanalda",
    "iso": "2026-12-19T23:30:00+03:00"
+  },
+  {
+   "eventId": 502328,
+   "id": "502328-363",
+   "dt": "2026-12-19 23:30:00",
+   "name": "N.Aspinall - J.Schie",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Alexandra Palace",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/502328/2026/12/19/n.aspinall-j.schie-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-19T23:30:00+03:00"
+  },
+  {
+   "eventId": 502329,
+   "id": "502329-363",
+   "dt": "2026-12-20 00:15:00",
+   "name": "L.Woodhouse - B.Robb",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "channel": "S Sport Plus",
+   "channelId": 363,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Alexandra Palace",
+   "city": "Londra",
+   "url": "https://www.sporekrani.com/502329/2026/12/20/l.woodhouse-b.robb-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
+   "iso": "2026-12-20T00:15:00+03:00"
   },
   {
    "eventId": 494989,
@@ -8374,7 +8457,7 @@
    "slug": "kayserispor",
    "name": "Kayserispor",
    "league": "Trendyol 1. Lig",
-   "logo": "https://img.sporekrani.com/teams/5d1f5f72-f1eb-4605-941b-ca0bf3ab209b.png",
+   "logo": "https://img.sporekrani.com/teams/cuHREC7IXrZhmU3nTbi49i98H4BrfVOanYQNBdBw.png",
    "leagues": [
     "Trendyol 1. Lig"
    ],
@@ -8608,28 +8691,6 @@
    "channelId": 353,
    "platforms": [
     "Digiturk",
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ],
-   "stadium": "Batman Şehir",
-   "city": "Batman",
-   "url": "https://www.sporekrani.com/501552/2026/12/19/batman-petrol-antalyaspor-trendyol-1.-lig-hangi-kanalda",
-   "team": "Batman Petrol",
-   "home": true,
-   "iso": "2026-12-19T13:30:00+03:00"
-  },
-  {
-   "eventId": 501552,
-   "id": "tbatman-petrol-501552-351",
-   "dt": "2026-12-19 13:30:00",
-   "name": "Batman Petrol - Antalyaspor",
-   "league": "Trendyol 1. Lig",
-   "sport": "Futbol",
-   "channel": "Bein Sports beIN Connect",
-   "channelId": 351,
-   "platforms": [
     "Web"
    ],
    "tags": [
@@ -12709,5 +12770,122 @@
   }
  ],
  "errors": [],
- "notifications": []
+ "notifications": [
+  {
+   "name": "Yarı Final Maç 1",
+   "league": "FiVB Erkekler Kulüpler Şampiyonasi",
+   "sport": "Voleybol",
+   "iso": "2026-12-19T17:00:00+03:00",
+   "minutes": 6,
+   "channels": [
+    "HT Spor",
+    "S Sport Plus"
+   ],
+   "tags": [
+    "bein",
+    "ssport",
+    "tv+"
+   ]
+  },
+  {
+   "name": "Sassuolo - Parma",
+   "league": "İtalya Serie A",
+   "sport": "Futbol",
+   "iso": "2026-12-19T17:00:00+03:00",
+   "minutes": 6,
+   "channels": [
+    "S Sport 2",
+    "S Sport Plus"
+   ],
+   "tags": [
+    "bein",
+    "ssport",
+    "tv+"
+   ]
+  },
+  {
+   "name": "K.Ratajski - J.Long",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "iso": "2026-12-19T17:00:00+03:00",
+   "minutes": 6,
+   "channels": [
+    "S Sport Plus"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ]
+  },
+  {
+   "name": "Augsburg - Paderborn",
+   "league": "Almanya Bundesliga",
+   "sport": "Futbol",
+   "iso": "2026-12-19T17:30:00+03:00",
+   "minutes": 36,
+   "channels": [
+    "S Sport Plus"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ]
+  },
+  {
+   "name": "Elversberg - Hamburg",
+   "league": "Almanya Bundesliga",
+   "sport": "Futbol",
+   "iso": "2026-12-19T17:30:00+03:00",
+   "minutes": 36,
+   "channels": [
+    "S Sport Plus"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ]
+  },
+  {
+   "name": "Bayer Leverkusen - Eintracht Frankfurt",
+   "league": "Almanya Bundesliga",
+   "sport": "Futbol",
+   "iso": "2026-12-19T17:30:00+03:00",
+   "minutes": 36,
+   "channels": [
+    "S Sport Plus"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ]
+  },
+  {
+   "name": "Mainz - Köln",
+   "league": "Almanya Bundesliga",
+   "sport": "Futbol",
+   "iso": "2026-12-19T17:30:00+03:00",
+   "minutes": 36,
+   "channels": [
+    "S Sport Plus"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ]
+  },
+  {
+   "name": "D.Noppert - B.caHall",
+   "league": "PDC Dünya Dart Şampiyonasi",
+   "sport": "Dart",
+   "iso": "2026-12-19T17:45:00+03:00",
+   "minutes": 51,
+   "channels": [
+    "S Sport Plus"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ]
+  }
+ ]
 }
