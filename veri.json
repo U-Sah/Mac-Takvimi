@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T01:39:27.434097+03:00",
+ "generatedAt": "2026-12-19T04:56:24.206967+03:00",
  "source": "sporekrani.com kanal yayın akışları ve takım fikstürleri",
  "horizonDays": 45,
  "channels": {
@@ -130,14 +130,12 @@
     "bein"
    ]
   },
-  "tabii Spor": {
-   "name": "tabii Spor",
+  "tabii Spor 6": {
+   "name": "tabii Spor 6",
    "platforms": [
-    "Web",
-    "Turkcell TV+"
+    "Web"
    ],
    "tags": [
-    "tv+",
     "bein",
     "tabii"
    ]
@@ -221,177 +219,6 @@
   }
  },
  "events": [
-  {
-   "eventId": 502088,
-   "id": "502088-354",
-   "dt": "2026-12-18 22:45:00",
-   "name": "Stade Bordelais - Lorient",
-   "league": "Fransa Kupasi",
-   "sport": "Futbol",
-   "channel": "Bein Sports 3",
-   "channelId": 354,
-   "platforms": [
-    "Digiturk",
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ],
-   "stadium": "Stade Sainte-Germaine",
-   "city": "Le-Bouscat",
-   "url": "https://www.sporekrani.com/502088/2026/12/18/stade-bordelais-lorient-fransa-kupasi-hangi-kanalda",
-   "iso": "2026-12-18T22:45:00+03:00"
-  },
-  {
-   "eventId": 502087,
-   "id": "502087-355",
-   "dt": "2026-12-18 22:45:00",
-   "name": "Oberlauterbach - Strasbourg",
-   "league": "Fransa Kupasi",
-   "sport": "Futbol",
-   "channel": "Bein Sports 4",
-   "channelId": 355,
-   "platforms": [
-    "Digiturk",
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ],
-   "stadium": "Stade de la Meinau",
-   "city": "Strasbourg",
-   "url": "https://www.sporekrani.com/502087/2026/12/18/oberlauterbach-strasbourg-fransa-kupasi-hangi-kanalda",
-   "iso": "2026-12-18T22:45:00+03:00"
-  },
-  {
-   "eventId": 499103,
-   "id": "499103-439",
-   "dt": "2026-12-18 22:45:00",
-   "name": "Lecce - Inter",
-   "league": "İtalya Serie A",
-   "sport": "Futbol",
-   "channel": "S Sport 2",
-   "channelId": 439,
-   "platforms": [
-    "Turkcell TV+",
-    "Disney Plus",
-    "Web"
-   ],
-   "tags": [
-    "tv+",
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Via del Mare",
-   "city": "Lecce",
-   "url": "https://www.sporekrani.com/499103/2026/12/18/lecce-inter-italya-serie-a-hangi-kanalda",
-   "iso": "2026-12-18T22:45:00+03:00"
-  },
-  {
-   "eventId": 497521,
-   "id": "497521-363",
-   "dt": "2026-12-18 22:45:00",
-   "name": "Barcelona - Virtus Bologna",
-   "league": "Euroleague",
-   "sport": "Basketbol",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Palau Blaugrana Salonu",
-   "city": "Barcelona",
-   "url": "https://www.sporekrani.com/497521/2026/12/18/barcelona-virtus-bologna-euroleague-hangi-kanalda",
-   "iso": "2026-12-18T22:45:00+03:00"
-  },
-  {
-   "eventId": 499103,
-   "id": "499103-363",
-   "dt": "2026-12-18 22:45:00",
-   "name": "Lecce - Inter",
-   "league": "İtalya Serie A",
-   "sport": "Futbol",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Via del Mare",
-   "city": "Lecce",
-   "url": "https://www.sporekrani.com/499103/2026/12/18/lecce-inter-italya-serie-a-hangi-kanalda",
-   "iso": "2026-12-18T22:45:00+03:00"
-  },
-  {
-   "eventId": 502256,
-   "id": "502256-363",
-   "dt": "2026-12-18 22:45:00",
-   "name": "K.Barry - F.Sherrock",
-   "league": "PDC Dünya Dart Şampiyonasi",
-   "sport": "Dart",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Alexandra Palace",
-   "city": "Londra",
-   "url": "https://www.sporekrani.com/502256/2026/12/18/k.barry-f.sherrock-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
-   "iso": "2026-12-18T22:45:00+03:00"
-  },
-  {
-   "eventId": 501427,
-   "id": "501427-363",
-   "dt": "2026-12-18 23:00:00",
-   "name": "WBA - Sheffield Utd",
-   "league": "İngiltere Championship",
-   "sport": "Futbol",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "The Hawthorns",
-   "city": "West Bromwich",
-   "url": "https://www.sporekrani.com/501427/2026/12/18/wba-sheffield-utd-ingiltere-championship-hangi-kanalda",
-   "iso": "2026-12-18T23:00:00+03:00"
-  },
-  {
-   "eventId": 502257,
-   "id": "502257-363",
-   "dt": "2026-12-18 23:30:00",
-   "name": "M.van Gerwen - J.Marques",
-   "league": "PDC Dünya Dart Şampiyonasi",
-   "sport": "Dart",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Alexandra Palace",
-   "city": "Londra",
-   "url": "https://www.sporekrani.com/502257/2026/12/18/m.van-gerwen-j.marques-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
-   "iso": "2026-12-18T23:30:00+03:00"
-  },
   {
    "eventId": 502258,
    "id": "502258-363",
@@ -709,6 +536,27 @@
    ],
    "tags": [
     "tv+",
+    "bein",
+    "tabii"
+   ],
+   "stadium": "Gebze Spor Salonu",
+   "city": "Kocaeli",
+   "url": "https://www.sporekrani.com/497385/2026/12/19/gebze-bld.-galatasaray-tvf-efeler-ligi-hangi-kanalda",
+   "iso": "2026-12-19T13:00:00+03:00"
+  },
+  {
+   "eventId": 497385,
+   "id": "497385-1109",
+   "dt": "2026-12-19 13:00:00",
+   "name": "Gebze Bld. - Galatasaray",
+   "league": "TVF Efeler Ligi",
+   "sport": "Voleybol",
+   "channel": "tabii Spor 6",
+   "channelId": 1109,
+   "platforms": [
+    "Web"
+   ],
+   "tags": [
     "bein",
     "tabii"
    ],
@@ -7204,7 +7052,7 @@
    "tags": [
     "bein"
    ],
-   "stadium": "Corendon Airlines Park",
+   "stadium": " Atatürk Spor Kompleksi Matlı",
    "city": "Bursa",
    "url": "https://www.sporekrani.com/501561/2027/01/08/bursaspor-bodrumspor-trendyol-1.-lig-hangi-kanalda",
    "iso": "2027-01-08T20:00:00+03:00"
@@ -7232,7 +7080,7 @@
     "bein",
     "trt"
    ],
-   "stadium": "Corendon Airlines Park",
+   "stadium": " Atatürk Spor Kompleksi Matlı",
    "city": "Bursa",
    "url": "https://www.sporekrani.com/501561/2027/01/08/bursaspor-bodrumspor-trendyol-1.-lig-hangi-kanalda",
    "iso": "2027-01-08T20:00:00+03:00"
@@ -8719,55 +8567,6 @@
   }
  ],
  "fixtures": [
-  {
-   "eventId": 499103,
-   "id": "tinter-499103-363",
-   "dt": "2026-12-18 22:45:00",
-   "name": "Lecce - Inter",
-   "league": "İtalya Serie A",
-   "sport": "Futbol",
-   "channel": "S Sport Plus",
-   "channelId": 363,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Via del Mare",
-   "city": "Lecce",
-   "url": "https://www.sporekrani.com/499103/2026/12/18/lecce-inter-italya-serie-a-hangi-kanalda",
-   "team": "Inter",
-   "home": false,
-   "iso": "2026-12-18T22:45:00+03:00"
-  },
-  {
-   "eventId": 499103,
-   "id": "tinter-499103-439",
-   "dt": "2026-12-18 22:45:00",
-   "name": "Lecce - Inter",
-   "league": "İtalya Serie A",
-   "sport": "Futbol",
-   "channel": "S Sport 2",
-   "channelId": 439,
-   "platforms": [
-    "Turkcell TV+",
-    "Disney Plus",
-    "Web"
-   ],
-   "tags": [
-    "tv+",
-    "bein",
-    "ssport"
-   ],
-   "stadium": "Via del Mare",
-   "city": "Lecce",
-   "url": "https://www.sporekrani.com/499103/2026/12/18/lecce-inter-italya-serie-a-hangi-kanalda",
-   "team": "Inter",
-   "home": false,
-   "iso": "2026-12-18T22:45:00+03:00"
-  },
   {
    "eventId": 501552,
    "id": "tbatman-petrol-501552-340",
@@ -11117,7 +10916,7 @@
     "bein",
     "trt"
    ],
-   "stadium": "Corendon Airlines Park",
+   "stadium": " Atatürk Spor Kompleksi Matlı",
    "city": "Bursa",
    "url": "https://www.sporekrani.com/501561/2027/01/08/bursaspor-bodrumspor-trendyol-1.-lig-hangi-kanalda",
    "team": "Bodrumspor",
@@ -11139,7 +10938,7 @@
    "tags": [
     "bein"
    ],
-   "stadium": "Corendon Airlines Park",
+   "stadium": " Atatürk Spor Kompleksi Matlı",
    "city": "Bursa",
    "url": "https://www.sporekrani.com/501561/2027/01/08/bursaspor-bodrumspor-trendyol-1.-lig-hangi-kanalda",
    "team": "Bodrumspor",
@@ -11169,7 +10968,7 @@
     "bein",
     "trt"
    ],
-   "stadium": "Corendon Airlines Park",
+   "stadium": " Atatürk Spor Kompleksi Matlı",
    "city": "Bursa",
    "url": "https://www.sporekrani.com/501561/2027/01/08/bursaspor-bodrumspor-trendyol-1.-lig-hangi-kanalda",
    "team": "Bursaspor",
@@ -11191,7 +10990,7 @@
    "tags": [
     "bein"
    ],
-   "stadium": "Corendon Airlines Park",
+   "stadium": " Atatürk Spor Kompleksi Matlı",
    "city": "Bursa",
    "url": "https://www.sporekrani.com/501561/2027/01/08/bursaspor-bodrumspor-trendyol-1.-lig-hangi-kanalda",
    "team": "Bursaspor",
@@ -12910,5 +12709,34 @@
   }
  ],
  "errors": [],
- "notifications": []
+ "notifications": [
+  {
+   "name": "M.Abevi - D.Dzhabrailov",
+   "league": "One Championship Dövüş Serisi",
+   "sport": "Dövüş Sporları",
+   "iso": "2026-12-19T05:00:00+03:00",
+   "minutes": 4,
+   "channels": [
+    "S Sport Plus"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ]
+  },
+  {
+   "name": "F.Fairtex - D.Souza Jr.",
+   "league": "One Championship Dövüş Serisi",
+   "sport": "Dövüş Sporları",
+   "iso": "2026-12-19T05:30:00+03:00",
+   "minutes": 34,
+   "channels": [
+    "S Sport Plus"
+   ],
+   "tags": [
+    "bein",
+    "ssport"
+   ]
+  }
+ ]
 }
