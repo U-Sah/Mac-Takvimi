@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T04:56:24.206967+03:00",
+ "generatedAt": "2026-12-19T10:36:47.597723+03:00",
  "source": "sporekrani.com kanal yayın akışları ve takım fikstürleri",
  "horizonDays": 45,
  "channels": {
@@ -12709,34 +12709,5 @@
   }
  ],
  "errors": [],
- "notifications": [
-  {
-   "name": "M.Abevi - D.Dzhabrailov",
-   "league": "One Championship Dövüş Serisi",
-   "sport": "Dövüş Sporları",
-   "iso": "2026-12-19T05:00:00+03:00",
-   "minutes": 4,
-   "channels": [
-    "S Sport Plus"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ]
-  },
-  {
-   "name": "F.Fairtex - D.Souza Jr.",
-   "league": "One Championship Dövüş Serisi",
-   "sport": "Dövüş Sporları",
-   "iso": "2026-12-19T05:30:00+03:00",
-   "minutes": 34,
-   "channels": [
-    "S Sport Plus"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ]
-  }
- ]
+ "notifications": []
 }
