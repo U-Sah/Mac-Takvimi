@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T16:54:16.900389+03:00",
+ "generatedAt": "2026-12-19T21:09:16.898053+03:00",
  "source": "sporekrani.com kanal yayın akışları ve takım fikstürleri",
  "horizonDays": 45,
  "channels": {
@@ -676,26 +676,6 @@
    "iso": "2026-12-19T15:30:00+03:00"
   },
   {
-   "eventId": 499142,
-   "id": "499142-351",
-   "dt": "2026-12-19 15:30:00",
-   "name": "Brentford - Newcastle",
-   "league": "İngiltere Premier Lig",
-   "sport": "Futbol",
-   "channel": "Bein Sports beIN Connect",
-   "channelId": 351,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ],
-   "stadium": "Brentford Community",
-   "city": "Londra",
-   "url": "https://www.sporekrani.com/499142/2026/12/19/brentford-newcastle-ingiltere-premier-lig-hangi-kanalda",
-   "iso": "2026-12-19T15:30:00+03:00"
-  },
-  {
    "eventId": 501429,
    "id": "501429-363",
    "dt": "2026-12-19 15:30:00",
@@ -748,26 +728,6 @@
    "channelId": 353,
    "platforms": [
     "Digiturk",
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ],
-   "stadium": "Esenler Erokspor",
-   "city": "İstanbul",
-   "url": "https://www.sporekrani.com/501554/2026/12/19/esenler-erokspor-bandirmaspor-trendyol-1.-lig-hangi-kanalda",
-   "iso": "2026-12-19T16:00:00+03:00"
-  },
-  {
-   "eventId": 501554,
-   "id": "501554-351",
-   "dt": "2026-12-19 16:00:00",
-   "name": "Esenler Erokspor - Bandırmaspor",
-   "league": "Trendyol 1. Lig",
-   "sport": "Futbol",
-   "channel": "Bein Sports beIN Connect",
-   "channelId": 351,
-   "platforms": [
     "Web"
    ],
    "tags": [
@@ -951,33 +911,6 @@
    "city": "Londra",
    "url": "https://www.sporekrani.com/502324/2026/12/19/d.chisnall-l.ashton-pdc-dunya-dart-sampiyonasi-hangi-kanalda",
    "iso": "2026-12-19T16:15:00+03:00"
-  },
-  {
-   "eventId": 501430,
-   "id": "501430-1118",
-   "dt": "2026-12-19 17:00:00",
-   "name": "Yarı Final Maç 1",
-   "league": "FiVB Erkekler Kulüpler Şampiyonasi",
-   "sport": "Voleybol",
-   "channel": "HT Spor",
-   "channelId": 1118,
-   "platforms": [
-    "Digiturk",
-    "D Smart",
-    "Tivibu",
-    "Kablo TV",
-    "Turkcell TV+",
-    "Web",
-    "Şifresiz"
-   ],
-   "tags": [
-    "tv+",
-    "bein"
-   ],
-   "stadium": "DMD Arena Częstochowa",
-   "city": "Częstochowa",
-   "url": "https://www.sporekrani.com/501430/2026/12/19/yari-final-mac-1-yari-final-fivb-erkekler-kulupler-sampiyonasi-hangi-kanalda",
-   "iso": "2026-12-19T17:00:00+03:00"
   },
   {
    "eventId": 499104,
@@ -1245,66 +1178,6 @@
    "channelId": 356,
    "platforms": [
     "Digiturk",
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ],
-   "stadium": "Vitality",
-   "city": "Bournemouth",
-   "url": "https://www.sporekrani.com/499143/2026/12/19/bournemouth-coventry-ingiltere-premier-lig-hangi-kanalda",
-   "iso": "2026-12-19T18:00:00+03:00"
-  },
-  {
-   "eventId": 499144,
-   "id": "499144-351",
-   "dt": "2026-12-19 18:00:00",
-   "name": "Leeds United - Fulham",
-   "league": "İngiltere Premier Lig",
-   "sport": "Futbol",
-   "channel": "Bein Sports beIN Connect",
-   "channelId": 351,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ],
-   "stadium": "Elland Road",
-   "city": "Leeds",
-   "url": "https://www.sporekrani.com/499144/2026/12/19/leeds-united-fulham-ingiltere-premier-lig-hangi-kanalda",
-   "iso": "2026-12-19T18:00:00+03:00"
-  },
-  {
-   "eventId": 499145,
-   "id": "499145-351",
-   "dt": "2026-12-19 18:00:00",
-   "name": "Manchester City - Hull City",
-   "league": "İngiltere Premier Lig",
-   "sport": "Futbol",
-   "channel": "Bein Sports beIN Connect",
-   "channelId": 351,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ],
-   "stadium": "Etihad",
-   "city": "Manchester",
-   "url": "https://www.sporekrani.com/499145/2026/12/19/manchester-city-hull-city-ingiltere-premier-lig-hangi-kanalda",
-   "iso": "2026-12-19T18:00:00+03:00"
-  },
-  {
-   "eventId": 499143,
-   "id": "499143-351",
-   "dt": "2026-12-19 18:00:00",
-   "name": "Bournemouth - Coventry",
-   "league": "İngiltere Premier Lig",
-   "sport": "Futbol",
-   "channel": "Bein Sports beIN Connect",
-   "channelId": 351,
-   "platforms": [
     "Web"
    ],
    "tags": [
@@ -3340,6 +3213,30 @@
    "stadium": "Beşiktaş Akatlar Spor Kompleksi",
    "city": "İstanbul",
    "url": "https://www.sporekrani.com/493842/2026/12/20/esenler-erokspor-besiktas-fuzul-basketbol-super-ligi-hangi-kanalda",
+   "iso": "2026-12-20T20:30:00+03:00"
+  },
+  {
+   "eventId": 500713,
+   "id": "500713-362",
+   "dt": "2026-12-20 20:30:00",
+   "name": "Getafe - Levante",
+   "league": "İspanya La Liga",
+   "sport": "Futbol",
+   "channel": "S Sport",
+   "channelId": 362,
+   "platforms": [
+    "Turkcell TV+",
+    "Disney Plus",
+    "Web"
+   ],
+   "tags": [
+    "tv+",
+    "bein",
+    "ssport"
+   ],
+   "stadium": "Coliseum Alfonso Pérez",
+   "city": "Madrid",
+   "url": "https://www.sporekrani.com/500713/2026/12/20/getafe-levante-ispanya-la-liga-hangi-kanalda",
    "iso": "2026-12-20T20:30:00+03:00"
   },
   {
@@ -8805,81 +8702,6 @@
    "iso": "2026-12-19T16:00:00+03:00"
   },
   {
-   "eventId": 501554,
-   "id": "tbandirmaspor-501554-351",
-   "dt": "2026-12-19 16:00:00",
-   "name": "Esenler Erokspor - Bandırmaspor",
-   "league": "Trendyol 1. Lig",
-   "sport": "Futbol",
-   "channel": "Bein Sports beIN Connect",
-   "channelId": 351,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ],
-   "stadium": "Esenler Erokspor",
-   "city": "İstanbul",
-   "url": "https://www.sporekrani.com/501554/2026/12/19/esenler-erokspor-bandirmaspor-trendyol-1.-lig-hangi-kanalda",
-   "team": "Bandırmaspor",
-   "home": false,
-   "iso": "2026-12-19T16:00:00+03:00"
-  },
-  {
-   "eventId": 501554,
-   "id": "tbandirmaspor-501554-1109",
-   "dt": "2026-12-19 16:00:00",
-   "name": "Esenler Erokspor - Bandırmaspor",
-   "league": "Trendyol 1. Lig",
-   "sport": "Futbol",
-   "channel": "tabii Spor 6",
-   "channelId": 1109,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein",
-    "tabii"
-   ],
-   "stadium": "Esenler Erokspor",
-   "city": "İstanbul",
-   "url": "https://www.sporekrani.com/501554/2026/12/19/esenler-erokspor-bandirmaspor-trendyol-1.-lig-hangi-kanalda",
-   "team": "Bandırmaspor",
-   "home": false,
-   "iso": "2026-12-19T16:00:00+03:00"
-  },
-  {
-   "eventId": 501554,
-   "id": "tbandirmaspor-501554-340",
-   "dt": "2026-12-19 16:00:00",
-   "name": "Esenler Erokspor - Bandırmaspor",
-   "league": "Trendyol 1. Lig",
-   "sport": "Futbol",
-   "channel": "TRT Spor",
-   "channelId": 340,
-   "platforms": [
-    "Digiturk",
-    "D Smart",
-    "Kablo TV",
-    "Şifresiz",
-    "Tivibu",
-    "Web",
-    "Turkcell TV+"
-   ],
-   "tags": [
-    "tv+",
-    "bein",
-    "trt"
-   ],
-   "stadium": "Esenler Erokspor",
-   "city": "İstanbul",
-   "url": "https://www.sporekrani.com/501554/2026/12/19/esenler-erokspor-bandirmaspor-trendyol-1.-lig-hangi-kanalda",
-   "team": "Bandırmaspor",
-   "home": false,
-   "iso": "2026-12-19T16:00:00+03:00"
-  },
-  {
    "eventId": 501553,
    "id": "tboluspor-501553-340",
    "dt": "2026-12-19 16:00:00",
@@ -8922,28 +8744,6 @@
     "Digiturk",
     "Kablo TV",
     "Şifresiz",
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ],
-   "stadium": "Kayseri Kadir Has Şehir",
-   "city": "Kayseri",
-   "url": "https://www.sporekrani.com/501553/2026/12/19/kayserispor-boluspor-trendyol-1.-lig-hangi-kanalda",
-   "team": "Boluspor",
-   "home": false,
-   "iso": "2026-12-19T16:00:00+03:00"
-  },
-  {
-   "eventId": 501553,
-   "id": "tboluspor-501553-351",
-   "dt": "2026-12-19 16:00:00",
-   "name": "Kayserispor - Boluspor",
-   "league": "Trendyol 1. Lig",
-   "sport": "Futbol",
-   "channel": "Bein Sports beIN Connect",
-   "channelId": 351,
-   "platforms": [
     "Web"
    ],
    "tags": [
@@ -9035,28 +8835,6 @@
    "iso": "2026-12-19T16:00:00+03:00"
   },
   {
-   "eventId": 501553,
-   "id": "tkayserispor-501553-351",
-   "dt": "2026-12-19 16:00:00",
-   "name": "Kayserispor - Boluspor",
-   "league": "Trendyol 1. Lig",
-   "sport": "Futbol",
-   "channel": "Bein Sports beIN Connect",
-   "channelId": 351,
-   "platforms": [
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ],
-   "stadium": "Kayseri Kadir Has Şehir",
-   "city": "Kayseri",
-   "url": "https://www.sporekrani.com/501553/2026/12/19/kayserispor-boluspor-trendyol-1.-lig-hangi-kanalda",
-   "team": "Kayserispor",
-   "home": true,
-   "iso": "2026-12-19T16:00:00+03:00"
-  },
-  {
    "eventId": 497177,
    "id": "tistanbul-basaksehir-497177-352",
    "dt": "2026-12-19 16:00:00",
@@ -9090,28 +8868,6 @@
    "channelId": 354,
    "platforms": [
     "Digiturk",
-    "Web"
-   ],
-   "tags": [
-    "bein"
-   ],
-   "stadium": "Etihad",
-   "city": "Manchester",
-   "url": "https://www.sporekrani.com/499145/2026/12/19/manchester-city-hull-city-ingiltere-premier-lig-hangi-kanalda",
-   "team": "Manchester City",
-   "home": true,
-   "iso": "2026-12-19T18:00:00+03:00"
-  },
-  {
-   "eventId": 499145,
-   "id": "tmanchester-city-499145-351",
-   "dt": "2026-12-19 18:00:00",
-   "name": "Manchester City - Hull City",
-   "league": "İngiltere Premier Lig",
-   "sport": "Futbol",
-   "channel": "Bein Sports beIN Connect",
-   "channelId": 351,
-   "platforms": [
     "Web"
    ],
    "tags": [
@@ -12772,112 +12528,23 @@
  "errors": [],
  "notifications": [
   {
-   "name": "Yarı Final Maç 1",
-   "league": "FiVB Erkekler Kulüpler Şampiyonasi",
-   "sport": "Voleybol",
-   "iso": "2026-12-19T17:00:00+03:00",
-   "minutes": 6,
+   "name": "Stan Wawrinka Farewell",
+   "league": "Stan Wawrinka",
+   "sport": "Tenis",
+   "iso": "2026-12-19T22:00:00+03:00",
+   "minutes": 51,
    "channels": [
-    "HT Spor",
-    "S Sport Plus"
+    "Bein Sports Max 1"
    ],
    "tags": [
-    "bein",
-    "ssport",
-    "tv+"
+    "bein"
    ]
   },
   {
-   "name": "Sassuolo - Parma",
-   "league": "İtalya Serie A",
-   "sport": "Futbol",
-   "iso": "2026-12-19T17:00:00+03:00",
-   "minutes": 6,
-   "channels": [
-    "S Sport 2",
-    "S Sport Plus"
-   ],
-   "tags": [
-    "bein",
-    "ssport",
-    "tv+"
-   ]
-  },
-  {
-   "name": "K.Ratajski - J.Long",
+   "name": "M.Decker - N.Kumar",
    "league": "PDC Dünya Dart Şampiyonasi",
    "sport": "Dart",
-   "iso": "2026-12-19T17:00:00+03:00",
-   "minutes": 6,
-   "channels": [
-    "S Sport Plus"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ]
-  },
-  {
-   "name": "Augsburg - Paderborn",
-   "league": "Almanya Bundesliga",
-   "sport": "Futbol",
-   "iso": "2026-12-19T17:30:00+03:00",
-   "minutes": 36,
-   "channels": [
-    "S Sport Plus"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ]
-  },
-  {
-   "name": "Elversberg - Hamburg",
-   "league": "Almanya Bundesliga",
-   "sport": "Futbol",
-   "iso": "2026-12-19T17:30:00+03:00",
-   "minutes": 36,
-   "channels": [
-    "S Sport Plus"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ]
-  },
-  {
-   "name": "Bayer Leverkusen - Eintracht Frankfurt",
-   "league": "Almanya Bundesliga",
-   "sport": "Futbol",
-   "iso": "2026-12-19T17:30:00+03:00",
-   "minutes": 36,
-   "channels": [
-    "S Sport Plus"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ]
-  },
-  {
-   "name": "Mainz - Köln",
-   "league": "Almanya Bundesliga",
-   "sport": "Futbol",
-   "iso": "2026-12-19T17:30:00+03:00",
-   "minutes": 36,
-   "channels": [
-    "S Sport Plus"
-   ],
-   "tags": [
-    "bein",
-    "ssport"
-   ]
-  },
-  {
-   "name": "D.Noppert - B.caHall",
-   "league": "PDC Dünya Dart Şampiyonasi",
-   "sport": "Dart",
-   "iso": "2026-12-19T17:45:00+03:00",
+   "iso": "2026-12-19T22:00:00+03:00",
    "minutes": 51,
    "channels": [
     "S Sport Plus"
